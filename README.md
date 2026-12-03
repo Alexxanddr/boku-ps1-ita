@@ -1,8 +1,9 @@
 # Boku no Natsuyasumi · Patch italiana
 
 Prototipo italiano per il disco giapponese di *Boku no Natsuyasumi* su PlayStation
-(SCPS-10088). Comprende dieci righe del giorno 1 negli eventi `E0171` ed `E0112`,
-la scelta «Sì / No» e la prima pagina del diario, `NIKKI_001`.
+(SCPS-10088). Comprende le 85 righe di dialogo del giorno 1, inclusa la scelta
+«Sì / No», e la prima pagina del diario, `NIKKI_001`. Gli eventi condivisi
+tra più giorni sono in lavorazione.
 
 ## Come ottenere e applicare la patch
 
@@ -24,12 +25,14 @@ I due formati di patch producono la stessa immagine.
 | versione | SHA-1 del dump originale | SHA-1 dell'immagine patchata |
 |---|---|---|
 | PoC italiana | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` | `f800ae8de8db00423cc48ac40b3b89ba8bb4af2b` |
+| Dialoghi del giorno 1 | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` | `c59989bec2a9aa4e4a86f20ca36af43517e31602` |
 
 ## Dove è stata provata
 
 Il dialogo d'arrivo e la prima pagina del diario sono stati verificati con
-Beetle PSX. La scelta «Sì / No» è stata verificata nella build e nell'anteprima
-del renderer, nell'ordine originale.
+Beetle PSX. Le presentazioni e la scena del futon sono state provate con
+PCSX-ReARMed. Le verifiche per scena sono nel
+[file di avanzamento](poc-it/PROGRESS.md).
 
 ## A chi si rivolge
 

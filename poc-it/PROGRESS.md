@@ -46,8 +46,33 @@
   a `E0174`, quindi `E0173` è stata verificata in anteprima. Restano da
   provare le due risposte alla scelta in soggiorno (`E0112`).
 
-## Prossimo lotto · Moe, Shirabe e il narratore
+## 3 dicembre 2026 · Dialoghi del giorno 1 completati
 
-Riparti da `E0177` in `translation/days/day01.txt`. Prosegui con `E0179` e
-`E0180`, passando per `E0178` senza testo. Consulta il giapponese per la
-spiegazione del nome di Shirabe e per come scandisce il mestiere del padre.
+| ID completati | Scena |
+| --- | --- |
+| `E0177`, `E0179`, `E0180`, `E0181`, `E0182` | Presentazioni al cancello. |
+| `E0183`, `E0184`, `E0185`, `E0001` | La camera di Boku, il futon e la vista dalla finestra. |
+| `E0114`, `E0121`, `E0140` | Il regalo dello zio, il bucato e Shirabe in giardino. |
+| `E0190`, `E0103`, `E0104`, `E0107` | La cena e il regalo sulla scrivania. |
+| `E0113`, `E0122`, `E0141` | Il modellino, le bevande in frigo e la TV. |
+
+- Completate le 70 righe rimaste. Gli ID sono tutti in ordine e le pause
+  corrispondono alla base inglese. La spiegazione del nome e le battute ripetute
+  di Shirabe coincidono. In `E0184.2` si sente il tuffo sul futon.
+- La build ha accettato tutte le 85 righe e la prima pagina del diario. Lint
+  senza errori o avvisi e 121 pagine di anteprima senza sforamenti.
+- In PCSX-ReARMed r26 con BIOS HLE sono state viste `E0177` ed `E0181–E0185`.
+  In una prova isolata del soggiorno, la lettura del risultato e della chiave
+  vocale ha confermato che entrambe le risposte di `E0112` portano a `E0112.2`.
+  Il menu è stato controllato a vista nell'anteprima. Restano da provare nel
+  gioco le scene facoltative e quelle della cena.
+- I test mirati per build, impaginazione, lint, font, patch e documentazione
+  hanno dato 224 successi e 5 salti per l'assenza di `armips`. Ruff è passato.
+- PPF e xdelta riproducono l'immagine byte per byte dal dump verificato.
+  SHA-1 dell'immagine patchata `c59989bec2a9aa4e4a86f20ca36af43517e31602`.
+
+## Prossimo lotto · Giorno 2
+
+Riparti da `E0202` in `translation/days/day02.txt` e completa le 60 righe del
+giorno. Il quiz `E0221` si può incontrare anche il giorno 1. È registrato
+in `translation/days/shared.txt`, con gli altri eventi condivisi.

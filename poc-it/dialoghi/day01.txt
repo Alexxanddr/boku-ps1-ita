@@ -13,9 +13,99 @@ E0175.0	Zio	Questa è casa Sorano e io sono lo zio Yusaku. // Da oggi fa' come s
 
 E0176.0	Zio	Bene, prima la sorella maggiore.
 
+E0177.0	Moe	Mi chiamo Moe. // Sono la figlia maggiore. Piacere!
+E0177.1	Shirabe	Mi chiamo Shirabe. Si scrive col segno di "poesia".
+E0177.2	Shirabe	Il nostro papà è forte, eh? // Fa il ce-ra-mi-sta. Fa piatti e ciotole per il riso.
+
+E0179.0	Shirabe	Mi chiamo Shirabe. Si scrive col segno di "poesia".
+E0179.1	Shirabe	Il nostro papà è forte, eh? // Fa il ce-ra-mi-sta. Fa piatti e ciotole per il riso.
+
+E0180.0	Narratore	Lì in piedi c'era mio padre, dall'aria piuttosto dimessa...
+
+E0181.0	Zia	Ti ricordi di me? // Ti ho anche cambiato il pannolino, sai.
+
+E0182.0	Zia	Io sono zia Kaoru, la sorella minore di tuo papà. Vedrai che andremo d'accordo.
+
+E0183.0	Zia	Questa è camera tua. Puoi usarla come vuoi.
+
+E0184.0	Zia	Oggi ho lasciato il futon al sole finché non si è arreso. // Ora è bello soffice. Ci si dorme che è un piacere. // Farai un bel sonno avvolto nel profumo del sole.
+E0184.1	Boku	Sì. Grazie, zia.
+E0184.2	(voice only)
+E0184.3	Boku	La zia è proprio forte. // Sembra quasi... un'esplosione di futon!
+
+E0185.0	Zia	Allora, prima di cena... // Manca ancora un'oretta, direi. // Fa' un giro per casa o in giardino. // Però oggi è già tardi, quindi niente giri in montagna. // È una regola di casa della zia.
+
 E0112.0	Zio	Boku, è la prima volta che stai in una casa con la veranda?
 E0112.1	[SEL]	Sì | No
 E0112.2	Zio	Qui entra una brezza fresca dappertutto... // C'è anche un ventilatore, per sicurezza, ma lo usiamo di rado.
 E0112.3	Boku	Ah, capisco.
 E0112.4	Zio	Già. Una volta le case erano tutte così. // Se però qui intorno fosse tutto coperto di cemento, // non sarebbe più lo stesso...
 E0112.5	Zio	È bello avere il soffitto alto, vero?
+
+E0114.0	Zio	Boku... // Che ricerca pensi di fare per le vacanze estive?
+E0114.1	Zio	In casa abbiamo un kit per raccogliere insetti.
+E0114.2	Boku	Eh! Davvero?
+E0114.3	Zio	Certo. Te lo regalo io.
+E0114.4	Boku	Sìì! Evviva!
+E0114.5	Zio	Però era di uno dei miei figli. // Ti va bene lo stesso?
+E0114.6	Boku	Sì, va bene! Fammi vedere, fammi vedere!
+E0114.7	Zio	Allora te lo porto dopo cena. // E vedi di aspettarlo con trepidazione!
+E0114.8	Boku	Va bene. Grazie, zio.
+E0114.9	Narratore	Ero così felice che il cuore mi batteva come dopo una corsa...
+
+E0121.0	Zia	Ogni mattina faccio il bucato appena alzata. // Se hai panni sporchi, tirali fuori la sera prima.
+E0121.1	Boku	Ma io mi sono portato una maglietta sola, e poco altro.
+E0121.2	Zia	Oh, cielo.
+E0121.3	Boku	La borsa me l'ha preparata papà...
+E0121.4	Zia	Ah, capisco... // Be', sei un maschietto. Non importa.
+E0121.5	Zia	Chissà se ti starebbero i vestiti smessi del fratellone.
+E0121.6	Boku	Eh? Quale fratellone?
+E0121.7	Zia	...Eh eh. Un giorno faremo la prova.
+
+E0140.0	Boku	C-ciao.
+E0140.1	Shirabe	...Ciao.
+E0140.2	Boku	Che fai?
+E0140.3	Shirabe	...Gioco.
+E0140.4	Boku	Com'è che ti chiami, già...?
+E0140.5	Shirabe	Non te lo dico!
+E0140.6	Boku	Eh?
+E0140.7	Shirabe	Ah... scherzavo... // Si scrive col segno di "poesia".
+E0140.8	Shirabe	Mi pregio di fare la vostra conoscenza.
+E0140.9	Boku	Anch'io mi pregio di fare la vostra conoscenza.
+E0140.10	Boku	Ma sei arrabbiata con me?
+E0140.11	Shirabe	......
+
+E0001.0	Narratore	In lontananza, ai piedi della montagna, si scorgeva il villaggio di Sagi-no-sato...
+
+E0190.0	Zio	Forza! Per oggi basta giocare! // È già prontaaa la cena!
+
+E0103.0	Zio	Allora, buon appetito!
+E0103.1	Shirabe, Moe, Zia	Buon appetito!
+E0103.2	Boku	...tito.
+
+E0104.0	Zio	Mmm! Che buono! // Grazie per la cena.
+E0104.1	Shirabe, Moe, Zia	Grazie per la cena.
+E0104.2	Boku	...cena.
+E0104.3	Zio	Boku, c'è una bella sorpresa sulla scrivania di sopra.
+E0104.4	Boku	Una sorpresa sulla scrivania di sopra?
+E0104.5	Zio	Proprio così. Va' a vedere.
+
+E0107.0	Boku	Eh...?
+E0107.1	Narratore	Sullo sfondo di un tramonto cupo e malinconico // erano disegnati due biplani. Era la scatola di un modellino.
+E0107.2	Narratore	E dentro la scatola c'era il kit per raccogliere insetti, come mi aveva promesso lo zio.
+
+E0113.0	Zio	Su, corri in camera tua, di sopra. // Va' a vedere il regalo sulla scrivania.
+E0113.1	Zio	Ti piace il kit per raccogliere insetti? // Mi pare che ci sia tutto quel che c'era nel kit... // La scatola è andata persa, a quanto pare... // A proposito, quel modellino l'ha fatto Kaoru qualche tempo fa.
+E0113.2	Boku	Zia, fai i modellini anche se sei una femmina?
+E0113.3	Zia	Oh, ti sembra strano? // A me piace costruire un po' di tutto.
+E0113.4	Boku	Ehi, dov'è quello finito?
+E0113.5	Zio	È in mostra vicino alla finestra del mio laboratorio. // Passa a vederlo domani, Boku.
+E0113.6	Zio	Kaoru, mi porti una birra...?
+E0113.7	Zia	Ognuno si arrangia da sé, d'accordo?
+
+E0122.0	Zia	Se hai sete, in frigo c'è tè d'orzo o latte. Serviti pure. // Sono fatti in casa tutti e due. Li tengo in contenitori uguali. // A volte nel latte ci sono dei grumetti bianchi. // Si formano quando lo faccio bollire per sterilizzarlo. Non farci caso.
+
+E0141.0	Boku	...Che programmi ti piacciono in TV?
+E0141.1	Shirabe	Eh? Mmm...
+E0141.2	Shirabe	Quelli che piacciono alle bambine...
+E0141.3	Shirabe	Le scenette comiche in TV a volte sono crudeli e fanno ridere, vero...?

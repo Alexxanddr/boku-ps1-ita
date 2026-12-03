@@ -3,8 +3,9 @@
 ## Riprendere un lotto
 
 1. Quando l'utente scrive «prossimo lotto», leggi
-   [PROGRESS.md](poc-it/PROGRESS.md). Riparti dalla scena indicata e lavora su
-   2–4 scene contigue del giorno corrente, oppure su una sola scena lunga.
+   [PROGRESS.md](poc-it/PROGRESS.md). Riparti dalla scena indicata e punta a
+   80–100 righe, rispettando i confini delle scene. Se il resto del giorno
+   rientra in un lotto, chiudilo nello stesso passaggio.
 2. Leggi solo le righe inglesi pertinenti in `translation/days/`, il contesto
    della scena e le voci utili in [GLOSSARY.md](poc-it/GLOSSARY.md). Consulta il
    giapponese in `disc/script/` per risolvere ambiguità, battute, giochi di
