@@ -38,6 +38,36 @@ APOSTROPHE = "\u2019"
 """The sheet draws the typographic apostrophe, so `'` is set with that cell. NFKC does not
 fold U+2019 to ASCII, which is why `GlyphTable.to_glyph` does not already carry it."""
 
+ITALIAN_ACCENTS = dict(zip("àèéìòùÀÈÉÌÒÙ", "aeeiouAEEIOU", strict=True))
+
+
+def italian_accent_rows(rows: tuple[int, ...], character: str) -> tuple[int, ...]:
+    """Draw a two-pixel accent above the base letter."""
+    if character == "ì":
+        dot = next(i for i, row in enumerate(rows) if row)
+        gap = next((i for i in range(dot + 1, len(rows)) if not rows[i]), len(rows))
+        if any(rows[gap:]):
+            rows = (0,) * gap + rows[gap:]
+    first = next(i for i, row in enumerate(rows) if row)
+    last = max(i for i, row in enumerate(rows) if row)
+    top = max(first, 2)
+    if top + last - first >= len(rows):
+        raise TypesetError(f"no room above the base glyph for {character!r}")
+
+    ink = 0
+    for row in rows:
+        ink |= row
+    low = (ink & -ink).bit_length() - 1
+    high = ink.bit_length() - 1
+    right = max(0, (low + high - 1) // 2)
+    pair = (1 << (right + 1), 1 << right)
+    accent = pair[::-1] if character in "éÉ" else pair
+    start = top - (3 if top >= 3 else 2)
+    result = [0] * len(rows)
+    result[start : start + 2] = accent
+    result[top : top + last - first + 1] = rows[first : last + 1]
+    return tuple(result)
+
 
 class TypesetError(Exception):
     """A string this face cannot set, or cannot set in the room it was given."""
@@ -170,13 +200,26 @@ class GameFace(Face):
 
     def glyph(self, ch: str) -> Glyph | None:
         if ch not in self._cache:
-            if ch == "-" and ch not in self.cells:
+            if ch in ITALIAN_ACCENTS:
+                self._cache[ch] = self._accented(ch)
+            elif ch == "-" and ch not in self.cells:
                 self._cache[ch] = self._hyphen()
             elif ch in self.LOWERED:
                 self._cache[ch] = self._lowered(ch)
             else:
                 self._cache[ch] = self._from_sheet(ch)
         return self._cache[ch]
+
+    def _accented(self, ch: str) -> Glyph | None:
+        base = self.glyph(ITALIAN_ACCENTS[ch])
+        if base is None:
+            return None
+        masks = tuple(sum(1 << (CELL - 1 - x) for x in row) for row in base.rows)
+        accented = italian_accent_rows(masks, ch)
+        rows = tuple(
+            tuple(x for x in range(CELL) if row & (1 << (CELL - 1 - x))) for row in accented
+        )
+        return Glyph(max(x for row in rows for x in row) + 1, rows)
 
     def _from_sheet(self, ch: str) -> Glyph | None:
         glyph_id = self.cells.get(ch)

@@ -104,6 +104,19 @@ def test_an_english_advance_equal_to_the_stock_pitch_is_refused():
         tool.place_font(NoSheet(), layout, {"W": wide}, set())
 
 
+def test_italian_accents_get_distinct_cells_and_keep_the_base_advance():
+    tool = vwf_prototype()
+    base = tool.Glyph((0, 0, 0, 0xE00, 0xA00, 0xE00, *([0] * 6)), 5)
+    font = tool.italian_font(dict.fromkeys("aeiouAEIOU", base))
+    cells = tool.allocate_cells(font)
+
+    assert set(font) == set("àèéìòùÀÈÉÌÒÙ")
+    assert len(set(cells.values())) == len(font)
+    assert all(glyph.advance == base.advance for glyph in font.values())
+    assert font["è"].rows[:2] == font["é"].rows[1::-1]
+    assert font["è"].rows[2:] == base.rows[2:]
+
+
 def test_a_fixture_wider_than_its_surface_s_box_is_refused():
     """The prototype's in-place fixtures meet the same measured box the build and lint use
     (`research/data/text-boxes.tsv`); a fixture running under a frame is a build error."""
@@ -638,6 +651,7 @@ def prototype_arguments(tool, out: Path, **extra) -> argparse.Namespace:
         "days": None,
         "label": False,
         "font": None,
+        "italian": False,
         "movie_cues": str(tool.CUE_FILE),
         "clip_subs": str(tool.clip_subs.CLIP_FILE),
         "asm": str(tool.ASM),

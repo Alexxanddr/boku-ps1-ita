@@ -37,7 +37,7 @@ PPF-less ones. The main zip on GitHub is left as posted; its copy of the notes o
 PPF only "while the release page lists it", which stays true.
 
 A player tells versions apart by the patched image's SHA-1 (Jay, 2026-09-27), so README §
-"Which version do I have?" (`VERSIONS_HEADING`) lists every posted version's two SHA-1s.
+"Come riconoscere la versione" (`VERSIONS_HEADING`) lists every posted version's two SHA-1s.
 `release` works from a clean tagged commit and writes only under `release/`; the row is
 committed after the tag, so `./make.sh release-row DIR` writes it, from the `PATCH.json` in
 the main zip -- the file players get. `publish-release` refuses, under `--yes`, a release
@@ -125,9 +125,9 @@ STATUS_PATH = STATUS_FILE.relative_to(REPO_ROOT)
 TAG_PREFIX = "v"
 #: release/v0/: the dump every version patches (`write_base_discs`).
 BASE_DIR = f"{TAG_PREFIX}0"
-PLAYED_HEADING = "Where it is played"
-HOW_MADE_HEADING = "How the translation is made"
-CREDITS_HEADING = "Related work and credit"
+PLAYED_HEADING = "Dove è stata provata"
+HOW_MADE_HEADING = "Come nasce la traduzione"
+CREDITS_HEADING = "Progetti collegati e crediti"
 #: The README sections the notes quote whole, by the template's name for each.
 QUOTED_SECTIONS = {
     "played": PLAYED_HEADING,
@@ -145,8 +145,8 @@ REDUMP_URL = "http://redump.org/disc/4890/"
 BUILD_ARGS_NAME = "BUILD-ARGS.txt"
 README_PATH = Path("README.md")
 #: README's table of every posted version's two SHA-1s (the module docstring).
-VERSIONS_HEADING = "Which version do I have?"
-VERSIONS_HEADER = "| version | your dump's SHA-1, before patching | the patched image's SHA-1 |"
+VERSIONS_HEADING = "Come riconoscere la versione"
+VERSIONS_HEADER = "| versione | SHA-1 del dump originale | SHA-1 dell'immagine patchata |"
 
 _VERSION = re.compile(r"[0-9A-Za-z][0-9A-Za-z.+-]*")
 _GITHUB = re.compile(r"github\.com[:/](?P<repo>[^/\s]+/[^/\s]+?)(?:\.git)?/?$")

@@ -8,7 +8,7 @@ ruling, his closing sentence covers it: *"Basically, I agree with all the recomm
 Your taste and mine are matching so far."* Nothing here is reopened by editing this file —
 change the style guide and add a dated note there.
 
-The charter (README § "Who this is for") settles the kind of translation. These were the
+The charter (README § "A chi si rivolge") settles the kind of translation. These were the
 questions it did **not** settle and that genuinely change the script. They are listed **in
 order of impact**; the ids are stable labels used by [style-guide.md](style-guide.md),
 [glossary.md](glossary.md) and [samples/](samples/), so they are not in numerical order.

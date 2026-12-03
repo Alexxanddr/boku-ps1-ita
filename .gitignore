@@ -25,6 +25,15 @@ TODO.md
 # that `./make.sh publish-release` posts to GitHub Releases, the patched disc, and in v0/
 # the original dump. Kept, never tracked.
 /release/
+# Local PlayStation dumps, BIOS files and generated patch outputs.
+/bios/
+*.[bB][iI][nN]
+*.[cC][hH][dD]
+*.[cC][uU][eE]
+*.[iI][mM][gG]
+*.[iI][sS][oO]
+*.ppf
+*.xdelta
 # The harness's per-agent worktrees live inside the main checkout; `./make.sh release`
 # refuses an untracked file, and these are not the project's.
 /.claude/worktrees/

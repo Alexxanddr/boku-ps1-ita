@@ -2,7 +2,7 @@
 
 Every check answers one question about a *committed* file against the *local* script
 store, and answers it in the store's own numbers. The fix for an overflow is another page
-or a wider box, never a shorter translation (README § "Who this is for"), so a finding
+or a wider box, never a shorter translation (README § "A chi si rivolge"), so a finding
 reports what is over and by how much and stops there; nothing here rewrites English.
 
     ./make.sh lint-translation                  # translation/days (+ any translation/samples)

@@ -3,7 +3,7 @@
 One file per in-game day, `dayNN.txt`, holding every line of every event that can occur on
 that day — event ids `E<dd>xx` (day = id ÷ 100) in the order the game plays them, plus any
 day-independent event the day's flow hands over to, named in the file's header. Written by
-the translation agents (README § "How the translation is made"); reviewed against the
+the translation agents (README § "Come nasce la traduzione"); reviewed against the
 Japanese by a second agent; then played. Licence: CC BY-SA 4.0 (`LICENSE-translation`).
 
 The format is § Format below (ruled by Jay, PLAN `PIPE-02`; `boku/translation.py` loads it).

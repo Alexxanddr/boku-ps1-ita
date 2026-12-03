@@ -1,0 +1,12 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E0171.0	Papà	Vi affido mio figlio per le vacanze estive.
+E0171.1	Papà	È la prima volta che sta in campagna, in mezzo a tutta questa natura. // È un po' spaesato. Prendetevi cura di lui, mi raccomando.
+E0171.2	Papà	Su, presentati.
+E0171.3	Boku	Ciao, sono Boku.
+
+E0112.0	Zio	Boku, è la prima volta che stai in una casa con la veranda?
+E0112.1	[SEL]	Sì | No
+E0112.2	Zio	Qui entra una brezza fresca dappertutto... // C'è anche un ventilatore, per sicurezza, ma lo usiamo di rado.
+E0112.3	Boku	Ah, capisco.
+E0112.4	Zio	Già. Una volta le case erano tutte così. // Se però qui intorno fosse tutto coperto di cemento, // non sarebbe più lo stesso...
+E0112.5	Zio	È bello avere il soffitto alto, vero?

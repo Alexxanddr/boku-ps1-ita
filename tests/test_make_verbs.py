@@ -27,11 +27,11 @@ CITED_VERB = re.compile(r"\./make\.sh[`\s]+([a-z][a-z0-9-]*)")
 CITABLE = ("README", "TECHNICAL")
 """The documents cited by section: `<name>.md` at the root."""
 _DOCUMENT = rf"(?<![/\w])({'|'.join(CITABLE)})(?:\.md)?`?"
-# `README § "Who this is for"`, `TECHNICAL § 'The import step'`, `` `TECHNICAL.md` § Layout ``;
+# `README § "A chi si rivolge"`, `TECHNICAL § 'The import step'`, `` `TECHNICAL.md` § Layout ``;
 # not `translation/README.md § Format`.
 _SECTION = r"§\s*(?:\*?\"([^\"]+)\"|\*?'([^']+)'|([A-Z]\w+))"
 CITED_SECTION = re.compile(_DOCUMENT + r"\s*" + _SECTION)
-# `README § "Where it is played", § "How the translation is made" and § "Related work"`: the
+# `README § "Dove è stata provata", § "Come nasce la traduzione" and § "Progetti collegati"`: the
 # sections after the first are the same document's.
 NEXT_SECTION = re.compile(r"(?:,|\s+and|,\s+and)\s+" + _SECTION)
 # `TECHNICAL principle 2`, `TECHNICAL.md principles 2 and 3`.
@@ -126,7 +126,7 @@ def test_every_verb_a_tracked_file_names_is_one_make_sh_runs():
 
 
 def test_every_section_a_tracked_file_cites_is_a_heading_of_the_document_it_names():
-    """A citation names a heading or the start of one (`§ "Who this is for"`), in the document
+    """A citation names a heading or the start of one (`§ "A chi si rivolge"`), in the document
     that has it."""
     found = {name: headings(name) for name in CITABLE}
     cited, dangling = dict.fromkeys(CITABLE, 0), []
@@ -142,20 +142,20 @@ def test_every_section_a_tracked_file_cites_is_a_heading_of_the_document_it_name
 
 
 SAMPLE = """
-the charter (README § "Who this
-      is for"), then TECHNICAL.md § Layout; and README § 'Where it is played', § "How the
-translation is made" and § "Related work"; not translation/README.md § Format, nor a bare
+the charter (README § "A chi si
+      rivolge"), then TECHNICAL.md § Layout; and README § 'Dove è stata provata', § "Come nasce
+la traduzione" and § "Progetti collegati"; not translation/README.md § Format, nor a bare
 § "Using it".
 """
 
 
 def test_a_citation_is_read_across_a_line_break_and_down_a_list():
     assert cited_sections(SAMPLE) == [
-        ("README", "Who this is for"),
+        ("README", "A chi si rivolge"),
         ("TECHNICAL", "Layout"),
-        ("README", "Where it is played"),
-        ("README", "How the translation is made"),
-        ("README", "Related work"),
+        ("README", "Dove è stata provata"),
+        ("README", "Come nasce la traduzione"),
+        ("README", "Progetti collegati"),
     ]
 
 

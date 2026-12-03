@@ -48,11 +48,11 @@ exists are [README.md](README.md); the open work is [PLAN.md](PLAN.md).
 5. **Reproducible from a verified dump.** One command takes a Redump-verified image to a
    patched image with a known checksum; the released patch is that build's output.
 
-The charter — who the translation is for and what kind it is — is README § "Who this is for".
+The charter — who the translation is for and what kind it is — is README § "A chi si rivolge".
 
 ## The translation pipeline
 
-README § "How the translation is made" says who writes the English, what they are given and
+README § "Come nasce la traduzione" says who writes the English, what they are given and
 who checks it. The mechanics: a translator's reading is assembled by `./make.sh packet` — the
 bible, style guide and glossary whole, then the scenes one after another, a day's worth or
 the whole game in play order (`translation/README.md`). The box limits are not handed to it:
@@ -73,7 +73,7 @@ test it, so expect to find the places where it quietly assumed its own workflow.
 | 1 | Text drawn by the game's own renderer — dialogue, menus, item and insect names | **The priority.** |
 | 2 | Japanese text inside textures — the picture diary, the encyclopedias, menu plates and buttons, signs | After 1. Each image's path is in [research/textures-plan.md](research/textures-plan.md). The ones translated are **programmatic**: the Japanese is painted out of its panel and the English set in the game's own glyphs (or one of the project's two small pixel faces where the space is too small), at build time from your import, so only the English is committed ([translation/textures/](translation/textures/README.md)). The rest stay Japanese by the charter or by Jay's ruling — a shop sign is a shop sign; the book covers convey the game's style. |
 | 3 | Narration and songs inside the movies (`__STR/*.IKI`: the opening `M27`, the one ending movie `M28`, and three more) | In scope since 2026-09-20 — Jay, after playing: the opening "definitely needs subtitles". The player draws 24-bit frames straight into VRAM, so the subtitles are composited into each frame by a hook in the player (`asm/movie.asm`, ruled 2026-09-22 over burning them in — [research/movies.md](research/movies.md)), keyed by movie and frame from `translation/movies.txt`. |
-| 4 | Voices (`__STR/BOKU_XA.XAM`) | **Kept Japanese on purpose** — subtitles, not a dub (README § "Who this is for"). |
+| 4 | Voices (`__STR/BOKU_XA.XAM`) | **Kept Japanese on purpose** — subtitles, not a dub (README § "A chi si rivolge"). |
 | 5 | Voice-overs with no text — the five endings (a still with narration over it, after the one ending movie) and voice-only clips in play, such as the narrator at the well | In scope since 2026-09-22 (Jay, from playing): subtitled in the dialogue band while the clip plays ([research/voice-only.md](research/voice-only.md); the English is in the day files and `translation/clips.txt`). An epilogue's pages are timed to its narration and are gone before its production card ([research/event-scripts.md](research/event-scripts.md) § The epilogue's clock). |
 
 ## The central risk was vertical text
@@ -153,7 +153,7 @@ that reads the game needs them, and nothing they write is ever committed.
 | retake the README's screenshots | `./make.sh screenshots` (the built image on Beetle → `docs/screenshots/`) |
 | test | `./make.sh test`, `./make.sh lint`; `./make.sh emu-test` for the tests that boot an emulator |
 | make a patch | `./make.sh patch --modified build/days/image.img` (PPF + xdelta + both sides' hashes into `build/patch/`); `./make.sh apply-patch DUMP PATCH --out FILE` applies one, checking both hashes. |
-| cut a release | tag `v<version>` and push it, then `./make.sh release` (the xdelta download and the optional PPF one, each a zip, into `release/v<version>/`; `--no-ppf` for none; beside them the patched disc, and in `release/v0/` the dump, each as image, `.cue` and `.chd` to check by hand), `./make.sh release-row release/v<version>` (its row in README § "Which version do I have?"; commit and push README.md) and `./make.sh publish-release release/v<version> --yes` |
+| cut a release | tag `v<version>` and push it, then `./make.sh release` (the xdelta download and the optional PPF one, each a zip, into `release/v<version>/`; `--no-ppf` for none; beside them the patched disc, and in `release/v0/` the dump, each as image, `.cue` and `.chd` to check by hand), `./make.sh release-row release/v<version>` (its row in README § "Come riconoscere la versione"; commit and push README.md) and `./make.sh publish-release release/v<version> --yes` |
 | play on Mode One | `./make.sh export-to-mode-one` (packs `build/days` as Mode One's `boku.chd` and pins its SHA-1; then rebuild Mode One) |
 
 ## Layout
@@ -194,10 +194,10 @@ release/    (ignored)  cut releases, one release/v<version>/ each, with the patc
 * **Public release:** a patch against the Redump-verified image, via GitHub Releases, with the
   base and result checksums stated. Never an image. Tag the commit `v<version>`, push the
   tag, then `./make.sh release` (writes `release/v<version>/`), `./make.sh release-row
-  release/v<version>` (adds the version to README § "Which version do I have?"; commit and
+  release/v<version>` (adds the version to README § "Come riconoscere la versione"; commit and
   push README.md) and `./make.sh publish-release release/v<version> --yes`. The PPF is a
-  separate, optional download. The release page quotes README § "Where it is played", §
-  "How the translation is made" and § "Related work and credit" whole; what a release holds
+  separate, optional download. The release page quotes README § "Dove è stata provata", §
+  "Come nasce la traduzione" and § "Progetti collegati e crediti" whole; what a release holds
   and checks, and how to withdraw the PPF, is `boku/release.py`'s docstring.
 * **Mode One** (`~/Dev/retro-trainer/one`), the phone frontend Jay plays on: it does not apply
   the patch. `./make.sh export-to-mode-one` packs the built image as its `ipad/roms/boku.chd`
@@ -221,7 +221,7 @@ Kept locally under `reference/`, not redistributed here:
 
 How PS1 translation is done in general — tools, patch formats, case studies, release norms —
 is surveyed in [research/ps1-translation-practice.md](research/ps1-translation-practice.md);
-the projects this one learned from are credited in README § "Related work and credit".
+the projects this one learned from are credited in README § "Progetti collegati e crediti".
 
 ## Contributing
 

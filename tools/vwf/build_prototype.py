@@ -99,6 +99,7 @@ from boku.relocate import SectorEdit, padded  # noqa: E402
 from boku.sites import line_key_of, page_waits  # noqa: E402
 from boku.text import PlacedSite, SiteIndex, TextError  # noqa: E402
 from boku.translation import SampleScenes  # noqa: E402
+from boku.typeset import ITALIAN_ACCENTS, italian_accent_rows  # noqa: E402
 from boku.voice import xch_nodes  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
@@ -409,6 +410,13 @@ def game_font(sheet: Sheet, layout: Layout) -> dict[str, Glyph]:
                 tuple((row << left) & 0xFFF for row in rows), width + layout.gap + narrow
             )
     return glyphs
+
+
+def italian_font(font: Mapping[str, Glyph]) -> dict[str, Glyph]:
+    return {
+        ch: Glyph(italian_accent_rows(font[base].rows, ch), font[base].advance)
+        for ch, base in ITALIAN_ACCENTS.items()
+    }
 
 
 def free_cells() -> list[int]:
@@ -1470,7 +1478,10 @@ def build(args: argparse.Namespace) -> dict[str, object]:
     if args.font:
         font = load_glyph_file(Path(args.font))
     else:
-        font = game_font(sheet, layout) | load_glyph_file(PLACEHOLDERS)
+        native_font = game_font(sheet, layout)
+        font = native_font | load_glyph_file(PLACEHOLDERS)
+        if args.italian:
+            font.update(italian_font(native_font))
     drawn = set().union(*(glyph_ids_in(raw) for raw in site_bytes.values()))
     cells, table, redrawn = place_font(sheet, layout, font, drawn)
     clash = sorted(code_glyph_ids(archive) & set(redrawn.values()))
@@ -1721,6 +1732,7 @@ def main() -> int:
         help="with --days, prefix each message with its speaker as inline text ('Boku: ')",
     )
     parser.add_argument("--font", help="a glyph file in placeholder-glyphs.txt's format")
+    parser.add_argument("--italian", action="store_true", help="add Italian accented vowels")
     parser.add_argument(
         "--movie-cues",
         default=str(CUE_FILE),

@@ -1,7 +1,7 @@
 # Style guide (PLAN `TRN-01`)
 
 **Status: in force, 2026-09-20.** Everything marked SETTLED BY CHARTER follows from README
-§ "Who this is for, and what kind of translation it is". Everything marked **SETTLED (Qn)** was
+§ "A chi si rivolge". Everything marked **SETTLED (Qn)** was
 ruled by Jay on 2026-09-20; the question as put, the options and his words are recorded in
 [QUESTIONS.md](QUESTIONS.md), which is a record, not policy — this file is the policy, and a
 change to it is made here with a dated note. One ruling (Q7, § 9) is an early default that Jay

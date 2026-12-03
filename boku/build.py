@@ -737,7 +737,7 @@ def lay_out(
     """Turn every entry of a translation into words, collecting the lints it failed.
 
     Nothing is shortened and nothing is dropped silently: a line that does not fit comes
-    back with its numbers and the caller decides (README § "Who this is for").
+    back with its numbers and the caller decides (README § "A chi si rivolge").
 
     `voice_subtitles` says the executable this build installs carries `asm/voice.asm`;
     without it a `(voice only)` row's English is refused, because nothing would draw it.

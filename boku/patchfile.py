@@ -144,9 +144,10 @@ def hashes_of(path: Path) -> Hashes:
     return Hashes(size=size, crc32=f"{crc:08x}", md5=md5.hexdigest(), sha1=sha1.hexdigest())
 
 
-def patch_stem(version: str) -> str:
+def patch_stem(version: str, *, italian: bool = False) -> str:
     """The scene's naming convention: `Game (Region) [T-En by <author> v<version>]`."""
-    return f"{GAME_NAME} [T-En {TEAM} v{version}]"
+    language = "It" if italian else "En"
+    return f"{GAME_NAME} [T-{language} {TEAM} v{version}]"
 
 
 def ppf_description(version: str, original_sha1: str, result_sha1: str) -> str:
@@ -287,6 +288,7 @@ def build_patches(
     version: str | None = None,
     original_name: str | None = None,
     ppf: bool = True,
+    italian: bool = False,
 ) -> PatchSet:
     """Write both patches, the manifest and the README into `out_dir`.
 
@@ -309,7 +311,7 @@ def build_patches(
 
     original_hashes = hashes_of(original)
     result_hashes = hashes_of(modified)
-    stem = patch_stem(version)
+    stem = patch_stem(version, italian=italian)
 
     with staged(out_dir, suffix="building") as stage:
         ppf_path = stage / f"{stem}.ppf" if ppf else None
@@ -340,6 +342,8 @@ def build_patches(
             ppf_path=ppf_path,
             xdelta_path=xdelta_path,
         )
+        if italian:
+            manifest["language"] = "Italian"
         write_contract(stage, manifest)
 
     return PatchSet(
@@ -496,6 +500,35 @@ def _readme(manifest: dict) -> str:
             f"  md5   : {side['md5']}\n"
             f"  sha1  : {side['sha1']}\n"
         )
+
+    if manifest.get("language") == "Italian":
+        commands = "\n".join(f"  {entry['apply']}" for entry in manifest["patches"])
+        return f"""{manifest["game"]} — Patch italiana
+{manifest["tool"]}
+
+IMMAGINE ORIGINALE
+  Usa un dump del tuo disco giapponese SCPS-10088, in formato BIN o IMG con
+  una traccia MODE2/2352. Per un CHD, estrai il BIN con chdman.
+  Verifica che lo SHA-1 del dump corrisponda al valore qui sotto.
+
+{block(original)}
+APPLICAZIONE
+  Sostituisci "{original["name"]}" con il percorso al tuo dump e usa uno
+  dei comandi qui sotto. boku apply-patch verifica gli hash tramite PATCH.json.
+
+{commands}
+
+RISULTATO
+  Lo SHA-1 atteso dell'immagine patchata con {manifest["tool"]} è {result["sha1"]}.
+  Apri nell'emulatore un CUE della traccia MODE2/2352 che punti al file patchato.
+
+{block(result)}
+FILE DELLA PATCH
+{listed}
+CREDITI E LICENZA
+  Adattamento dalla traduzione inglese di Jay McCarthy (jeapostrophe/boku-ps1).
+  Testi CC BY-SA 4.0. Sorgenti e licenze su https://github.com/Alexxanddr/boku-ps1-ita.
+"""
 
     return f"""{manifest["game"]} -- English translation patch
 {manifest["tool"]}
@@ -714,9 +747,9 @@ def apply_patch(
 # Command line
 
 
-def main_patch(original: Path, modified: Path, out_dir: Path) -> int:
+def main_patch(original: Path, modified: Path, out_dir: Path, *, italian: bool = False) -> int:
     try:
-        result = build_patches(original, modified, out_dir)
+        result = build_patches(original, modified, out_dir, italian=italian)
     except (PatchError, OSError) as error:
         print(f"boku patch: {error}")
         return 1

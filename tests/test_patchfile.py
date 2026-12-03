@@ -233,6 +233,7 @@ def test_two_builds_of_the_same_pair_are_byte_for_byte_identical(tmp_path, pair)
 
 def test_patch_stem_follows_the_scene_convention():
     assert patch_stem("0.1.0") == "Boku no Natsuyasumi (Japan) [T-En boku-ps1 v0.1.0]"
+    assert patch_stem("0.1.0", italian=True) == "Boku no Natsuyasumi (Japan) [T-It boku-ps1 v0.1.0]"
 
 
 def test_the_ppf_fingerprint_fits_a_fifty_byte_description():
@@ -241,12 +242,13 @@ def test_the_ppf_fingerprint_fits_a_fifty_byte_description():
 
 
 @needs_xdelta3
-def test_build_writes_both_patches_and_a_manifest_naming_both_sides(tmp_path, pair):
+@pytest.mark.parametrize("italian", [False, True])
+def test_build_writes_both_patches_and_a_manifest_naming_both_sides(tmp_path, pair, italian):
     original, modified = pair
     out = tmp_path / "patch"
-    result = build_patches(original, modified, out, version="9.9.9")
+    result = build_patches(original, modified, out, version="9.9.9", italian=italian)
 
-    stem = patch_stem("9.9.9")
+    stem = patch_stem("9.9.9", italian=italian)
     assert {path.name for path in out.iterdir()} == {
         f"{stem}.ppf",
         f"{stem}.xdelta",
@@ -263,12 +265,19 @@ def test_build_writes_both_patches_and_a_manifest_naming_both_sides(tmp_path, pa
     assert result.manifest_path == out / "PATCH.json"
 
     readme = (out / "README.txt").read_text()
+    title = "Patch italiana" if italian else "English translation patch"
+    assert title in readme.splitlines()[0]
     for side in (original, modified):
         digest = hashlib.sha1(side.read_bytes()).hexdigest()
         assert digest in readme, "a README that omits a side's SHA-1 cannot be checked against"
     # A player holding a patched image asks which version it is: the result block says so in
     # words, not only through the file name, which a player renames.
-    should_get = readme.split("WHAT YOU SHOULD GET", 1)[1].split("THE PATCHES THEMSELVES", 1)[0]
+    result_heading, files_heading = (
+        ("RISULTATO", "FILE DELLA PATCH")
+        if italian
+        else ("WHAT YOU SHOULD GET", "THE PATCHES THEMSELVES")
+    )
+    should_get = readme.split(result_heading, 1)[1].split(files_heading, 1)[0]
     said = [
         line
         for line in should_get.splitlines()

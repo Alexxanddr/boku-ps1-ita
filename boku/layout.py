@@ -16,7 +16,7 @@ Three things it will not do quietly
   text moved across a break to make it fit.
 * **Select boxes never change their line count.** `L` comes out of the executable
   (`g_select_lines`), not out of the data, so the options map 1:1 or it is an error.
-* **Nothing is cut to fit** (README § "Who this is for"). A page that needs more lines
+* **Nothing is cut to fit** (README § "A chi si rivolge"). A page that needs more lines
   than the box has, or a word wider than the box, is reported with its numbers; the
   English is returned unchanged and the build decides what to do about it.
 
@@ -424,7 +424,7 @@ def speaker_label(speaker: str) -> tuple[str, list[str]]:
     """
     if speaker in UNLABELLED_SPEAKERS:
         return "", []
-    unknown = [name for name in speaker.split(", ") if name not in SPEAKER_LABELS]
+    unknown = [name for name in speaker.split(", ") if name not in SPEAKER_LABELS | {"Papà", "Zio"}]
     return speaker, unknown
 
 

@@ -31,7 +31,7 @@ trial) → `PIPE` → `TRN-08` → `TRN` → `GFX` → `REL`. `RSH` informs all 
       sixteen disc questions), with its conclusions folded into the rows below — in-place
       length-preserving patching (`PIPE-04`), xdelta + PPF (`PIPE-05`), PCSX-Redux + Ghidra
       (`ENV-03`, `ENV-04`), one renderer hack per text surface (`TXT-05`), AI disclosure
-      (`REL-03`, README § "How the translation is made"). Where it recommends `.po` + Weblate
+      (`REL-03`, README § "Come nasce la traduzione"). Where it recommends `.po` + Weblate
       keyed on Japanese `msgid`s it is superseded by TECHNICAL principles 2 and 3. Its unanswered
       sub-questions (DMCA history of translation patches, no$psx under CrossOver) are closed
       as *no*: nothing in the plan depends on either.
@@ -465,7 +465,7 @@ trial) → `PIPE` → `TRN-08` → `TRN` → `GFX` → `REL`. `RSH` informs all 
       swap, ~8 KB on 483 maps; reclaim 5,120 bytes of dead dev path strings).
       Code-file arrays have no slack: relocate the array and patch its `lui`/`addiu` pairs.
       **Growth is this row's problem, never the translation's**
-      (README § "Who this is for"): relocate, use the filler sectors (`PIPE-04`), or write new
+      (README § "A chi si rivolge"): relocate, use the filler sectors (`PIPE-04`), or write new
       packing/compression and its MIPS decoder. Harmed: the player.
 - [x] **[PIPE-04]** **Image build.** DONE 2026-09-20: `./make.sh build-days` assembles the VWF
       (`tools/vwf/build_prototype.py --edits-only` → `build/vwf/edits.json`: 80 verified byte
@@ -1025,7 +1025,7 @@ a still plus the credits line texture (`research/data/texture-census.tsv` `credi
       fresh keeping its memory card (`SlotMeta.disc_identity`). Harmed (was): Jay, the first player.
 - [ ] **[REL-03]** **Public release.** GitHub Release as the primary home. The machinery is built
       (`REL-04`, `ca619fc`): the main download is the xdelta, the `.cue`, four hashes each side,
-      plain instructions (extract CHD → hash → patch), credits (README § "Related work") and a
+      plain instructions (extract CHD → hash → patch), credits (README § "Progetti collegati") and a
       plain statement of how the translation was made; the PPF is a separate, optional download
       (Jay, 2026-09-25: "if Millennium Kitchen wants we'll remove it") — `release --no-ppf` /
       `publish-release --withdraw-ppf` remove it in one step. v1 cut 2026-09-30 (tag `v1`,
@@ -1039,16 +1039,16 @@ a still plus the credits line texture (`research/data/texture-census.tsv` `credi
 - [x] **[REL-04]** **The release machinery.** DONE 2026-09-25 (`8158ad9`): `./make.sh release`
       refuses anything uncommitted, runs build-days, and writes `release/v<version>/` — xdelta +
       PPF against the Redump base, `PATCH.json`/`README.txt` (four hashes a side), the `.cue`,
-      `RELEASE-NOTES.md` (`boku/release-notes.md` + README § "How the translation is made" and §
-      "Related work and credit"), one zip carrying them under their real names — after applying
+      `RELEASE-NOTES.md` (`boku/release-notes.md` + README § "Come nasce la traduzione" and §
+      "Progetti collegati e crediti"), one zip carrying them under their real names — after applying
       each patch back through `apply_patch` to the built image. Version: HEAD's `v<version>` tag,
       else a git-describe snapshot that cannot be posted. `./make.sh publish-release DIR` prints
       the `gh release create --verify-tag` line and runs it only with `--yes`. Measured: stock
       xdelta3 reproduces the build; the build is deterministic across two runs; PPF 76.7 MB,
       xdelta 8.1 MB. Harmed (was): everyone who is not Jay.
-- [x] **[REL-06]** **"Which version do I have?"** DONE 2026-09-27 (`0b06861`): Jay, 2026-09-27 —
+- [x] **[REL-06]** **"Come riconoscere la versione"** DONE 2026-09-27 (`0b06861`): Jay, 2026-09-27 —
       a player holding a patched image cannot tell v1 from v2. RELEASE-NOTES.md and README.txt name
-      the patched `.bin`'s SHA-1 as the version's identity; README § "Which version do I have?" is
+      the patched `.bin`'s SHA-1 as the version's identity; README § "Come riconoscere la versione" is
       the table (input and patched SHA-1 per version), written by `./make.sh release-row` from the
       posted zip's `PATCH.json`, never by hand; `publish-release --yes` refuses unless the README on
       GitHub's default branch holds that row. Harmed (was): every player of a second release.

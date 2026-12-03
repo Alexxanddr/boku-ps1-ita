@@ -426,7 +426,7 @@ def test_the_build_and_the_lint_read_the_same_marks_off_every_message(
 def test_every_refused_line_says_which_member_and_by_how_much(days_manifest: dict):
     """A refusal is never a silent drop: it names the container and the numbers.
 
-    README § "Who this is for" -- space problems are solved with engineering, and the
+    README § "A chi si rivolge" -- space problems are solved with engineering, and the
     first step is knowing which container is out of room and by how many bytes.
     """
     for line_id, problems in days_manifest["lines_refused"].items():
