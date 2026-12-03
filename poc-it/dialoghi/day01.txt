@@ -4,6 +4,15 @@ E0171.1	Papà	È la prima volta che sta in campagna, in mezzo a tutta questa nat
 E0171.2	Papà	Su, presentati.
 E0171.3	Boku	Ciao, sono Boku.
 
+E0173.0	Boku	Alla mamma è venuto il pancione, perciò... // Da oggi starò da voi per un mese, fino alla fine delle vacanze estive. Grazie di ospitarmi.
+
+E0174.0	Boku	Alla mamma è venuto il pancione, perciò... // Da oggi starò da voi per un mese, fino alla fine delle vacanze estive. Grazie di ospitarmi.
+E0174.1	Zio	Piacere, Boku. Che viaggione! Sei stato bravo.
+
+E0175.0	Zio	Questa è casa Sorano e io sono lo zio Yusaku. // Da oggi fa' come se fossi a casa tua e gioca quanto vuoi.
+
+E0176.0	Zio	Bene, prima la sorella maggiore.
+
 E0112.0	Zio	Boku, è la prima volta che stai in una casa con la veranda?
 E0112.1	[SEL]	Sì | No
 E0112.2	Zio	Qui entra una brezza fresca dappertutto... // C'è anche un ventilatore, per sicurezza, ma lo usiamo di rado.
