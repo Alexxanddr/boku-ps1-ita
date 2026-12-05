@@ -27,3 +27,51 @@ E1912.2	Zio	Di un papà in pensiero per sua figlia che è nell'adolescenza...
 E1912.3	Boku	Adolescianza?
 E1912.4	Zio	Adolescenza.
 E1912.5	Zio	Quando eravamo adolescenti noi, il Giappone era ancora poverissimo, sai.
+
+E1910.0	Boku	Sono andato a trovare la Ragazza Lupo.
+E1910.1	Zio	Ah sì? È un tipo interessante, vero?
+E1910.2	Boku	Interessante... più che altro è una signorina strana.
+E1910.3	Zio	Ah ah ah, è vero.
+
+E1903.0	Boku	Moe-neechan, perché hai quell'aria triste?
+E1903.1	Zia	Su, su! Sbrighiamoci a mangiare.
+E1903.2	Zio	Allora, buon appetito!
+E1903.3	Shirabe, Moe, Boku, Zia	Buon appetito!
+
+E1930.0	Boku	Onee-chan, stai bene?
+E1930.1	Moe	...Sì, sto bene.
+E1930.2	Boku	La zia ha detto che succede a tutte le ragazze...
+E1930.3	Moe	......
+E1930.4	Boku	Dove ti fa male?
+E1930.5	Moe	I sogni, le speranze... // Tutte quelle cose sul futuro, ormai non me ne importa più niente.
+E1930.6	Boku	......
+E1930.7	Moe	Ti ho detto di lasciarmi in pace...
+
+E1931.0	Moe	Onee-chan ha deciso. Scusa se ho fatto preoccupare anche te, Boku...
+E1931.1	Moe	Voglio approfittarne... e mettermi a dieta sul serio!
+
+E1940.0	Shirabe	Cosa vendono al negozio di caramelle dalle tue parti?
+E1940.1	Boku	Carte da menko, palline e botti a grilletto.
+E1940.2	Shirabe	Ah, tutto qui? Roba che non si mangia. // Io sono arrivata benissimo alla mia età senza avere niente di tutto questo...
+E1940.3	Boku	Accidenti, voi di campagna non sapete proprio com'è un negozio di caramelle.
+E1940.4	Shirabe	Proprio così.
+E1940.5	Boku	Vendono anche un sacco di caramelle, sai...
+E1940.6	Shirabe	Che caramelle vendono?
+E1940.7	Boku	Eheh, non te lo dico! // Tanto stai benissimo anche senza saperlo, no?
+
+E1941.0	Boku	Ehi, ma non fanno sempre gli stessi programmi?
+E1941.1	Shirabe	Eh? Be', certo.
+E1941.2	Boku	Cosa? Qui ci sono solo tre canali?
+
+E1904.0	Zio	Grazie per la cena.
+E1904.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E1904.2	Boku	Senti, zio... // posso credere a tutto quello che vedo coi miei occhi e sento con le mie orecchie?
+E1904.3	Zio	Mmm, che domanda difficile. Per esempio...
+E1904.4	Zio	Vediamo se mi viene in mente un buon esempio...
+E1904.5	Zia	Mm-mm... ce l'ho io. // Per esempio, a volte Yusaku mi sembra proprio un bravo papà, // altre volte uno sciatto, uno smidollato, un caso disperato... // Un signore di mezza età buono a nulla.
+E1904.6	Boku	Oggi io... ho visto un fantasma.
+E1904.7	Shirabe	...Non dire in giro certe cose.
+E1904.8	Zia	Be', io ti credo.
+E1904.9	Zio	Da piccolo anch'io, una notte che nevicava, ho creduto che fossero arrivati gli extraterrestri...
+E1904.10	Zia	E cos'era davvero?
+E1904.11	Zio	Da grande, ero al cinema a vedere un vecchio film americano, // e a un certo punto ho visto una scena identica a come la ricordavo...

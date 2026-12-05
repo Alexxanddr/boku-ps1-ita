@@ -18,3 +18,6 @@ nikki@NIKKI_046	Una tenda rosso acceso sulla riva dello stagno. Chi l'ha messa l
 nikki@NIKKI_047	Moe-neechan ha letto la lettera. È tutta giù. Che le prende? Il cuore delle ragazze è complicato.
 nikki@NIKKI_022	Nel bosco c'era una cosa strana che mi ha ululato contro. Insomma, che paura. Sono scappato più forte che potevo.
 nikki@NIKKI_049	Tum! Tum tum! Una signorina nuova. È così bella che me ne vanterò con papà. Ma con la mamma è un segreto.
+nikki@NIKKI_051	Non mi crede proprio nessuno. Farò il cattivo, ma solo un pochino. Un pochino.
+nikki@NIKKI_052	Lo zio, la zia e Moe-neechan fanno una riunione. È per via dell'adolescianza, sapete.
+nikki@NIKKI_050	Moe-neechan è ancora giù. Chi ci capisce qualcosa nel cuore delle ragazze?

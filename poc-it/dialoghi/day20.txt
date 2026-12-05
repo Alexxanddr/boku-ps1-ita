@@ -1,0 +1,74 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E2006.0	Moe	Ho deciso! // Non farò né le superiori né l'università. Voglio vivere qui per tutta la vita...
+E2006.1	Zia	Puoi sempre tornare a Tsukiyono dopo le superiori, no? // Anche a Sagi-no-sato c'è un sacco di lavoro.
+E2006.2	Moe	È che... non ci credo più, davvero! // Non ho più fiducia in me, né voglia, né speranze. Niente... // ...Papà, dicevi sempre che si può vivere come ci dice il cuore, // che se lo si vuole con tutte le forze si può diventare chi si vuole... // Che chi continua a fallire si piace così, // e chi continua a tormentarsi lo fa perché gli piace... // Quindi se vivi credendo nella tua forza, diventi forte davvero, // e qualunque cosa desideri, un giorno puoi farla avverare.
+E2006.3	Zio	Ma non penserai mica che papà ti abbia raccontato bugie, vero, Moe?
+E2006.4	Moe	Certo che no! // Solo che... un sogno che hai inseguito tanto può andare in pezzi con una facilità incredibile. L'ho scoperto io... // E quando va in pezzi, è tutto troppo triste... // Sai una cosa?! Mi basta respirare per sentirmi giù, mi fanno male le articolazioni e...
+E2006.5	Zia	Con i voti che hai, entrare alle superiori // non mi sembra un sogno così difficile, no?
+E2006.6	Zio	Eh? Su questo avrei da ridire.
+E2006.7	Moe	Perché ormai nel mondo dei grandi come te, papà, // i problemi che mi faccio io li avete già risolti da un pezzo, vero?
+E2006.8	Zio	Sono gli esami d'ammissione che non vuoi fare?
+E2006.9	Moe	......
+E2006.10	Zio	Non vuoi... dirmi perché?
+E2006.11	Zio	Le a-articolazioni?
+E2006.12	Zio	Mm-mm, e poi... // per farsi strada nel mondo non serve per forza un diploma, // e una ragazza come te, Moe, può farsi una cultura anche da sé, senza continuare la scuola. // Però, se non ti prendi un po' di tempo per mettere in ordine le idee, // ho paura che finirai per pentirtene.
+E2006.13	Moe	Ma tu e la mamma non siete giusti!
+
+E2060.0	Boku	Allora ti piace dipingere, signorina.
+E2060.1	Saori	......Sì, mi piace.
+E2060.2	Boku	Perché?
+E2060.3	Saori	Eh? Così mi prendi alla sprovvista, però... // Mmm... dipingere è esercitare l'occhio a vedere le cose. // E così impari anche a conoscere te stessa... // E poi, se guardi a lungo qualcosa con attenzione, il cervello è contento, sai.
+E2060.4	Boku	Davvero?
+E2060.5	Saori	Tsk. I bambini si bevono tutto.
+E2060.6	Saori	Ah... mi sono dimenticata di comprare i colori che stanno finendo.
+
+E2002.0	Zio	Chi l'avrebbe detto che avrebbe rinunciato perfino alle superiori... // Papà pensava che Moe fosse un po' più matura...
+
+E2020.0	Zia	Nostra figlia ha tirato fuori un bel caratterino.
+E2020.1	Zia	Si vede che ha due genitori eccezionali.
+
+E2012.0	Zio	Uff......
+E2012.1	Boku	Che c'è?
+E2012.2	Zio	Alla tua età // papà e mamma ti sembrano ancora perfetti, vero?
+E2012.3	Boku	Non ho mica capito.
+E2012.4	Zio	I genitori dello zio... // Almeno fino a dopo i trent'anni, // lo zio non riusciva a scorgere in loro un difetto umano o una grossa bugia... // In un certo senso erano quasi perfetti... // Adesso tocca allo zio fare il genitore, // ed ecco che sua figlia di quindici anni gli sfonda la prima linea...
+E2012.5	Boku	...Hai perso?
+E2012.6	Zio	Può darsi... // Ma forse i genitori sono sempre stati così.
+E2012.7	Zio	Oggi anche la brezza in veranda sembra soffiare senza convinzione...
+
+E2010.0	Zio	Senti... Boku, che lavoro ti piacerebbe fare da grande?
+E2010.1	Boku	Eh? // Io... // ci sto pensando...
+
+E2031.0	Moe	Onee-chan è terribilmente crudele di natura...
+E2031.1	Boku	Perché?
+E2031.2	Moe	Uff... Sono troppo sincera.
+E2031.3	Moe	...Cosa devo fare?
+
+E2040.0	Shirabe	Perché le formiche operaie, senza mai lamentarsi, // lavorano giorno dopo giorno per la formica regina?
+E2040.1	Boku	E io che ne so?
+E2040.2	Shirabe	Eheh... Shirabe lo sa.
+E2040.3	Boku	......
+E2040.4	Shirabe	Perché la regina è l'unica femmina del formicaio!
+
+E2041.0	Boku	Ehi, ma la TV... ha davvero solo tre canali?
+E2041.1	Shirabe	Eh? Da te ce ne sono di più?
+E2041.2	Shirabe	Sono già più di quelli che avevamo prima...
+
+E2004.0	Zio	Grazie per la cena.
+E2004.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E2004.2	Saori	Yusaku-san, Kaa-san, sono venuta a farmi il bagno.
+E2004.3	Saori	Kaa-san, mi scusi se disturbo a quest'ora.
+E2004.4	Zia	Ma figurati. Fai come se fossi a casa tua e goditi il bagno.
+E2004.5	Saori	Grazie mille.
+E2004.6	Saori	Oh? Piacere di conoscerti...
+E2004.7	Zia	È il figlio di mio fratello maggiore. La sua mamma sta per partorire, così lo teniamo noi...
+E2004.8	Boku	...S-sono Boku.
+E2004.9	Saori	Oh, io sono Saori. Buonasera! Eheh... ma che carino.
+E2004.10	Boku	Carino?
+E2004.11	Shirabe	Eheh, ma che carino.
+E2004.12	Saori	Ehi, Boku, sei seduto al posto del festeggiato! Bravo!
+E2004.13	Boku	Bravo?
+E2004.14	Shirabe	Qui c'è qualcuno tutto agitatooo...
+
+E2061.0	(voice only)
+E2061.1	Saori	Oh, chi c'è? Scusa, è occupato.
