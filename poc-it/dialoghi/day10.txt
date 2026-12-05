@@ -1,0 +1,31 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E1021.0	Zia	Oh... Sta finendo il mirin. // Be', magari domani.
+
+E1020.0	Zia	Moe ha detto: "Per Boku il divieto è tolto!", sai. // Eh eh... Chissà cosa le sarà preso. // Se sei curioso, perché non vai a vedere in camera sua?
+E1020.1	Zia	Salsa di soia... zenzero... zucchero... // ...E il pesce come lo faccio?
+E1020.2	Zia	Anche oggi tira un bel venticello.
+
+E1012.0	Zio	Kaoru, birra!
+E1012.1	Zia	Se pulisci i fornelli, potrei pensarci.
+E1012.2	Zio	Va bene. Con la forza del pensiero... Birra, vieni a me...
+E1012.3	Zio	Uff... Adesso ho ancora più sete.
+
+E1013.0	Zio	Kaoru, mi porti una birra?
+E1013.1	Zio	Kaoru, dai.
+E1013.2	Zia	Se te la porto, quanto mi dai?
+E1013.3	Zio	E allora è deciso. Adesso non me la vado a prendere neanche da solo, per principio.
+E1013.4	Zia	Per me non c'è problema.
+E1013.5	Zio	"Non c'è problema"... E io che ho sete?
+
+E1031.0	Moe	Eh eh eh... In questo momento Onee-chan // è tutta presa a scrivere una cosa molto, molto importante.
+E1031.1	Moe	Domani... chissà se sarà sereno?
+
+E1040.0	Boku	Qual è il tuo piatto preferito della mensa? Il mio è la balena fritta!
+E1040.1	Shirabe	Quelli di Shirabe sono... l'insalata di harusame e lo stufato al curry!
+E1040.2	Shirabe	La balena è dura, sai. // A volte la sto ancora masticando quando ricominciano le lezioni...
+
+E1041.0	Boku	Che tipi di pane vi danno a mensa?
+E1041.1	Shirabe	Mmm, c'è il panino koppe-chan, a volte il pane a fette...
+E1041.2	Boku	Margarina e marmellata ve le danno solo col pane a fette?
+E1041.3	Shirabe	Sì, esatto... // E a volte... una o due volte al mese, c'è il pane fritto!
+E1041.4	Shirabe	Quando c'è il pane fritto, sono così conteeenta!

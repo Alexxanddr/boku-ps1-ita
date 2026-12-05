@@ -1,0 +1,22 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E1202.0	Zia	È arrivato il monaco.
+E1202.1	Zio	La ringrazio di venire ogni anno fin quassù, in mezzo ai monti.
+E1202.2	Monaco	Ma si figuri, si figuri. Così mi guadagno il mio riso.
+
+E1220.0	Boku	Senti, quand'è morto il vostro Onii-chan?
+E1220.1	Zia	...Tre anni fa.
+E1220.2	Boku	Mmm.
+E1220.3	Zia	Boku, allora avevi il mashin, perciò non sei potuto venire al funerale.
+E1220.4	Boku	La macchina?
+E1220.5	Zia	...Non proprio.
+E1220.6	Zia	Mashin vuol dire morbillo.
+
+E1210.0	Zio	Quel monaco ci sa proprio fare con le battute, eh?
+E1210.1	Boku	Sì.
+E1210.2	Zio	Non si direbbe, ma quel monaco ha quasi sessant'anni.
+
+E1212.0	Zio	Ken-bo è allegro come sempre... // Quest'anno la banda di scimmie della montagna non si è fatta viva, dopotutto.
+E1212.1	Boku	Qui vengono le scimmie?
+E1212.2	Zio	Certo che vengono. Qui siamo in mezzo ai monti. // Le scimmie girano per le valli qui intorno, facendo il giro ogni due o tre anni. // Ma sono sempre i cinghiali a fare più danni ai campi.
+E1212.3	Zio	Me ne accorgo solo ora... Ken-bo non starà mica diventando calvo?
+E1212.4	Zio	Ken-bo è con noi da quando abitavamo a Tokyo. // Ormai è un vecchietto. // Bisogna essere gentili con gli anziani.

@@ -216,6 +216,23 @@
   riapplicate al dump verificato, riproducono l'immagine byte per byte.
   SHA-1 `1a6a6d7b80a0e612ca7f6f56d95267195b51ff2f`.
 
-## Prossimo lotto · Giorno 10
+## 5 dicembre 2026 · Giorni 10 e 11 completati e apertura del giorno 12
 
-Riparti da `E1021` in `translation/days/day10.txt`.
+- Giorni 10 e 11: tutti gli eventi con testo in `day10.txt` e
+  `day11.txt`, dalla lettera di Moe alle stelline in veranda.
+  Tradotte `NIKKI_038` e `NIKKI_039`.
+- `E1202`, `E1220`, `E1210` e `E1212`: l'arrivo del monaco,
+  il ricordo di Onii-chan e Ken-bo. Verificato in giapponese il gioco
+  di parole fra `mashin` e «macchina».
+- Visto `E1101` in PCSX-ReARMed con BIOS HLE. Le scene delle
+  stelline sono state controllate in anteprima.
+- Completate 90 righe con testo .
+  Verificati ID, ordine, opzioni e pause. Lint dei dialoghi senza
+  errori o avvisi e 115 pagine d'anteprima senza sforamenti.
+- La build ha accettato 784 righe con testo. PPF e xdelta,
+  riapplicate al dump verificato, riproducono l'immagine byte per byte.
+  SHA-1 `7a4c64393168257dad4c87496f4d1c91e6d23ef4`.
+
+## Prossimo lotto · Giorno 12, commemorazione
+
+Riparti da `E1203` in `translation/days/day12.txt`.

@@ -1,0 +1,61 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E1121.0	Zia	Aah! Moe ha comprato olio per l'insalata invece del mirin! // Oh, nooo! // Il mio pesce in umido è diventato un pesce alla mugnaia!
+
+E1130.0	Moe	Eh eh eh... // A dire il vero oggi Onee-chan è proprio felice...
+E1130.1	Boku	Perché?
+E1130.2	Moe	Perché sì.
+E1130.3	Moe	Perché sono felice, ecco perché.
+
+E1172.0	Moe	Ah, sta arrivando un altro domani...
+
+E1101.0	Zio	Boku, domani viene un monaco a casa dello zio, // e finché è qui tu rimani a casa. Non andare in giro a giocare.
+E1101.1	Boku	Eh? Perché viene un monaco?
+E1101.2	Zio	Vedi, domani... // è l'anniversario della morte di un ragazzo // che un tempo faceva parte della famiglia dello zio.
+E1101.3	Zia	Anche a casa tua, Boku, // a volte viene un monaco per l'anniversario della morte del nonno, vero?
+E1101.4	Boku	...Sì.
+E1101.5	Zio	Allora, buon appetiiito!
+E1101.6	Shirabe, Moe, Boku, Zia	Buon appetiiito!
+
+E1102.0	Zio	Grazie per la colazione.
+E1102.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
+E1102.2	Moe	Oggi vado a Sagi-no-sato a spedire una lettera. Vi serve altro?
+E1102.3	Zia	Oh, ci vai? // Allora passa da Yamashita a prendere del mirin.
+E1102.4	Moe	Ricevuto!
+
+E1120.0	Zia	Una lettera importante, importante...
+E1120.1	Boku	Ehi, che canzone è?
+E1120.2	Zia	Eh? Eh eh... La canzone della lettera importante!
+E1120.3	Zia	Una lettera importante, importante...
+
+E1112.0	Zio	Vorrei spaccare ancora un po' di legna prima di accendere il forno a fine mese. // Mi conviene comprare subito un'accetta nuova e buttare quella vecchia che ho messo nel capanno...
+E1112.1	Zio	A proposito, l'accetta che avevo messo nel capanno è sparita. // Mica sarà venuto un orso dal collare a portarsela via...
+E1112.2	Zio	Mmm... Che bel suono fa il campanellino... Che bel venticello...
+
+E1131.0	Moe	Le stelline fanno un po' di tristezza, eh?
+E1131.1	Boku	Quale sarà mai il motivo?
+E1131.2	Moe	Mmm...
+E1131.3	Moe	Eh eh... // Forse perché a fissarle ti si incrociano gli occhi.
+E1131.4	Boku	...Eh?
+E1131.5	Moe	Ah, sta arrivando un altro domani...
+
+E1140.0	Boku	A te non fanno venire mal di pancia gli spaghetti morbidi della mensa? Sono così unti.
+E1140.1	Shirabe	Eh? A me non è mai successo.
+E1140.2	Boku	Però mi piacciono. // Si sente l'odore già dalla terza ora.
+E1140.3	Shirabe	Da noi a scuola... // il pane è più piccolo solo quando ci sono gli spaghetti morbidi. Lo chiamano "pane da dieta".
+
+E1141.0	Shirabe	Quando metti un fuoco d'artificio nel secchio d'acqua, fa il verso di Ultraman.
+E1141.1	Shirabe	A te non sanno di fuochi, le mani?
+
+E1104.0	Zio	Grazie per la cena.
+E1104.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E1104.2	Moe	Ah, oggi ho portato un regalino da Sagi-no-sato.
+E1104.3	Shirabe	Cos'è? Cos'è?
+E1104.4	Moe	Allora, dopo cena tutti in veranda!
+E1104.5	Shirabe	Cos'è? Cos'èèè?
+E1104.6	Zia	Eh eh eh... Boku, ti mettiamo uno yukata?
+E1104.7	Boku	Eh?
+
+E1105.0	Boku	Dammene una.
+E1105.1	Shirabe	Tieni, allora.
+
+E1171.0	Moe	Uffa, mi è finito il fumo negli occhi...
