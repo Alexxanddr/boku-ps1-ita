@@ -183,6 +183,22 @@
   riapplicate al dump verificato, riproducono l'immagine byte per byte.
   SHA-1 `14e7b16b60e7646217761b4f58c241cf67cd5c05`.
 
-## Prossimo lotto · Giorno 7
+## 5 dicembre 2026 · Giorno 7, dagli aquiloni al sumo
 
-Riparti da `E0701` in `translation/days/day07.txt`.
+- `E0701`, `E0720`, `E0740`, `E0710`: la colazione, il bucato,
+  il dialogo con Shirabe e gli otto aquiloni in laboratorio.
+- `E0733`, `E0780`, `E0786`, `E0750–E0753`, `E0761–E0763`:
+  i fiori per Moe e i consigli di Guts e Fat. Tradotta `NIKKI_031`.
+- Visto `E0701` in PCSX-ReARMed con BIOS HLE, con la visita alla
+  collina registrata nel salvataggio. I nomi degli aquiloni coincidono
+  nelle richieste e nelle conferme di consegna.
+- Completate 101 righe con testo .
+  Verificati ID, ordine, opzioni e pause. Lint dei dialoghi senza
+  errori o avvisi e 185 pagine d'anteprima senza sforamenti.
+- La build ha accettato 611 righe con testo. PPF e xdelta,
+  riapplicate al dump verificato, riproducono l'immagine byte per byte.
+  SHA-1 `2ad6f7a101e5db1186d74a3f68ef42f0bcc6a7af`.
+
+## Prossimo lotto · Giorno 7, consigli di Quattrocchi
+
+Riparti da `E0771` in `translation/days/day07.txt`.

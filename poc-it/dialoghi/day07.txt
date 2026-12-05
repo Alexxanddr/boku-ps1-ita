@@ -1,0 +1,115 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E0701.0	Boku	Ieri sono salito fin sulla cima della collina. // C'era un panorama bellissimo.
+E0701.1	Moe	Un bel panorama... Allora forse quella collina laggiù?
+E0701.2	Zio	Sì, proprio quella.
+E0701.3	Zio	Quando questi ragazzi erano molto, molto più piccoli, // salivamo tutti in cima a quella collina a far volare gli aquiloni. // ...Ci sono! Sullo scaffale in soggiorno c'è un libro sugli aquiloni che abbiamo comprato allora. // Vuoi che lo zio te ne costruisca uno?
+E0701.4	Boku	Evviva! Grazie, zio!
+E0701.5	Zio	Allora sfoglia il libro e scegli l'aquilone che vuoi! // Poi, durante il giorno, vieni in laboratorio a dirmi quale hai scelto.
+E0701.6	Boku	Sì, farò così.
+E0701.7	Zio	Allora, buon appetiiito!
+E0701.8	Shirabe, Moe, Boku, Zia	Buon appetiiito!
+
+E0720.0	Boku	Zia, stendi il bucato fuori quasi tutti i giorni. // Com'è che hai la pelle così chiara?
+E0720.1	Zia	Mmm, chissà come mai. // Forse perché mangio tanta frutta con la vitamina C. // E ogni tanto, per schiarirmi la pelle, mi lavo la faccia con escrementi d'usignolo.
+E0720.2	Boku	Escrementi d'usignolo? // Allora esiste davvero una cosa del genere... // La cacca?
+E0720.3	Zia	Proprio così.
+E0720.4	Boku	Cacca d'usignolo... Ma esiste per davvero?
+E0720.5	Zia	Certo. Tutte le donne lo sanno.
+
+E0740.0	Shirabe	Chissà che corona porta una formica regina.
+E0740.1	Boku	Lo sai cos'è la cacca d'usignolo?
+E0740.2	Shirabe	Certo che lo so. // Si dice di uno che va sempre in giro appiccicato a qualcun altro, no? // Shirabe sa tutto, dopotutto.
+E0740.3	Shirabe	Chissà che vestito porta una formica regina.
+
+E0710.0	Boku	Senti, zio.
+E0710.1	Zio	Mmm... Che c'è?
+E0710.2	Boku	Ma al tornio non gira la testa?
+E0710.3	Zio	Ah ah ah... Lo zio non ci si è mai fatto girare sopra, perciò chi lo sa?
+E0710.4	Boku	Ma col tornio che gira si può acchiappare un libellulone?
+E0710.5	Zio	No, non si puooò!
+E0710.6	Zio	Il primo a pensare di far girare un tornio per fare le ciotole del riso... // doveva essere una persona in gamba, con una mente molto elastica, eh?
+E0710.7	Boku	Eh? Allora non l'hai inventato tu, zio?
+E0710.8	Zio	Congratulazioni, Boku! // Si vedeva il tuo aquilone volare alto alto perfino da questo giardino. // Come premio ti costruirò il prossimo. Va' a sceglierlo.
+E0710.9	Zio	Quando vuoi che ti faccia un aquilone, scegli quello che ti piace dal libro in soggiorno.
+E0710.10	Zio	Li hai fatti volare tutti alto alto, fino all'ultimo, quello difficile. // Boku, mi sa che ormai sei parecchio più bravo dello zio a far volare gli aquiloni. // Comincio a sentire che potrò contare su di te.
+E0710.11	Zio	Mi pare che tu voglia un aquilone, ma mi dispiace. // Anche a cominciare ora, non sarebbe pronto prima che tu vada via.
+E0710.12	Zio	Fa' del tuo meglio per far volare in alto l'aquilone dello zio.
+E0710.13	Zio	L'aquilone dello zio dovrebbe volare un po' più su di così... // Se lo mandi abbastanza in alto da vederlo da qui, ti faccio il prossimo.
+E0710.14	Zio	È difficile far volare un aquilone? Comunque fallo salire, molto più su. // Vedrai che riuscirò a vederlo perfino dalla finestra del laboratorio.
+E0710.15	Zio	Quello che ti ho dato l'altro giorno è l'ultimo aquilone. Fa' del tuo meglio per mandarlo in alto.
+E0710.16	Zio	Oh? Vediamo, vediamo... Allora vuoi l'aquilone quadrato? // Bene, bene... Dammi un paio di giorni.
+E0710.17	Zio	Oh? Vediamo, vediamo... Allora vuoi l'aquilone Nina? // Bene, bene... Dammi un paio di giorni.
+E0710.18	Zio	Oh? Vediamo, vediamo... Allora vuoi l'aquilone a cicala? // Bene, bene... Dammi un paio di giorni.
+E0710.19	Zio	Oh? Vediamo, vediamo... Allora vuoi l'aquilone a uccello? // Bene, bene... Dammi un paio di giorni.
+E0710.20	Zio	Oh? Vediamo, vediamo... Allora vuoi l'aquilone a carpa? // Bene, bene... Dammi un paio di giorni.
+E0710.21	Zio	Oh? Vediamo, vediamo... Allora vuoi l'aquilone ad aeroplano? // Bene, bene... Dammi un paio di giorni.
+E0710.22	Zio	Oh? Vediamo, vediamo... Allora vuoi l'aquilone a treno? // Bene, bene... Dammi un paio di giorni.
+E0710.23	Zio	Oh? Vediamo, vediamo... Allora vuoi l'aquilone di Boku? // Bene, bene... Dammi un paio di giorni.
+E0710.24	Zio	Mi pare che tu voglia un aquilone, ma mi dispiace. // Anche a cominciare ora, non sarebbe pronto prima che tu vada via.
+E0710.25	Zio	L'aquilone non è ancora prooonto. // Abbi ancora un po' di pazienza.
+E0710.26	Zio	Boku, il tuo aquilone è pronto.
+E0710.27	Zio	Boku, questo è l'ultimo aquilone. Finalmente è pronto!
+E0710.28	Boku	Grazie, zio.
+E0710.29	Zio	Allora, per adesso il tuo obiettivo // è far volare quell'aquilone alto alto, così alto che si veda dal giardino.
+E0710.30	Boku	Sì! Lascia fare a me, zio! // Ce la metterò tutta.
+E0710.31	(unlabelled)	Hai preso l'aquilone quadrato.
+E0710.32	(unlabelled)	Hai preso l'aquilone Nina.
+E0710.33	(unlabelled)	Hai preso l'aquilone a cicala.
+E0710.34	(unlabelled)	Hai preso l'aquilone a uccello.
+E0710.35	(unlabelled)	Hai preso l'aquilone a carpa.
+E0710.36	(unlabelled)	Hai preso l'aquilone ad aeroplano.
+E0710.37	(unlabelled)	Hai preso l'aquilone a treno.
+E0710.38	(unlabelled)	Hai preso l'aquilone di Boku.
+
+E0733.0	Boku	Eh, Onee-chan... Che fai qui?
+E0733.1	Moe	Oh, questi? Be'... // Volevo ringraziare chi mi insegna a suonare il clarinetto... // Così stavo raccogliendo dei fiori da mettere sotto pressa.
+E0733.2	Boku	Mmm, Onee-chan, sembri una signora.
+E0733.3	Moe	Eh? Eh eh eh... Grazie, Boku. // Però, sai, questi fiori sono un po' speciali.
+E0733.4	Boku	Eh! Perché?
+E0733.5	Moe	Ah ah ah, questo si chiama se-gre-to. // ...Comunque, fa bel tempo da un saaacco, vero?
+
+E0780.0	Moe	A me... nelle giornate col cielo azzurro come oggi, // piace il fresco della brezza che ogni tanto viene dall'ombra degli alberi... // Il vento porta il profumo intenso del bosco... // Se potessi, resterei per sempre qui, nel verde fitto del bosco... // A vivere tranquilla, senza pensare a nieeente... // Poi, senza accorgermene... sarei diventata una vecchietta. // ...Mi piacerebbe così.
+E0780.1	Moe	Senti, Boku, aiutami a cercare dei fiori da pressare. // Io... sono negata a scegliere.
+E0780.2	Moe	Questi botton d'oro gialli... // se ne trovi uno carino, portamelo.
+E0780.3	Boku	Sì, ho capito, Onee-chan.
+
+E0786.0	Moe	È un botton d'oro giallo.
+E0786.1	Moe	Va beeene, grazie.
+E0786.2	Moe	Mmm, Boku... Direi che bastano. // Grazie della mano. // E abbiamo chiacchierato di tante cose. Oggi mi sono proprio divertita.
+E0786.3	Boku	Sì, anch'io mi sono divertito. // ...Onee-chan?
+E0786.4	Moe	Mmm? Che c'è?
+E0786.5	Boku	Diventa... una vecchietta carina, va bene?
+E0786.6	Moe	...Ah ah ah ah! // Ci proverò. Ci vediamo.
+
+E0750.0	Fat	Oh, ecco una preda facile per il sumo degli insetti.
+E0750.1	Guts	Intanto va' a sederti a quel tavolo! // Le regole le capisci da solo appena giochi.
+
+E0751.0	Guts	Nel sumo degli insetti... // perdi se il tuo insetto esce dal ring o se finisce le forze e si ribalta. // E un insetto che ha perso non lo puoi più usare per quel giorno, capito? // Tanto, appena un insetto perde, tutti lo mettono in lista per gli scambi. // Se ne vedi uno che vuoi, vinci e costringili a metterlo in lista.
+E0751.1	Guts	Vedi il gessetto accanto al ring? // Scrivi lì quanto forte vuoi che sia l'insetto che schieriamo. // Sei ancora alle prime armi, Boku-chan, quindi schieriamo quello che ci chiedi. // A proposito, per ogni specie chiamiamo Re quello più grosso e forte.
+E0751.2	Guts	Però puoi chiedere un Re per un solo incontro al giorno. // Perché per quanto sia grosso e forte un insetto, // se continui a sfidarlo, prima o poi perde, no?
+
+E0752.0	Guts	Prima dell'incontro, prova a dare dei colpetti sul dorso del tuo insetto mentre è sul ring. // Così si arrabbia e diventa più forte. // Ma se esageri, gli togli troppe forze e ottieni l'effetto contrario.
+E0752.1	Guts	Nel sumo degli insetti... // perdi se il tuo insetto esce dal ring o se finisce le forze e si ribalta. // E un insetto che ha perso non lo puoi più usare per quel giorno, capito? // Tanto, appena un insetto perde, tutti lo mettono in lista per gli scambi. // Se ne vedi uno che vuoi, vinci e costringili a metterlo in lista.
+E0752.2	Guts	Vedi il gessetto accanto al ring? // Scrivi lì quanto forte vuoi che sia l'insetto che schieriamo. // Sei ancora alle prime armi, Boku-chan, quindi schieriamo quello che ci chiedi. // A proposito, per ogni specie chiamiamo Re quello più grosso e forte.
+E0752.3	Guts	Però puoi chiedere un Re per un solo incontro al giorno. // Perché per quanto sia grosso e forte un insetto, // se continui a sfidarlo, prima o poi perde, no?
+
+E0753.0	Guts	Se i nostri insetti più forti cominciano a perdere uno dopo l'altro contro i tuoi, Boku-chan, // ci mettiamo d'impegno e ne troviamo di ancora più forti!
+E0753.1	Guts	Prima dell'incontro, prova a dare dei colpetti sul dorso del tuo insetto mentre è sul ring. // Così si arrabbia e diventa più forte. // Ma se esageri, gli togli troppe forze e ottieni l'effetto contrario.
+E0753.2	Guts	Nel sumo degli insetti... // perdi se il tuo insetto esce dal ring o se finisce le forze e si ribalta. // E un insetto che ha perso non lo puoi più usare per quel giorno, capito? // Tanto, appena un insetto perde, tutti lo mettono in lista per gli scambi. // Se ne vedi uno che vuoi, vinci e costringili a metterlo in lista.
+E0753.3	Guts	Vedi il gessetto accanto al ring? // Scrivi lì quanto forte vuoi che sia l'insetto che schieriamo. // Sei ancora alle prime armi, Boku-chan, quindi schieriamo quello che ci chiedi. // A proposito, per ogni specie chiamiamo Re quello più grosso e forte.
+E0753.4	Guts	Però puoi chiedere un Re per un solo incontro al giorno. // Perché per quanto sia grosso e forte un insetto, // se continui a sfidarlo, prima o poi perde, no?
+
+E0761.0	Fat	Ah ah ah, gli insetti sono incredibili! // Appena finisce un incontro, è come se gli tornassero tutte le forze.
+E0761.1	Fat	Basta guardare il sottoscritto per capirlo. Anche tra gli insetti, quelli più grossi sono più forti.
+E0761.2	Fat	Ma secondo me il più forte di tutti è il caro scarabeo rinoceronte.
+
+E0762.0	Fat	Il sumo degli insetti funziona come il nostro. Più vinci e più diventi forte.
+E0762.1	Fat	Ah ah ah, gli insetti sono incredibili! // Appena finisce un incontro, è come se gli tornassero tutte le forze.
+E0762.2	Fat	Basta guardare il sottoscritto per capirlo. Anche tra gli insetti, quelli più grossi sono più forti.
+E0762.3	Fat	Ma secondo me il più forte di tutti è il caro scarabeo rinoceronte.
+
+E0763.0	Fat	Dipende dalla specie, ma alcuni sfoderano una gran mossa di rimonta proprio sul bordo del ring!
+E0763.1	Fat	Il sumo degli insetti funziona come il nostro. Più vinci e più diventi forte.
+E0763.2	Fat	Ah ah ah, gli insetti sono incredibili! // Appena finisce un incontro, è come se gli tornassero tutte le forze.
+E0763.3	Fat	Basta guardare il sottoscritto per capirlo. Anche tra gli insetti, quelli più grossi sono più forti.
+E0763.4	Fat	Ma secondo me il più forte di tutti è il caro scarabeo rinoceronte.
