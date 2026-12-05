@@ -1,0 +1,69 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+
+E2820.0	Zia	Oh! La scia di un aereo!
+E2820.1	Boku	Eh? Dove, dove?
+E2820.2	Zia	Se un giorno la zia dovesse rinascere, // le piacerebbe anche fare la pilota di un jumbo jet.
+E2820.3	Boku	Eh? Ma... // di solito le donne non vogliono fare le hostess?
+E2820.4	Zia	No... io farei la pilota. Senza pensarci due volte.
+
+E2812.0	Zio	Sulla pelle si sente già il vento d'autunno...
+E2812.1	Zio	Il vento d'autunno... mette un po' di tristezza.
+
+E2803.0	Zia	Che c'è?
+E2803.1	Boku	Non mi va tanto... di mangiare.
+E2803.2	Zio	Anche tu, Boku?
+E2803.3	Boku	Eh...?
+E2803.4	Zio	Scherzo, scherzo.
+E2803.5	Shirabe	Quella di prima... non l'ho capita.
+E2803.6	Zia	Non dirmi che... forse hai la febbre?
+
+E2830.0	Boku	Onee-chan, io... // vorrei restare in questa casa ancora un po'.
+E2830.1	Moe	Capisco... Allora hai fatto scorta di bei ricordi, Boku.
+E2830.2	Boku	Sì. Saranno il mio tesoro, di sicuro.
+E2830.3	Moe	Capisco...
+E2830.4	Boku	Onee-chan, ho trovato una cosa strana nella grotta.
+E2830.5	Moe	Oh, una cosa strana? Buon per te. // Potrebbe diventare il tuo tesoro per tutta la vita, Boku. // Custodiscilo con tanta, tanta cura.
+E2830.6	Moe	Mi darò da fare anch'io... e vedrai che troverò il mio tesoro per la vita.
+
+E2840.0	Shirabe	Aaah, che noia. // Shirabe vuole diventare una farfalla e volare in cielo...
+E2840.1	Boku	La zia dice che vuole fare la pilota.
+E2840.2	Shirabe	Allora Shirabe vuole fare l'hostess.
+E2840.3	Shirabe	A quanto pare in famiglia a tutti piace stare in alto. Chissà perché?
+E2840.4	Boku	......
+
+E2850.0	Quattrocchi	Ehi, le vacanze estive sono quasi finite... // quando torni a casa, Boku?
+E2850.1	Boku	Il trentuno, mi sa.
+E2850.2	Fat	Eheh, sbrigati a tornare, così ti attacchi alla tetta della mamma.
+E2850.3	Guts	Già, è vero... // prima o poi devi pur tornare, eh.
+E2850.4	Boku	Già......
+
+E2851.0	Guts	Già, certo... quando finiscono le vacanze torni a casa...
+E2851.1	Boku	Sì, certo.
+E2851.2	Guts	Io... no, lascia stare.
+E2851.3	Boku	Dai, che c'è?
+E2851.4	Guts	Lascia stare, ho detto.
+
+E2852.0	Fat	Ehi, Boku, prima di tornare in città mi fai conoscere Moe, vero?
+E2852.1	Boku	No.
+
+E2853.0	Quattrocchi	Boku, è già nato il bambino a casa tua?
+E2853.1	Quattrocchi	Allora va bene domani. Il mio libro di astrologia dice che domani le stelle sono nella posizione migliore.
+
+E2805.0	Zia	Mi sa proprio che hai la febbre. Senti, Boku, ti senti male?
+E2805.1	Boku	Sì... un po'... mi sento tutto hohe-hohe.
+E2805.2	Zia	Due hohe, eh? Fammi un po' vedere...
+E2805.3	Zia	Ti è salita parecchio la febbre. Scusa, dovevo accorgermene prima... // Comunque hai già preso la medicina per oggi, perciò ora subito a nanna.
+E2805.4	Boku	Senti, zia.
+E2805.5	Zia	Mmm? Che c'è?
+E2805.6	Boku	Il bambino che abitava a casa tua, zia... Secondo me era tanto felice.
+E2805.7	Zia	Eheh... cosa te lo fa pensare?
+E2805.8	Boku	Potrei... prendere il posto di quel bambino?
+E2805.9	Zia	...Eh? Eheh... // Onii-chan è Onii-chan e Boku è Boku. // Ma la zia vuole tanto bene anche a te, Boku.
+E2805.10	Boku	Anch'io ti voglio bene, zia.
+E2805.11	Zia	Eheh... grazie. Allora, buonanotte.
+E2805.12	Narratore	In quel momento, chissà perché, mi venne una voglia irresistibile... // di raggomitolarmi come un gatto innamorato di un angolino di sole in primavera... // e di farmi stringere piano fra le braccia della zia...
+E2805.13	Boku	Zia.
+E2805.14	Zia	Mmm? Che c'è?
+E2805.15	Boku	...Buonanotte.
+E2805.16	Zia	Sì...... buonanotte.
+E2805.17	Zia	A proposito, stasera per cena c'erano gli involtini di verza.

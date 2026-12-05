@@ -38,3 +38,47 @@ E2712.1	Zio	Che danno in TV?
 
 E2714.0	Zio	Mmm, questi sono venuti proprio bene.
 E2714.1	Zio	Che disegno provo a fare la prossima volta?
+
+E2730.0	Boku	Onee-chan, ma a te piace proprio dormire...
+E2730.1	Moe	Sì. Se avessi tempo, dormirei una quindicina d'ore al giorno...
+E2730.2	Moe	Oh, e questo cos'è?
+E2730.3	Boku	Questo... ana-ana-bobon.
+E2730.4	Moe	Che cos'è? // Ah, ci sono un dizionario d'inglese e... una lettera tutta sgualcita.
+E2730.5	Boku	Allora è proprio il libro di un alieno.
+E2730.6	Moe	Sciocchino, questo è inglese. In-gle-se!
+E2730.7	Boku	Onee-chan, tu lo capisci l'inglese?
+E2730.8	Moe	Figurati. Me lo insegna il professore che mi sta più antipatico.
+E2730.9	Moe	Provo a leggere un po' la lettera.
+E2730.10	Boku	Sì, fammi sentire, fammi sentire!
+E2730.11	(voice only)
+E2730.12	Moe	...Mi sa che anche la lettera è in inglese.
+E2730.13	Boku	Uffa...
+E2730.14	Moe	Come faccio? Anche a volerla tradurre, ho lasciato il dizionario a scuola... // Chissà se c'è un dizionario d'inglese qui in giro?
+E2730.15	Boku	...Onee-chan, lo fai apposta?
+E2730.16	Moe	Eh? Cosa? Cooosa? Che vuoi dire?
+E2730.17	Moe	Per cena avrò tradotto quella lettera.
+E2730.18	Boku	Ce la fai?
+E2730.19	Moe	Ma sta' zitto! // Se penso che qui dentro c'è il segreto di qualcuno, mi batte forte il cuore... // e chissà perché mi sento un po' meno giù.
+
+E2732.0	Boku	......
+E2732.1	Moe	"Perché oggi non suoni?" È questo che vuoi chiedermi, vero?
+E2732.2	Boku	Sì. Perché?
+E2732.3	Moe	Perché anche stasera si sta a sentire il sussurro degli insetti d'autunno.
+E2732.4	Boku	......
+E2732.5	Moe	Che belle le nuvole al chiaro di luna.
+E2732.6	Moe	Se qui e in città si vedessero lo stesso cielo e le stesse nuvole alla stessa ora, // anche quando torni a casa, Boku, al telefono, sai... // potremmo guardare lo stesso cielo, parlare delle stesse cose e provare quel che prova l'altro.
+E2732.7	Moe	Aaah... sono proprio una malinconica, eh? // Che ci faccio fuori a quest'ora?
+E2732.8	Moe	Sai, dopo aver letto quella vecchia lettera... // mi son chiesta se per caso i miei problemi sono una sciocchezza... // e adesso ho la testa tutta in confusione, mi gira e rigira...
+E2732.9	Boku	Ma di chi è?
+E2732.10	Moe	Non so di chi sia, ma, mmm, come dire... // deve averla lasciata una persona di gran cuore...
+E2732.11	Moe	Da domani...
+E2732.12	Boku	Cosa?
+E2732.13	Moe	Da domani ce la metto tutta... ci ho pensato. Un pochino.
+
+E2740.0	Shirabe	Ieri hanno spento il forno a salita, ma se ti avvicini è ancora caldo.
+E2740.1	Shirabe	Ora che ci penso, tanto tempo fa ho giocato a nascondino dentro il forno, // e papà si è arrabbiato tantissimo...
+
+E2741.0	Shirabe	Ma che resti fra noi... // Tanto tempo fa Shirabe ha fatto cadere tutte le ceramiche in fondo al laboratorio di papà... // con tutto lo scaffale...
+E2741.1	Boku	Eh? Che bambina cattiva.
+E2741.2	Shirabe	Quello che ti ho detto... è un segreto segretissimo, capito?
+E2741.3	Shirabe	Però hanno finito la cottura, così adesso ci sono altri pezzi venuti male... // e Shirabe si diverte a farli a pezzi, crash crash!
