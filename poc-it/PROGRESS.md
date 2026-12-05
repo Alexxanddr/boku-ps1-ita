@@ -387,6 +387,17 @@
   SHA-1 `fa2d519b33a63f290b48ca99ba478a25b9a3be23`.
 - In PCSX-ReARMed con BIOS HLE, caricato il giorno 29 e verificati in italiano `E2901` ed `E2902`.
 
+## 5 dicembre 2026 · Lotto 22, prima parte del giorno 30
+
+- ID completati in ordine di file: `E3006`, `E3007`, `E3023`, `E3024`, `E3034`, `E3050`, `E3001`, `E3002`, `E3014`, `E3033`, `E3030`.
+- Completate 79 righe di testo e 0 riferimenti di sola voce.
+  Verificati ID, ordine, opzioni e pause. Lint senza errori o avvisi.
+  100 pagine d'anteprima senza sforamenti.
+- La build ha impaginato 1945 righe di testo senza rifiuti. PPF e xdelta
+  riapplicate al dump verificato riproducono l'immagine byte per byte.
+  SHA-1 `31cb7f18ec3ad619000f786476ad403ca759b2b9`.
+- In PCSX-ReARMed con BIOS HLE, caricato il giorno 30 e verificato in italiano `E3001`. Le 30 scelte di `E3023` sono state controllate in anteprima.
+
 ## Prossimo lotto · Giorno 30
 
-Riparti da `E3006` in `translation/days/day30.txt`.
+Riparti da `E3042` in `translation/days/day30.txt`.

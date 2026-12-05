@@ -1,0 +1,91 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+
+E3006.0	(unlabelled)	Hai trovato il nastro di Shirabe.
+
+E3007.0	Zio	Forza! Per oggi basta giocare! // È già prontaaa la cena!
+
+E3023.0	Zia	Senti, Boku, hai visto Shirabe? // È da un po' che non la vedo... // L'ho cercata in tutti i posti che mi venivano in mente. Che le sarà successo...
+E3023.1	Zia	Dovrebbe tornare da un momento all'altro...
+E3023.2	[SEL]	Riso al curry | Cotoletta di pollo | Salmone alla mugnaia
+E3023.3	[SEL]	Riso hayashi | Hamburger | Dadini di manzo
+E3023.4	[SEL]	Carne e verdure saltate | Pollo karaage | Tonkatsu
+E3023.5	[SEL]	Hiyashi chuka | Maiale e verza in salsa d'ostrica | Involtini primavera e happosai
+E3023.6	[SEL]	Sanma al sale | Sashimi e tempura | Sardine fritte
+E3023.7	[SEL]	Gamberi fritti | Nikujaga | Involtini di verza
+E3023.8	[SEL]	Omurice | Salmone fritto | Pollo saltato
+E3023.9	[SEL]	Katsudon | Sugarello in carpione | Riso al curry
+E3023.10	[SEL]	Menchi-katsu | Riso saltato e maiale in agrodolce | Hamburger
+E3023.11	[SEL]	Spaghetti | Maiale grigliato al miso | Omurice
+E3023.12	[SEL]	Branzino alla mugnaia | Sanma kabayaki | Sardine fritte
+E3023.13	[SEL]	Involtini di verza | Tonkatsu | Korokke
+E3023.14	[SEL]	Sashimi e tempura | Involtini primavera e happosai | Radice di loto ripiena e fritta
+E3023.15	[SEL]	Gyoza | Oyakodon | Hamburger
+E3023.16	[SEL]	Riso saltato e maiale in agrodolce | Riso al curry | Korokke
+E3023.17	[SEL]	Spaghetti | Hiyamugi | Oyakodon di salmone e uova
+E3023.18	[SEL]	Curry con cotoletta | Inari-zushi | Omurice
+E3023.19	[SEL]	Involtini di verza | Pollo al pomodoro | Peperoni verdi ripieni
+E3023.20	[SEL]	Maiale allo zenzero | Riso saltato e maiale in agrodolce | Branzino alla mugnaia
+E3023.21	[SEL]	Tonkatsu | Involtini primavera e happosai | Pollo karaage
+E3023.22	[SEL]	Gamberi fritti | Tataki di sugarello | Hamburger
+E3023.23	[SEL]	Jingisukan | Sushi | Dadini di manzo
+E3023.24	[SEL]	Sashimi e tempura | Hokke alla griglia | Radice di loto ripiena e fritta
+E3023.25	[SEL]	Pollo saltato | Katsudon | Involtini primavera e happosai
+E3023.26	[SEL]	Curry asciutto | Pollo al pomodoro | Omurice
+E3023.27	[SEL]	Spaghetti | Riso al curry | Gratin
+E3023.28	[SEL]	Sugarello in carpione | Riso saltato e happosai | Nikujaga
+E3023.29	[SEL]	Involtini di verza | Peperoni verdi ripieni | Riso hayashi
+E3023.30	[SEL]	Riso al curry | Maiale allo zenzero | Korokke
+E3023.31	[SEL]	Pollo karaage | Branzino alla mugnaia | Jingisukan
+E3023.32	Zia	Boku! Secondo te, che cosa si mangia stasera?
+E3023.33	Zia	Be', vedrai stasera che cosa c'è per cena.
+
+E3024.0	Zia	Ma dove si sarà cacciata quella bambina?
+E3024.1	Zia	Shirabe... Shirabeee...
+E3024.2	Boku	Senti, zia.
+E3024.3	Zia	Mmm...... che c'è?
+E3024.4	Boku	Forse Shirabe se n'è andata... // perché domani torno a casa?
+E3024.5	Zia	Sì, può darsi. A vederla sembra una con un bel caratterino, ma... // in fondo è una bambina tanto dolce e sensibile...
+E3024.6	Boku	Farò di tutto per trovarla.
+E3024.7	Zia	Va bene. Allora tu, Boku, cerca verso il mare... // Però sta' lontano dai posti pericolosi.
+E3024.8	Boku	Sì, lo so.
+E3024.9	Zia	Shirabe... Shirabeee...
+
+E3034.0	Moe	L'hai già trovata, Shirabe?
+E3034.1	Moe	Capisco...
+E3034.2	Moe	Ma guarda te... fa stare tutti in pensiero. Che stupida.
+
+E3050.0	Narratore	Il giorno prima che tornassi a casa, alla base segreta sotto l'autostrada non c'era nessuno... // Naturalmente mi sentii solo, // ma i bambini sanno bene quanto possono essere crudeli gli altri bambini, // così mi convinsi che sono cose che capitano...
+E3050.1	Narratore	Eppure quel vento fresco che soffiava sullo stagno mi faceva sentire che della mia breve estate tra quelle colline // restava ormai ben poco... // Sono cose che capitano... così pensavo, eppure // chissà perché mi si stringeva il cuore...
+
+E3001.0	Zio	Fare colazione così, tutti insieme, Boku... // domani sarà l'ultima volta, eh?
+E3001.1	Boku	Sì, è vero. // Non vedo l'ora di vedere il bebè...
+E3001.2	Zia	Quando torni a casa, salutami Yuzuki. // Pare che domani tuo papà arrivi in mattinata, // perciò, se hai ancora qualcosa da fare qui, // finisci tutto entro oggi.
+E3001.3	Boku	Sììì!
+E3001.4	Shirabe	Ehm...
+E3001.5	Zia	Che c'è?
+E3001.6	Shirabe	...Lascia stare. Non è niente.
+E3001.7	Zia	Eheh, che tipetta.
+E3001.8	Shirabe	...Ho detto che non è niente.
+E3001.9	Boku	Strambooona.
+E3001.10	Shirabe	......
+E3001.11	Zio	Allora, buon appetito!
+E3001.12	Shirabe, Moe, Boku, Zia	Buon appetito!
+
+E3002.0	Zio	Grazie per la colazione.
+E3002.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
+E3002.2	Zia	Shirabe... eh? Non c'è... // Dove sarà andata senza neanche ringraziare per la colazione?
+
+E3014.0	Zio	Shirabe... Ehi, Shirabeee...
+E3014.1	Zio	Oh! Hai visto Shirabe? // Kaoru dice che non la vede da stamattina, perciò sono uscito a cercarla...
+E3014.2	Boku	A pensarci... dopo colazione ho trovato un nastro rosso sulla veranda.
+E3014.3	Zio	Sarà di Shirabe?
+E3014.4	Boku	Mi sa di sì.
+E3014.5	Zio	......
+E3014.6	Zio	Non è il tipo da fare una sciocchezza, quindi di sicuro sta bene, però...
+
+E3033.0	Moe	Ma dove si sarà cacciata? // Ehi, hai visto Shirabe? Pare che se ne sia andata chissà dove. // È sempre la solita, fa stare tutti in pensiero!
+E3033.1	Moe	Appena la trovo le do uno schiaffone. Ma guarda...
+
+E3030.0	Moe	Stai già facendo la valigia?
+E3030.1	Boku	Macché... ho portato solo una borsa piccola.
+E3030.2	Moe	...Ah, ecco perché avevi gli stessi vestiti tutti i giorni.
