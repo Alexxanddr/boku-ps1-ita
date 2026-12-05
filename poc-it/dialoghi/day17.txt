@@ -1,0 +1,44 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E1701.0	Shirabe	Pare che stamattina sia venuta la Signorina del Bagno. // Quest'anno è arrivata tardi, eh?
+E1701.1	Zia	Già. Di solito ci porta dei regalini dalla festa di Tanabata a Sendai.
+E1701.2	Moe	Chissà dove ha messo la tenda. // L'anno scorso era vicino al Grande Ginkgo.
+E1701.3	Zia	Quest'anno pare che vada fin su allo Stagno del Dio Drago.
+E1701.4	Boku	Domanda.
+E1701.5	Zia	Sì?
+E1701.6	Boku	Chi è?
+E1701.7	Zio	La Ragazza... Lupo. // È una bella universitaria che ogni estate si ritira quassù, tra le montagne, // e viene a farsi il bagno da noi.
+E1701.8	Zia	Si porta un mucchio di libri e vive in tenda. // Hai presente il laghetto che c'è a sinistra del Jizo-sama, oltre il bosco?
+E1701.9	Zio	Quest'anno pare che abbia piantato la tenda da quelle parti, // quindi vai a dare un'occhiata anche tu, Boku.
+E1701.10	Zio	Allora, buon appetiiito!
+E1701.11	Shirabe, Moe, Boku, Zia	Buon appetiiito!
+
+E1720.0	Boku	Com'è la Ragazza Lupo?
+E1720.1	Zia	Mmm, quella ragazza proprio non te la so spiegare in due parole.
+E1720.2	Boku	Perché?
+E1720.3	Zia	Vedi... // È una bella ragazza che ha i modi di un giovanotto beneducato.
+E1720.4	Boku	...Una drag queen?
+E1720.5	Zia	Se fossi un po' più giovane, mi piacerebbe tornare a fare un sacco di cose anch'io...
+
+E1712.0	Zio	Magari faccio un salto anch'io alla tenda della Ragazza Lupo.
+E1712.1	Zio	Mi sa che domani vado dal barbiere.
+
+E1710.0	Zio	Quest'anno, allo Stagno del Dio Drago, a sinistra del Jizo-sama, la Ragazza Lupo... // pare che abbia piantato la tenda. Vai a conoscerla.
+E1710.1	Boku	Sai, nel bosco c'è una specie di macchina strana.
+E1710.2	Zio	...Una macchina strana? // E com'è fatta?
+E1710.3	Boku	Fa "Flash!" e si illumina.
+E1710.4	Zio	È proprio una macchina strana.
+
+E1705.0	Boku	Che cosa sarà mai?
+E1705.1	Moe	Sto facendo una presina.
+E1705.2	Shirabe	Si chiama patcin-uorc.
+E1705.3	Moe	Eh eh, più o meno.
+E1705.4	Shirabe	Mica sono toppe. È patcin-uorc.
+
+E1730.0	Moe	Uffa, insomma, perché non arriva?
+E1730.1	Boku	Cosa?
+E1730.2	Moe	......
+E1730.3	Moe	Se entro domani non arriva la risposta, magari mi faccio coraggio e telefono...
+
+E1740.0	Shirabe	Ehi, anche da te ci sono i negozietti di caramelle?
+E1740.1	Boku	Be', certo. Perché?
+E1740.2	Shirabe	Qui... siamo così in campagna che non c'è nemmeno un negozietto di caramelle. // E dire che io sto così attenta alle ultime mode.

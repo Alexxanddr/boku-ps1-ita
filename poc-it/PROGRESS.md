@@ -266,6 +266,18 @@
   SHA-1 `0f9dc7745f74bb3ad48089e1382b0f28d2305a8a`.
 - Avvio in PCSX-ReARMed con BIOS HLE verificato fino al titolo. Resta da controllare il testo in gioco, compresa la sincronizzazione del sottotitolo E1505.0, incluso nella build.
 
-## Prossimo lotto · Giorno 16
+## 5 dicembre 2026 · Lotto 12, giorni 16 e 17
 
-Riparti da `E1602` in `translation/days/day16.txt`.
+- ID completati in ordine di file: `E1602`, `E1623`, `E1612`, `E1610`, `E1630`, `E1632`, `E1641`, `E1642`, `E1701`, `E1720`, `E1712`, `E1710`, `E1705`, `E1730`, `E1740`.
+- Pagine del diario: `NIKKI_023`, `NIKKI_044`, `NIKKI_045`, `NIKKI_046`.
+- Completate 81 righe di testo e 1 riferimento di sola voce.
+  Verificati ID, ordine, opzioni e pause. Lint senza errori o avvisi.
+  107 pagine d'anteprima senza sforamenti.
+- La build ha impaginato 1041 righe di testo senza rifiuti. PPF e xdelta
+  riapplicate al dump verificato riproducono l'immagine byte per byte.
+  SHA-1 `caf57171b6f1e52376d31956257b0a13aba56eef`.
+- Avvio in PCSX-ReARMed con BIOS HLE verificato fino al titolo. Resta da controllare il testo in gioco.
+
+## Prossimo lotto · Giorno 18
+
+Riparti da `E1821` in `translation/days/day18.txt`.

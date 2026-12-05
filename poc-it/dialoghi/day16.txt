@@ -1,0 +1,53 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E1602.0	Zio	Grazie per la colazione.
+E1602.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
+E1602.2	Zio	Stamattina, prima della ginnastica, ho appeso un'altalena all'albero.
+E1602.3	Zia	Oh? Che bello. Sono tre anni che non la usa nessuno, però...
+E1602.4	Shirabe	L'altalena! L'altalena!
+
+E1623.0	Zia	Un'altalena quassù, tra le montagne... // Sembra di essere da Heidi.
+E1623.1	Zia	Eh eh, poco fa anche la zia ci ha fatto un giro.
+
+E1612.0	(voice only)
+E1612.1	Zio	Toh, la nostra Nora muggisce a quest'ora... // Che le prende?
+E1612.2	Boku	Nora è il nome della mucca?
+E1612.3	Zio	Proprio così.
+E1612.4	Boku	Perché Nora?
+E1612.5	Zio	Era una "nora", una randagia. Per questo la chiamiamo Nora. // Però è strano... Sarà passato un lupo?
+E1612.6	Zio	Un giorno ci siamo trovati Nora davanti al cancello. // Non abbiamo mai saputo di chi fosse, // e così è rimasta con noi.
+
+E1610.0	Zio	Boku, l'altalena speciale dello zio... // L'hai già provata?
+E1610.1	[SEL]	Sì | No
+E1610.2	Zio	Ah, sì? Allora sta' attento quando ci sali.
+E1610.3	Zio	Ah... ancora no? // È divertente. Su, corri a provarla.
+
+E1630.0	Moe	Chissà se posso andarci anch'io, sull'altalena.
+E1630.1	Boku	Perché?
+E1630.2	Moe	Perché peso troppo, no?
+E1630.3	Boku	Eh? Cosa? Cos'hai detto?
+E1630.4	Boku	Perché non puoi andare sull'altalena?
+E1630.5	Moe	Questo è un segreto.
+
+E1632.0	Boku	Come va oggi?
+E1632.1	Moe	Be', chi lo sa? Eh eh... // Però mi sembra che il suono venga fuori un po' meglio di prima. // Perché, sai...
+E1632.2	Boku	Perché?
+E1632.3	Moe	Perché l'aria intorno a me, anche solo un pochino... // Mi sembra che luccichi quando suono.
+E1632.4	Boku	Che vuol dire?
+E1632.5	Moe	Chissà... // Una specie di campagna di lusso, direi.
+E1632.6	Boku	Secondo me no.
+E1632.7	Moe	Eh? Che cattivo.
+E1632.8	Moe	Senti... // Chissà se qualcuno ha mai provato a contare le stelle.
+E1632.9	Moe	Se guardi bene, anche nel buio fra una stella e l'altra, // ci sono granellini di luce, come polvere... // Non ti sembra che lì in mezzo sia tutto pieno di stelle minuscole?
+E1632.10	Moe	Quando alle elementari sono andata in gita a Tokyo...
+E1632.11	Boku	Il cielo era chiaro anche di notte?
+E1632.12	Moe	Sì, proprio così... // Però dicono che gli astronauti, quando vedono da lassù la città tutta illuminata, // si sentono più tranquilli.
+E1632.13	Boku	Quale sarà mai il motivo?
+E1632.14	Moe	Quale sarà mai il motivo?
+E1632.15	Moe	Mi piacerebbe fare l'astronauta...
+
+E1641.0	Shirabe	Non parliamo più della mensa?
+E1641.1	Shirabe	Ma le bustine di marmellata non si schiacciano nello zaino?
+
+E1642.0	Shirabe	Dai, prova a salirci. Io ti guardo un po'.
+E1642.1	Shirabe	Te la cavi sull'altalena, eh?
+E1642.2	Shirabe	Però Shirabe è più brava di sicuro.
