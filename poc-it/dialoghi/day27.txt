@@ -1,0 +1,40 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+
+E2760.0	Saori	Stammi bene, moccioso guastafeste.
+E2760.1	Boku	Eh?
+E2760.2	Saori	Domani scendo a valle e torno all'università.
+E2760.3	Boku	...Ah.
+E2760.4	Saori	Oooh... ti mancherò?
+E2760.5	Boku	E perché?
+E2760.6	Saori	...Be'...
+E2760.7	Boku	Non mi manchi per niente, neanche un po', neanche un briciolo, neanche un pochiiino! // Mi mancherebbe di più l'ugola di una formica!
+E2760.8	Saori	Ma certo, ma certo...
+E2760.9	Saori	Però... grazie di tutto. // Mi sono proprio divertita quest'estate...
+E2760.10	Boku	L'anno prossimo...
+E2760.11	Saori	Mmh?
+E2760.12	Boku	Torni anche l'anno prossimo...?
+E2760.13	Saori	Sì, certo. // Qui intorno, a quanto pare, i lupi ci sono davvero...
+E2760.14	Boku	Torni perché vuoi incontrare i lupi?
+E2760.15	Saori	Ovvio.
+E2760.16	Boku	......
+E2760.17	Saori	Uffa, quest'anno mi sono portata dietro più roba del solito. Che fatica rimettere tutto a posto...
+E2760.18	Boku	Io non ti aiuto, eh.
+E2760.19	Saori	Moccioso guastafeste...
+
+E2720.0	Boku	Zia... mi sono accorto di una cosa. // Ma quand'è che fai il bucato?
+E2720.1	Zia	Eh? Prima che vi alziate per la ginnastica alla radio, Boku...
+E2720.2	Zia	Prima della ginnastica faccio il bucato e preparo la colazione... // A quell'ora ho già finito tutto.
+
+E2710.0	Zio	Stasera apro il forno. Vieni a vedere. // Un mucchio di tesori!
+E2710.1	Zio	Chissà se quello nella foto è davvero un lupo giapponese...
+E2710.2	Boku	Perché?
+E2710.3	Zio	Così, ho avuto un'impressione, tutto qui... // Magari su questo monte vive qualcosa di ancora più misterioso e meraviglioso, qualcosa che nessuno conosce.
+E2710.4	Boku	Eh? Zio, ne sai qualcosa?
+E2710.5	Zio	Be', chi può dirlo...
+E2710.6	Zio	Boku, stasera apro il forno. Vieni a vedere, ti divertirai!
+
+E2712.0	Zio	Nel canto dei grilli / trema / la tenue fiamma / del mio forno / e mi culla il bambino. // Ho capito... se sono fatto così, sono ancora un vasetto anch'io...
+E2712.1	Zio	Che danno in TV?
+
+E2714.0	Zio	Mmm, questi sono venuti proprio bene.
+E2714.1	Zio	Che disegno provo a fare la prossima volta?

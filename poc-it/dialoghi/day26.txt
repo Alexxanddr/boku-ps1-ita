@@ -34,3 +34,56 @@ E2623.0	Zia	Forza, Yusaku! Tra poco entra qualche soldo, dopo tutto questo tempo
 E2623.1	Zia	Mi sa che comincio a stancarmi anch'io.
 
 E2613.0	Zio	ZzZzz......
+
+E2630.0	Moe	Ehi, a proposito, sei mai entrato nel rifugio antiaereo sulla riva dello Stagno del Dio Drago? // È già mezzo crollato, quindi non entrarci. // È pericolosissimo.
+E2630.1	Moe	Onee-chan è una fifona. Io lì dentro non ci metto piede.
+E2630.2	Moe	Uffa, ieri sera stavo studiando per gli esami... // come dire, mi sono addormentata di brutto e ho conciato il libro da buttar via.
+E2630.3	Boku	Come hai fatto?
+E2630.4	Moe	La bava.
+E2630.5	Moe	Se all'inizio del trimestre i voti sono buoni, // magari studio ancora un po', con calma.
+E2630.6	Moe	Oh, e questo cos'è?
+E2630.7	Boku	Questo... ana-ana-bobon.
+E2630.8	Moe	Che cos'è? // Ah, ci sono un dizionario d'inglese e... una lettera tutta sgualcita.
+E2630.9	Boku	Allora è proprio il libro di un alieno.
+E2630.10	Moe	Sciocchino, questo è inglese. In-gle-se!
+E2630.11	Boku	Onee-chan, tu lo capisci l'inglese?
+E2630.12	Moe	Figurati. Me lo insegna il professore che mi sta più antipatico.
+E2630.13	Moe	Provo a leggere un po' la lettera.
+E2630.14	Boku	Sì, fammi sentire, fammi sentire!
+E2630.15	(voice only)
+E2630.16	Moe	...Mi sa che anche la lettera è in inglese.
+E2630.17	Boku	Uffa...
+E2630.18	Moe	Come faccio? Anche a volerla tradurre, ho lasciato il dizionario a scuola... // Chissà se c'è un dizionario d'inglese qui in giro?
+E2630.19	Boku	...Onee-chan, lo fai apposta?
+E2630.20	Moe	Eh? Cosa? Cooosa? Che vuoi dire?
+E2630.21	Moe	Per cena avrò tradotto quella lettera.
+E2630.22	Boku	Ce la fai?
+E2630.23	Moe	Ma sta' zitto! // Se penso che qui dentro c'è il segreto di qualcuno, mi batte forte il cuore... // e chissà perché mi sento un po' meno giù.
+
+E2632.0	Moe	Uff... chissà che cosa farò tra vent'anni?
+E2632.1	Moe	Come sarà il mondo, chissà?
+E2632.2	Boku	Tra vent'anni?
+E2632.3	Moe	Poco prima del Duemila... // magari... la gente abiterà sulla Luna, // mh-mh, e in cielo voleranno le macchine, non credi?
+E2632.4	Boku	E i robot faranno i compiti al posto nostro...
+E2632.5	Moe	Giusto, giusto... // Magari però addio ai mandarini sotto il kotatsu e al concorso di canzoni dell'ultimo dell'anno...
+E2632.6	Boku	Chissà come saranno le vacanze estive tra vent'anni...
+E2632.7	Moe	Mmm...
+E2632.8	Boku	Ehi, ho trovato una cosa strana in fondo alla grotta.
+E2632.9	Moe	Eh? Che sarà? // Allora portala in camera di Onee-chan domani pomeriggio.
+E2632.10	Moe	Chissà, dopo aver letto quella vecchia lettera... // magari le mie preoccupazioni sono, tipo, piccolissime? // ...Ecco cosa penso, e mi gira tutto per la testa, gira e rigira...
+E2632.11	Boku	Ma di chi è?
+E2632.12	Moe	Non so di chi sia, ma, mmm, come dire... // deve averla lasciata una persona di gran cuore...
+E2632.13	Moe	Da domani...
+E2632.14	Boku	Cosa?
+E2632.15	Moe	Da domani ce la metto tutta... È quel che ho pensato. Un pochino.
+
+E2640.0	Shirabe	Quando accendono il forno a salita, ci mettono giorni a spaccare tutta quella legna // e in un attimo è già finita...
+E2640.1	Shirabe	Shirabe è contenta di non essere un maschio. // Di sicuro mi avrebbero fatto spaccare la legna!
+E2640.2	Shirabe	Ci abita qualcuno lassù, vicino alle antenne del monte Teppen?
+E2640.3	Shirabe	Chissà se dal monte Teppen si vede il fumo del forno?
+
+E2641.0	Boku	Sempre e solo giornate di sole, eh?
+E2641.1	Shirabe	Già, che strano. Oggi doveva piovere.
+E2641.2	Shirabe	Forse non ci ha preso perché era un sandalo e non un geta?
+E2641.3	Shirabe	Con tutta quella pioggia oggi... spero che le formichine non siano annegate.
+E2641.4	Shirabe	Quando nuota a stile libero, Shirabe non riesce a tirare il fiato...
