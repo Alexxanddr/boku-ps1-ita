@@ -113,3 +113,41 @@ E0763.1	Fat	Il sumo degli insetti funziona come il nostro. Più vinci e più div
 E0763.2	Fat	Ah ah ah, gli insetti sono incredibili! // Appena finisce un incontro, è come se gli tornassero tutte le forze.
 E0763.3	Fat	Basta guardare il sottoscritto per capirlo. Anche tra gli insetti, quelli più grossi sono più forti.
 E0763.4	Fat	Ma secondo me il più forte di tutti è il caro scarabeo rinoceronte.
+
+E0771.0	Quattrocchi	Ogni specie ha le sue caratteristiche. Alcune sono robuste e si stancano piano. // Tra noi sarebbe un po' come la differenza tra me e Fat.
+E0771.1	Quattrocchi	Se li fai lottare contro tanti avversari diversi, // cominci a capire come si combinano le mosse di ciascun insetto, ed è interessante.
+E0771.2	Quattrocchi	Anche nella stessa specie, maschi e femmine lottano in modo diverso. // Eh eh, sai, è un po' come la differenza tra maschi e femmine tra noi. È interessante.
+
+E0772.0	Quattrocchi	Hai provato a dare dei colpetti sul dorso al tuo insetto prima dell'incontro? // Se insisti si arrabbia in modo diverso, e sembra che da arrabbiato gli riescano meglio le mosse.
+E0772.1	Quattrocchi	Ogni specie ha le sue caratteristiche. Alcune sono robuste e si stancano piano. // Tra noi sarebbe un po' come la differenza tra me e Fat.
+E0772.2	Quattrocchi	Se li fai lottare contro tanti avversari diversi, // cominci a capire come si combinano le mosse di ciascun insetto, ed è interessante.
+E0772.3	Quattrocchi	Anche nella stessa specie, maschi e femmine lottano in modo diverso. // Eh eh, sai, è un po' come la differenza tra maschi e femmine tra noi. È interessante.
+
+E0773.0	Quattrocchi	Lo conosci il cervo volante gigante? // Se ne trovano pochissimi, ma sono forti quanto sono rari.
+E0773.1	Quattrocchi	Hai provato a dare dei colpetti sul dorso al tuo insetto prima dell'incontro? // Se insisti si arrabbia in modo diverso, e sembra che da arrabbiato gli riescano meglio le mosse.
+E0773.2	Quattrocchi	Ogni specie ha le sue caratteristiche. Alcune sono robuste e si stancano piano. // Tra noi sarebbe un po' come la differenza tra me e Fat.
+E0773.3	Quattrocchi	Se li fai lottare contro tanti avversari diversi, // cominci a capire come si combinano le mosse di ciascun insetto, ed è interessante.
+E0773.4	Quattrocchi	Anche nella stessa specie, maschi e femmine lottano in modo diverso. // Eh eh, sai, è un po' come la differenza tra maschi e femmine tra noi. È interessante.
+
+E0712.0	Zio	Boku, ormai ti sei abituato a questa casa?
+E0712.1	[SEL]	Sì | No
+E0712.2	Zio	Capisco... // Dicono che fosse una casa di contadini dalle parti di Kanazawa, costruita a metà dell'epoca Meiji. // Chi abitava qui prima dello zio l'ha comprata e l'ha traslocata fin qui.
+E0712.3	Boku	Che vuol dire tras-lo-ca-ta?
+E0712.4	Zio	Vuol dire traslocare portandosi via tutta la casa. // Un po' come un paguro, eh?
+E0712.5	Zio	Mmm, oggi entra un bel venticello.
+
+E0705.0	Zio	Grazie per la cena.
+E0705.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E0705.2	Zio	Oggi l'ho sentito al negozio della cooperativa di Sagi-no-sato... // Pare che da queste parti ci sia un bambino che scende a giocare nel pozzo vecchio.
+E0705.3	Zia	Mamma mia, è pericoloso.
+E0705.4	Zio	Non risulta che sia sparito nessun bambino, perciò non credo sia successo niente, ma...
+E0705.5	Zia	Boku, mi raccomando, non imitare i bambini di qui // se li vedi fare giochi pericolosi.
+
+E0704.0	Zio	Grazie per la cena.
+E0704.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E0704.2	Zia	Ecco, Boku, questa è per te.
+E0704.3	Boku	Oh, è pronta la foto. Grazie, zia.
+
+E0741.0	Shirabe	Ma è un pesce enorme.
+E0741.1	Shirabe	...Oh, è solo la TV.
+E0741.2	Shirabe	Da grande vorrei abitare in una casa dove si possa tenere un pesce così nella vasca da bagno.

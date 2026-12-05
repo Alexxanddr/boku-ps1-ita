@@ -199,6 +199,23 @@
   riapplicate al dump verificato, riproducono l'immagine byte per byte.
   SHA-1 `2ad6f7a101e5db1186d74a3f68ef42f0bcc6a7af`.
 
-## Prossimo lotto · Giorno 7, consigli di Quattrocchi
+## 5 dicembre 2026 · Fine del giorno 7 e giorni 8 e 9 completati
 
-Riparti da `E0771` in `translation/days/day07.txt`.
+- Giorno 7 da `E0771` a `E0741` in ordine di file: consigli di
+  Quattrocchi, casa dei Sorano, pozzo, foto e TV.
+- Giorni 8 e 9: tutti gli eventi con testo in `day08.txt` e
+  `day09.txt`, inclusi il clarinetto, i fuochi, gli esami di Moe e il
+  notiziario di Nagasaki. Tradotta `NIKKI_034`.
+- Verificato l'avvio del giorno 8 in PCSX-ReARMed con BIOS HLE. La scelta
+  in `E0712` è stata controllata in anteprima. Le battute facoltative e
+  la sincronia del notiziario restano da provare in gioco.
+- Completate 83 righe con testo e 1 riferimenti di sola voce.
+  Verificati ID, ordine, opzioni e pause. Lint dei dialoghi senza
+  errori o avvisi e 125 pagine d'anteprima senza sforamenti.
+- La build ha accettato 694 righe con testo. PPF e xdelta,
+  riapplicate al dump verificato, riproducono l'immagine byte per byte.
+  SHA-1 `1a6a6d7b80a0e612ca7f6f56d95267195b51ff2f`.
+
+## Prossimo lotto · Giorno 10
+
+Riparti da `E1021` in `translation/days/day10.txt`.

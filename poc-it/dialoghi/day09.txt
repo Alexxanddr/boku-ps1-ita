@@ -1,0 +1,34 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E0920.0	Zia	Ieri c'erano i fuochi d'artificio a Sagi-no-sato. // Credo che dalla tua camera si vedessero, Boku. // Non li hai visti?
+E0920.1	Zia	Che belli, i fuochi di ieri, vero? // Anche al nostro Onii-chan piacevano tanto quelli di Sagi-no-sato.
+E0920.2	Zia	Quando la zia era piccola e andava a vedere i fuochi, // era così bassa che si ricorda solo la fantasia dello yukata di chi le stava davanti.
+
+E0910.0	Zio	Ho messo via la vecchia accetta nel capanno, // ma è pericolosa, Boku. Non toccarla.
+
+E0912.0	Zio	Eh? Allora i fuochi erano ieri. // A pensarci... Anche a lui piacevano tanto quelli di Sagi-no-sato, vero?
+E0912.1	Zio	Ah, avrei voluto vederli.
+
+E0905.0	(voice only)
+E0905.1	(voice only)	Le campane del monastero suonano meste, come a raccogliere in un abbraccio chi è venuto da tutto il mondo.
+
+E0930.0	Moe	Oh, ciao, Boku. Vieni pure.
+E0930.1	Boku	Onee-chan, stavi studiando anche adesso?
+E0930.2	Moe	Eh? Mmm...
+E0930.3	Moe	Eh eh, adesso è il momento di battere un po' la fiacca.
+E0930.4	Boku	Perché studi sempre così tanto?
+E0930.5	Moe	Perché la tua sorellona è una poveretta che deve preparare gli esami.
+E0930.6	Moe	Sempre a studiare per gli esami... Che gioventù grigia.
+
+E0931.0	Moe	Ah, basta studiare, basta, basta... // Che noia...
+E0931.1	Moe	Se scoppiasse una guerra o chissà che altro, gli esami dell'anno prossimo sparirebbero di colpo?
+E0931.2	Moe	Però se scoppiasse una guerra davvero, sarebbe un bel problema.
+
+E0940.0	Boku	Non hai tanti amici...
+E0940.1	Shirabe	Esatto. E con questo?
+E0940.2	Boku	Perché?
+E0940.3	Shirabe	Non lo so.
+E0940.4	Shirabe	Forse perché a mensa mi prendo i contorni e il caffè in polvere degli altri?
+
+E0941.0	Boku	A mensa, che cose vi danno da mettere nel latte?
+E0941.1	Shirabe	Mmm, c'è il caffè, c'è il cacao... // e la marmellata di fragole!
+E0941.2	Shirabe	Eh? Tu non ci metti la marmellata per fare il latte alla fragola?

@@ -1,0 +1,36 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E0811.0	Zio	Ho messo via la vecchia accetta nel capanno, // ma è pericolosa, Boku. Non toccarla.
+E0811.1	Zio	Ah, che male ai muscoli.
+
+E0821.0	Zia	Sei stato in camera di Onee-chan oggi? // Ha detto che da oggi Boku può tornare a entrare.
+
+E0814.0	Zio	Uff... Questa accetta è quasi da buttare. // La metto nel capanno e ne uso una nuova.
+E0814.1	Zio	Uff... Ancora un pochino. Ce la faccio!
+
+E0820.0	Zia	Mmm... // faccio questo... // poi quello... // Ecco! Il menu di stasera è deciso!
+E0820.1	Zia	A proposito, da oggi... eh eh... va' pure a dare un'occhiata nella camera delle ragazze, di sopra.
+
+E0812.0	Zio	A proposito, tra poco ci sarà la festa dei fuochi d'artificio... // Eh? Quand'era, già?
+E0812.1	Zio	Boku, dalla tua camera i fuochi ai piedi della montagna si vedono meglio che da qualsiasi altro posto.
+
+E0831.0	Moe	Adoro il panorama dalla finestra a sud di questa stanza. // Al tramonto sembra di vedere i fiori viola di un'isola del sud // sbocciare tra le nuvole. È così bello.
+
+E0832.0	Moe	Eh eh, sono migliorata un pochino, vero?
+E0832.1	Boku	Dici?
+E0832.2	Moe	Uffa, è questo che mi dici... // Potresti avere un po' di riguardo, sai. // In fondo sei qui a scrocco. Si chiama arte di stare al mondo...
+E0832.3	Boku	Però è uno strumento che fa un suono dolce.
+E0832.4	Moe	Sì, vero? // Quando suono il clarinetto così, tutta avvolta dal buio della notte...
+E0832.5	Moe	Il bosco assorbe piano piano le onde della musica, // e le cime degli alberi, e i fiori... // e i cuccioli di tanuki con gli occhi assonnati, e il vespolino uscito a far la corte... // mi sembra che diventino tutti, proprio tutti, più felici.
+E0832.6	Boku	A sentirti sembra quasi, Onee-chan, // che tu sia diventata la mamma di tutti.
+E0832.7	Moe	Chissà come mai?
+E0832.8	Boku	Quale sarà mai il motivo?
+E0832.9	Moe	Ah, è vero, oggi fanno i fuochi a Sagi-no-sato. // Dalla tua camera dovresti vederli.
+
+E0840.0	Boku	Tappetta, giochi sempre da sola?
+E0840.1	Shirabe	Quel nome è prooibito.
+E0840.2	Boku	Non hai... amici?
+E0840.3	Shirabe	Certo che ne ho! // Shirabe potrebbe mangiare polpette di riso in cima al Fuji con cento amici, sai...
+E0840.4	Shirabe	Ma dov'è il monte Fuji?
+
+E0841.0	Shirabe	Kin-chan sembra avere un sacco di amici...
+E0841.1	Shirabe	Chissà se i fuochi sono già cominciati.
