@@ -1,0 +1,29 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E1905.0	(voice only)
+E1905.1	(voice only)
+
+E1921.0	Zia	Be', forse è quel che ci vuole per la dieta di Onee-chan...
+
+E1901.0	Shirabe	Onee-chan non c'è.
+E1901.1	Zia	No, non c'è.
+E1901.2	Zio	Be', non si muore se non si mangia per due o tre giorni, però... // se va avanti troppo, dovremo davvero... // fare il nostro dovere di papà e mamma.
+E1901.3	Zia	È vero.
+E1901.4	Zio	Bene, buon appetiiito!
+E1901.5	Shirabe, Moe, Boku, Zia	Buon appetiiito!
+
+E1902.0	Zio	Grazie per la colazione.
+E1902.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
+
+E1920.0	Zia	Vorrei vedere~ un mondo più grande~ // Io sono~ una cosmea bianca~
+E1920.1	Boku	Che canzone è?
+E1920.2	Zia	Eh? Ah, questa? La zia canticchia quel che le viene. È una hana-uta.
+E1920.3	Boku	Una hana-uta? Una canzone di naso?
+E1920.4	Zia	Una canzone di fiori!
+E1920.5	Zia	Vorrei vedere~ un mondo più grande~ // Io sono~ una cosmea bianca~
+
+E1912.0	Zio	Un uomo non può capire quel che passa per la testa a una ragazza.
+E1912.1	Boku	Di che parli?
+E1912.2	Zio	Di un papà in pensiero per sua figlia che è nell'adolescenza...
+E1912.3	Boku	Adolescianza?
+E1912.4	Zio	Adolescenza.
+E1912.5	Zio	Quando eravamo adolescenti noi, il Giappone era ancora poverissimo, sai.

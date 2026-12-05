@@ -278,6 +278,18 @@
   SHA-1 `caf57171b6f1e52376d31956257b0a13aba56eef`.
 - Avvio in PCSX-ReARMed con BIOS HLE verificato fino al titolo. Resta da controllare il testo in gioco.
 
-## Prossimo lotto · Giorno 18
+## 5 dicembre 2026 · Lotto 13, giorno 18 e prima parte del giorno 19
 
-Riparti da `E1821` in `translation/days/day18.txt`.
+- ID completati in ordine di file: `E1821`, `E1802`, `E1820`, `E1812`, `E1803`, `E1830`, `E1831`, `E1840`, `E1841`, `E1804`, `E1905`, `E1921`, `E1901`, `E1902`, `E1920`, `E1912`.
+- Pagine del diario: `NIKKI_047`, `NIKKI_022`, `NIKKI_049`.
+- Completate 77 righe di testo e 2 riferimenti di sola voce.
+  Verificati ID, ordine, opzioni e pause. Lint senza errori o avvisi.
+  86 pagine d'anteprima senza sforamenti.
+- La build ha impaginato 1118 righe di testo senza rifiuti. PPF e xdelta
+  riapplicate al dump verificato riproducono l'immagine byte per byte.
+  SHA-1 `2660b3b2c74a819ec5639d49aff6dd9e02e6bbe5`.
+- Avvio in PCSX-ReARMed con BIOS HLE verificato fino al titolo. Resta da controllare il testo in gioco.
+
+## Prossimo lotto · Giorno 19
+
+Riparti da `E1910` in `translation/days/day19.txt`.

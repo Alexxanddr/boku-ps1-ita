@@ -1,0 +1,66 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E1821.0	Zia	Speriamo che vada bene...
+E1821.1	Boku	Di che parli?
+E1821.2	Zia	Eheh... Di una ragazza innamorata.
+E1821.3	Zia	Chissà perché, viene un po' di malinconia anche a me.
+E1821.4	Boku	Moe-neechan mi sembra un po' giù.
+E1821.5	Zia	Eheh, capisco. È andata così, allora... // Ma a tutte le ragazze capitano momenti del genere.
+E1821.6	Boku	Anche a te, zia?
+E1821.7	Zia	Sì, anche a me.
+E1821.8	Boku	Come sono deluxe le donne.
+E1821.9	Zia	...Non volevi dire delicate?
+E1821.10	Boku	...Quello.
+E1821.11	Zia	Oggi lascia stare Onee-chan, va bene?
+
+E1802.0	Zio	Grazie per la colazione.
+E1802.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
+E1802.2	(unlabelled)	Pooosta!
+E1802.3	Zia	Arrivooo!
+E1802.4	Moe	O-oh!
+E1802.5	Moe	Vado io a prenderla!
+E1802.6	Zia	Una lettera tanto, tanto importante...
+
+E1820.0	Zia	Speriamo che vada bene...
+E1820.1	Boku	Di che parli?
+E1820.2	Zia	Eheh... Di una ragazza innamorata.
+E1820.3	Zia	Chissà perché, viene un po' di malinconia anche a me.
+E1820.4	Boku	Moe-neechan mi sembra un po' giù.
+E1820.5	Zia	Eheh, capisco. È andata così, allora... // Ma a tutte le ragazze capitano momenti del genere.
+E1820.6	Boku	Anche a te, zia?
+E1820.7	Zia	Sì, anche a me.
+E1820.8	Boku	Come sono deluxe le donne.
+E1820.9	Zia	...Non volevi dire delicate?
+E1820.10	Boku	...Quello.
+E1820.11	Zia	Oggi lascia stare Onee-chan, va bene?
+
+E1812.0	Zio	Oggi dal barbiere ho sentito una cosa. // Giù a valle si dice in giro che le nostre angurie siano proprio buone.
+E1812.1	Zio	Specie tra i bambini, a quanto pare. // Le coltiviamo per noi. Non dovrebbero essere in vendita da nessuna parte...
+
+E1803.0	Moe	...Uff... Non ho fame.
+E1803.1	Boku	Che c'è?
+E1803.2	Shirabe	Scemooo.
+E1803.3	Zio	Bene, buon appetito!
+E1803.4	Shirabe, Moe, Boku, Zia	Buon appetito!
+
+E1830.0	Boku	Onee-chan, che c'è?
+E1830.1	Moe	......
+E1830.2	Boku	Ti fa male qualcosa?
+E1830.3	Moe	Scusa, adesso non...
+E1830.4	Boku	Che c'è?
+E1830.5	Moe	...Mmh.
+E1830.6	Moe	Lasciami stare...
+
+E1831.0	Moe	Non ho più voglia di fare niente... // Chissà se a forza di non mangiare finirò per morire...
+E1831.1	Moe	Quanto sono stupida.
+
+E1840.0	Shirabe	Oggi mi sa che pioverà sangue. Una vera ame di sangue.
+E1840.1	Boku	Ame di sangue? Una caramella di sangue?
+E1840.2	Shirabe	Sì, ho un brutto presentimento.
+E1840.3	Shirabe	A qualcuno capiterà una disgrazia grossa grossa!
+
+E1841.0	Shirabe	Tu del cuore di una ragazza non capisci proprio niente, eh?
+E1841.1	Boku	...Sono un bambino.
+E1841.2	Shirabe	Sei proprio il tipo che avrà guai con le donne.
+
+E1804.0	Zio	Grazie per la cena.
+E1804.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
