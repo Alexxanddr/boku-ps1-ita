@@ -93,6 +93,32 @@
   quelle serali sono state controllate in anteprima.
 - Il quiz `E0221` resta nel gruppo degli eventi condivisi.
 
-## Prossimo lotto · Giorno 3
+## 5 dicembre 2026 · Dialoghi del giorno 3 completati
 
-Riparti da `E0301` in `translation/days/day03.txt` e completa il giorno.
+| ID completati | Scena |
+| --- | --- |
+| `E0301`, `E0302`, `E0307` | La colazione, l'incarico nel campo e la canna da pesca. |
+| `E0306`, `E0391`, `E0392`, `E0384` | La raccolta del mais. |
+| `E0340`, `E0305`, `E0312` | Shirabe e le formiche, la telecronaca del baseball e il soggiorno. |
+| `E0303`, `E0304`, `E0313`, `E0332`, `E0341` | Le lucciole, la cena, la scelta sulla canna, il clarinetto e l'insalata di harusame. |
+
+- Completate 76 righe di testo, incluse cinque telecronache sottotitolate,
+  più due righe di sola voce. ID, ordine, opzioni e pause corrispondono alla
+  base inglese. In `E0340.10` è rimasta la parola inventata «nashinko».
+- Lint dei dialoghi senza errori o avvisi e 91 pagine di anteprima senza
+  sforamenti. La build ha impaginato anche i cinque sottotitoli di `E0305`,
+  per un totale di 221 righe con testo nei primi tre giorni, oltre alla
+  prima pagina del diario. PPF e xdelta riproducono il risultato byte per
+  byte dal dump verificato. SHA-1 dell'immagine patchata
+  `e9fd0e4294db3febeeb78e6c4256efea8efe0315`.
+- In PCSX-ReARMed con BIOS HLE, da un salvataggio generato per il giorno 3,
+  sono state viste le scene di colazione `E0301` ed `E0302`. Restano da
+  provare in gioco la sincronizzazione delle telecronache, i due esiti
+  della scelta `E0313` e le altre scene della giornata.
+- I test mirati per build, impaginazione, lint, font, patch e documentazione
+  hanno dato 224 successi e 5 salti per l'assenza di `armips`. Ruff è passato.
+
+## Prossimo lotto · Giorno 4
+
+Riparti da `E0401` in `translation/days/day04.txt`, con l'invito di
+Shirabe a esplorare i dintorni.
