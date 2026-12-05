@@ -1,0 +1,110 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+
+E2901.0	Zia	Boku, mi sembri già in forma!
+E2901.1	Boku	Sì, adesso sto bene.
+E2901.2	Zia	Davvero? Che bello!
+E2901.3	Zio	Quand'ero bambino... // era tutto più semplice. Ti prendevi un raffreddore e poi guarivi. Bei tempi.
+E2901.4	Zia	Le cose semplici sono sempre le migliori.
+E2901.5	Boku	Lo dite come se io fossi...
+E2901.6	Shirabe	Ma i maschi sono semplici!
+E2901.7	(voice only)
+E2901.8	Zio	Allora, buon appetito!
+E2901.9	Shirabe, Moe, Boku, Zia	Buon appetito!
+
+E2902.0	Zio	Grazie per la colazione.
+E2902.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
+E2902.2	Zia	Boku, quando torni a casa a fine mese... // vuoi portare alla mamma qualche verdura dell'orto o dei fiori?
+E2902.3	Zio	Ma ormai ci siamo quasi... // Anche se gliele porta, cucinare le peserà, no?
+E2902.4	Zia	Hai ragione... Boku, allora portiamole almeno dei fiori. // Che fiori piacciono alla mamma?
+E2902.5	Boku	Mmm, queste cose mica le so.
+E2902.6	Zia	Capisco......
+E2902.7	Shirabe	A Boku piacciono i girasoli!
+E2902.8	Zia	Ah, sì?...
+E2902.9	Zia	Boku, tieni...
+E2902.10	Zia	Sono le foto delle campanelle che hai fatto crescere... // Le ho fotografate tutti i giorni che sono state in fiore // e ho scelto gli scatti più belli. // Ce n'era uno che mi piaceva per ogni giorno, // così ti regalo una foto per ogni giorno di fioritura!
+E2902.11	Boku	Zia! Grazie mille.
+E2902.12	Zia	Figurati. Grazie a te per averle curate.
+E2902.13	Boku	Le terrò da conto.
+E2902.14	Shirabe	Ma a te piacciono i girasoli, capito?
+E2902.15	Boku	Eh?
+E2902.16	Zia	Eheh... Shirabe, sei proprio buffa.
+
+E2920.0	Zia	Senti, Boku, anche a te piacciono i girasoli?
+E2920.1	Boku	Sì, mi piacciono.
+E2920.2	Zia	A tutti i maschietti piacciono i girasoli?
+E2920.3	Boku	Perché?
+E2920.4	Zia	Anche il nostro Onii-chan, che è morto, adorava i girasoli...
+
+E2912.0	Zio	Ultimamente, quando viene sera, mi sento un po' solo, un po' triste... // È una sensazione strana, sai...
+E2912.1	Zio	A pensarci, anche l'anno in cui finì la guerra... // forse l'estate finì un po' così...
+
+E2913.0	Zio	Boku... non vedi l'ora di tornare a casa a vedere il tuo fratellino, vero?
+E2913.1	Boku	Mah. Non tanto...
+E2913.2	Zio	Eh! Perché? I neonati sono carini, dai...
+E2913.3	Boku	Nel mondo dei bambini ci sono cose che capiscono solo i bambini...
+E2913.4	Zio	Oh? Ma sentilo.
+E2913.5	Zio	Comunque, sai, è proprio bello avere un fratello.
+
+E2922.0	Zia	Aaah, magari ne sforno un altro anch'io...
+
+E2930.0	Moe	A proposito, Boku, oggi è la data prevista per il parto della tua mamma.
+E2930.1	Boku	Eh? Che vuol dire data prevista?
+E2930.2	Moe	Mmm, è il giorno in cui dovrebbe nascere il bambino!
+E2930.3	Boku	Onee-chan, ho trovato una cosa strana nella grotta.
+E2930.4	Moe	Oh, una cosa strana? Buon per te. // Potrebbe diventare il tuo tesoro per tutta la vita, Boku. // Custodiscilo con tanta, tanta cura.
+E2930.5	Boku	Quindi uno ha già degli impegni prima ancora di nascere.
+
+E2932.0	Moe	Ora che sei un fratello maggiore, dovrai fare un po' più il grande, Boku.
+E2932.1	Boku	Sì! Mi impegnerò.
+E2932.2	Moe	Anche se magari a dover crescere è proprio Onee-chan...
+
+E2940.0	Shirabe	A pensarci, ultimamente... Jumbo-san non si fa più vedere, eh?
+E2940.1	Boku	Chi? Chi sarebbe?
+E2940.2	Shirabe	Eh? Non lo sai?
+E2940.3	Shirabe	Uffa, con te non c'è speranza! Tanto vale che te ne torni subito a casa tua...
+E2940.4	Shirabe	Allora, Jumbo-san è un pesce... // Abita poco oltre il succhiasucchia viola ed è un grande amico di Shirabe.
+E2940.5	Shirabe	Se lo sarà mangiato qualcuno? Ma perché... // perché spariscono tutti, proprio tutti, senza che te ne accorga?
+E2940.6	Shirabe	Prima di tornare a casa, ci sei andato a salutare Jumbo-san come si deve?
+E2940.7	Boku	E chi è?
+E2940.8	Shirabe	Eh? Non lo sai? È un pesce grosso... // Sei stato qui un mese intero e non sai nemmeno questo? // Uffa, con te non c'è speranza! E allora vattene a casa tua! // Abita poco oltre il succhiasucchia viola... // È grosso grosso, ma proprio grosso!
+E2940.9	Shirabe	Ma perché... perché spariscono tutti, proprio tutti, senza che te ne accorga?
+
+E2950.0	Guts	Quando torni, non farti mettere sotto dai tuoi amici di là.
+E2950.1	Boku	Ahah, guarda che ci andavo già a scuola, là.
+E2950.2	Guts	Ah, già...
+E2950.3	Fat	Ehi, tu, mangia come si deve e metti su un po' di ciccia...
+E2950.4	Boku	Sì, il giusto.
+E2950.5	Quattrocchi	Boku... sai che mi sembra che siamo amici da un sacco di tempo?
+E2950.6	Boku	...Sì, anche a me.
+
+E2951.0	Guts	Io... quando finisco la scuola, mi sa che dovrò andare in città.
+E2951.1	Boku	Perché?
+E2951.2	Guts	Vendono le nostre risaie...
+E2951.3	Boku	......
+
+E2952.0	Fat	Germoglio! Non vuoi diventare bello grasso come il sottoscritto?
+E2952.1	Boku	...Secondo me a Moe-neechan piacciono quelli magri.
+E2952.2	Fat	Gahaha! Ma che dici... // Vedrai che le passa, appena si innamora del sottoscritto.
+
+E2953.0	Quattrocchi	Appena ricomincia la scuola, ti scrivo una lettera, Boku.
+E2953.1	Boku	Sì, e io ti rispondo di sicuro.
+
+E2904.0	Moe	Sììì, rispondo io!
+E2904.1	Moe	Pronto, casa Sorano... Oh! Zio Kubota!
+E2904.2	Moe	...No, no, siamo noi a doverla ringraziare di tutto. // Oh, davvero? Allora le passo Boku. // Bokuuu...
+
+E2906.0	Moe	C'è tuo papà al telefono! Boku, congratulazioni!
+E2906.1	Boku	Sì, ho capito, papà. // Sì, sì...
+E2906.2	Boku	Ciao, papà.
+
+E2907.0	Boku	Hanno detto che è un maschietto...
+E2907.1	(unlabelled)	Evviva! Congratulazioni!
+E2907.2	Moe	Congratulazioni, Onii-chan!
+E2907.3	Boku	Sì!
+
+E2941.0	Shirabe	Adesso che sei un fratello maggiore, non montarti la testa.
+E2941.1	Boku	Beee!
+E2941.2	Shirabe	Anche Shirabe vuole un fratellino. Chissà se qualcuno me ne dà uno?
+E2941.3	Boku	Perché non ne fai uno tu?
+E2941.4	Shirabe	Neanche per sogno! Voglio godermi ancora un bel po' la vita da single!
+E2941.5	Shirabe	Quando avrò un fratellino, ne farò il mio scagnozzo!

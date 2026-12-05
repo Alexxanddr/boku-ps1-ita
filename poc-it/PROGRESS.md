@@ -375,6 +375,18 @@
 - Avvio in PCSX-ReARMed con BIOS HLE verificato fino al titolo. Resta da controllare il testo in gioco.
 - Test mirati: 74 passati e 5 saltati perché richiedono armips. Ruff è passato.
 
-## Prossimo lotto · Giorno 29
+## 5 dicembre 2026 · Lotto 21, giorno 29
 
-Riparti da `E2901` in `translation/days/day29.txt`.
+- ID completati in ordine di file: `E2901`, `E2902`, `E2920`, `E2912`, `E2913`, `E2922`, `E2930`, `E2932`, `E2940`, `E2950`, `E2951`, `E2952`, `E2953`, `E2904`, `E2906`, `E2907`, `E2941`.
+- Pagine del diario: `NIKKI_070`.
+- Completate 91 righe di testo e 1 riferimento di sola voce.
+  Verificati ID, ordine, opzioni e pause. Lint senza errori o avvisi.
+  113 pagine d'anteprima senza sforamenti.
+- La build ha impaginato 1866 righe di testo senza rifiuti. PPF e xdelta
+  riapplicate al dump verificato riproducono l'immagine byte per byte.
+  SHA-1 `fa2d519b33a63f290b48ca99ba478a25b9a3be23`.
+- In PCSX-ReARMed con BIOS HLE, caricato il giorno 29 e verificati in italiano `E2901` ed `E2902`.
+
+## Prossimo lotto · Giorno 30
+
+Riparti da `E3006` in `translation/days/day30.txt`.
