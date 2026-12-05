@@ -315,6 +315,18 @@
 - Avvio in PCSX-ReARMed con BIOS HLE verificato fino al titolo. Resta da controllare il testo in gioco.
 - Test mirati: 224 passati e 5 saltati per l'assenza di `armips`. Ruff è passato.
 
-## Prossimo lotto · Giorno 22
+## 5 dicembre 2026 · Lotto 16, fine del giorno 22 e giorno 23
 
-Riparti da `E2203` in `translation/days/day22.txt`.
+- ID completati in ordine di file: `E2203`, `E2205`, `E2231`, `E2241`, `E2204`, `E2360`, `E2320`, `E2312`, `E2330`, `E2331`, `E2340`, `E2341`.
+- Pagine del diario: `NIKKI_053`, `NIKKI_054`, `NIKKI_056`, `NIKKI_058`, `NIKKI_060`, `NIKKI_065`.
+- Completate 101 righe di testo e 2 riferimenti di sola voce.
+  Verificati ID, ordine, opzioni e pause. Lint senza errori o avvisi.
+  127 pagine d'anteprima senza sforamenti.
+- La build ha impaginato 1417 righe di testo senza rifiuti. PPF e xdelta
+  riapplicate al dump verificato riproducono l'immagine byte per byte.
+  SHA-1 `7aec613a95f45a2fdeb4bab1e9a5ba9a44f7206d`.
+- Avvio in PCSX-ReARMed con BIOS HLE verificato fino al titolo. Resta da controllare il testo in gioco.
+
+## Prossimo lotto · Giorno 24
+
+Riparti da `E2460` in `translation/days/day24.txt`.

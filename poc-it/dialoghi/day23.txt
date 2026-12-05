@@ -1,0 +1,63 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E2360.0	Saori	Boku, quanti nomi di colori conosci?
+E2360.1	Boku	Mmm, un sacco.
+E2360.2	Saori	Allora, di che colore è il cielo oggi?
+E2360.3	Boku	Blu!
+E2360.4	Saori	...Già. È proprio blu e basta.
+E2360.5	Boku	Signorina, se stai troppo ferma...
+E2360.6	Saori	Cosa?
+E2360.7	Boku	ti mangiano le zanzare.
+
+E2320.0	Zia	Boku... È già l'ultima settimana delle tue vacanze estive. // Sbrigati a fare quello che vuoi finché sei in tempo!
+E2320.1	Zia	Anche a me piacerebbero le vacanze estive, fosse pure per una settimana.
+
+E2312.0	Zio	È quasi ora di accendere il forno a salita...
+E2312.1	Boku	Eh? Quando, quando?
+E2312.2	Zio	Presto...
+E2312.3	Zio	Il forno a salita... D'estate fa un caldo, sai.
+
+E2330.0	Moe	Aaah, non ho proprio voglia di fare niente... // Magari potessi fare tutto standomene qui sdraiata cosììì...
+E2330.1	Moe	Aaah... Vorrei che qualcuno, chiunque, mi tirasse su.
+E2330.2	Moe	Oh, e questo cos'è?
+E2330.3	Boku	Questo... ana-ana-bobon.
+E2330.4	Moe	Che cos'è? // Ah, ci sono un dizionario d'inglese e... una lettera tutta sgualcita.
+E2330.5	Boku	Allora è proprio il libro di un alieno.
+E2330.6	Moe	Sciocchino, questo è inglese. In-gle-se!
+E2330.7	Boku	Onee-chan, tu lo capisci l'inglese?
+E2330.8	Moe	Figurati. Me lo insegna il professore che mi sta più antipatico.
+E2330.9	Moe	Provo a leggere un po' la lettera.
+E2330.10	Boku	Sì, fammi sentire, fammi sentire!
+E2330.11	(voice only)
+E2330.12	Moe	...Mi sa che anche la lettera è in inglese.
+E2330.13	Boku	Uffa...
+E2330.14	Moe	Come faccio? Anche a volerla tradurre, ho lasciato il dizionario a scuola... // Chissà se c'è un dizionario d'inglese qui in giro?
+E2330.15	Boku	...Onee-chan, lo fai apposta?
+E2330.16	Moe	Eh? Cosa? Cooosa? Che vuoi dire?
+E2330.17	Moe	Per cena avrò tradotto quella lettera.
+E2330.18	Boku	Ce la fai?
+E2330.19	Moe	Ma sta' zitto! // Se penso che qui dentro c'è il segreto di qualcuno, mi batte forte il cuore... // e chissà perché mi sento un po' meno giù.
+
+E2331.0	Moe	A pensarci, il tesoro del vicepreside... // che cosa sarà mai?
+E2331.1	Moe	Chissà perché... sono un pochino curiosa.
+E2331.2	Boku	Senti, ho trovato una cosa strana in fondo alla grotta.
+E2331.3	Moe	Eh, cooosa? // Mmm, ora sono in modalità pigra. Portamela domani pomeriggio.
+E2331.4	Moe	Onee-chan ha già tanto sonno...
+E2331.5	Moe	Chissà, dopo aver letto quella vecchia lettera... // magari le mie preoccupazioni sono, tipo, piccolissime? // ...Ecco cosa penso, e mi gira tutto per la testa, gira e rigira...
+E2331.6	Boku	Ma di chi è?
+E2331.7	Moe	Non so di chi sia, ma, mmm, come dire... // deve averla lasciata una persona di gran cuore...
+E2331.8	Moe	Da domani...
+E2331.9	Boku	Cosa?
+E2331.10	Moe	Da domani ce la metto tutta... È quel che ho pensato. Un pochino.
+
+E2340.0	Shirabe	Stamattina, mentre mi lavavo la faccia, ho pensato una cosa... // Ma pescare non fa paura?
+E2340.1	Boku	Eh?
+E2340.2	Shirabe	Perché se ti abbocca una balena, // non è che ti trascina fino in mare aperto?
+E2340.3	Shirabe	Stamattina, mentre mi lavavo i denti, ho pensato una cosa... // Ma far volare l'aquilone è proprio un gioco meraviglioso, eh?
+E2340.4	Shirabe	Perché se l'aquilone ti tirasse su // e tu volassi in alto nel cielo, sarebbe un'esperienza davvero, davvero meravigliosa, no?
+
+E2341.0	Shirabe	Pare che domani a cena ci siano gli involtini primavera... // Per Shirabe il cibo cinese è troppo unto. Non mi piace granché.
+E2341.1	Boku	Allora cosa ti piace di quello che cucina la zia?
+E2341.2	Shirabe	Mmm, il riso saltato e il maiale in agrodolce...
+E2341.3	Boku	È roba cinese.

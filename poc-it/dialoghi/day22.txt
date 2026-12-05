@@ -28,3 +28,57 @@ E2210.3	Zio	Immagino che sia meglio avere soldi che non averne... // Lo zio non 
 E2210.4	Zio	A dire il vero, la zia ha un anno più dello zio. // Era un matrimonio combinato, eppure fino alla firma credevo che fosse più giovane.
 E2210.5	Boku	Perché?
 E2210.6	Zio	A quanto pare si fingeva un gattino innocente. E pure un cagnolino, un tanuki e chissà cos'altro... // Ah! Guai a dire alla zia quello che ti ho appena raccontato, capito?
+
+E2203.0	Boku	Com'è delicato, eh?
+E2203.1	Zia	Deluxe!
+E2203.2	Boku	...Quello.
+E2203.3	Zio	Ehm, oggi...
+E2203.4	Zia	Da quella parte è senza wasabi.
+E2203.5	Shirabe	Sushi!
+E2203.6	Boku	Sushi!
+E2203.7	Shirabe	A te quelli al cetriolo!
+E2203.8	Boku	Eeeh...
+E2203.9	Shirabe	Oh oh oh! Oggi per te solo cetrioli, sappilo!
+E2203.10	Boku	Bleah...
+E2203.11	Zia	Su, su.
+E2203.12	Boku	Adesso ti mangiooo...
+E2203.13	Moe	A me la ricciola non va giù.
+E2203.14	Boku	Ah! Io l'adoro!
+E2203.15	Shirabe	Ho detto di no!
+E2203.16	Boku	Onee-chan, c'è altro che non ti piace?
+E2203.17	Shirabe	A te i cetrioli!
+E2203.18	Boku	...Mi sa che divento un delinquente.
+E2203.19	Moe	Ehi, quando glielo diamo il regalo?
+E2203.20	Zio	Bene, prima due parole di papà...
+E2203.21	Shirabe, Moe, Boku, Zia	Buon appetiiito!
+
+E2205.0	Boku	Ah, è patcin-uorc.
+E2205.1	Moe	Proprio così.
+E2205.2	Shirabe	Li regaliamo a papà e mamma per il loro anniversario.
+E2205.3	Shirabe	Per la mamma una presina e per papà un papillon!
+E2205.4	Boku	Un papà leone?
+E2205.5	Moe	Pa-pil-lon. Una cravatta a farfalla!
+
+E2231.0	Moe	Senti, credi che anch'io troverò un tesoro da tenere per tutta la vita?
+E2231.1	Boku	......?
+E2231.2	(unlabelled)	Senti, Onee-chan, qual è la cosa più importante di tutta la tua vita finora?
+E2231.3	Moe	Chissà... // Be', i miei, mia sorella, gli amici più cari e tutti quelli a cui voglio bene... // Sono tutti importantissimi, ma a parte loro... // ci sono giusto i bei ricordi di quando ero piccola... // non mi viene in mente altro a cui tenga tanto.
+E2231.4	Boku	Mmm, allora il tuo tesoro sono i ricordi.
+E2231.5	Moe	Sì, e poi forse anche quel carillon.
+E2231.6	Moe	Fa un suono così carino, quel carillon.
+
+E2241.0	Shirabe	Uff... Ho mangiato troppo. // Mi sa che mi salta fuori un tonno dalla bocca.
+E2241.1	Shirabe	Mi è sparito di nuovo il girovita.
+
+E2204.0	Zio	Grazie per la cena.
+E2204.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E2204.2	Zia	Onee-chan, Shirabe, grazie di cuore per oggi. // Per me e papà i vostri regali saranno un tesoro per tutta la vita.
+E2204.3	Moe	Un tesoro, eh... // Anche a me piacerebbe avere un tesoro da tenere per tutta la vita...
+E2204.4	Zio	Hai solo quindici anni, Moe. // Hai ancora tutto il tempo di trovarne quanti ne vuoi, no?
+E2204.5	Moe	Mmm, la vita dovrebbe andare così, eh...
+E2204.6	Moe	A proposito, hai presente il vicepreside della mia scuola, quello che si dà fin troppo da fare? // Dicono che in guerra abbia nascosto un suo tesoro sulla collina qui dietro.
+E2204.7	Shirabe	Eh? Cosa, cosa, cooosa...
+E2204.8	Zio	Ma un tesoro dei tempi della guerra... se lo vedeste oggi voi ragazzi, // secondo me vi stupirebbe per quanto è misero.
+E2204.9	Moe	Che sarà mai?
+E2204.10	Shirabe	Un perizoma!
+E2204.11	(voice only)
