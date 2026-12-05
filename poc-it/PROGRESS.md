@@ -398,6 +398,19 @@
   SHA-1 `31cb7f18ec3ad619000f786476ad403ca759b2b9`.
 - In PCSX-ReARMed con BIOS HLE, caricato il giorno 30 e verificato in italiano `E3001`. Le 30 scelte di `E3023` sono state controllate in anteprima.
 
-## Prossimo lotto · Giorno 30
+## 5 dicembre 2026 · Lotto 23, fine del giorno 30 e giorno 31
 
-Riparti da `E3042` in `translation/days/day30.txt`.
+- ID completati in ordine di file: `E3042`, `E3003`, `E3005`, `E3013`, `E3022`, `E3031`, `E3043`, `E3004`, `E3101`, `E3102`.
+- Pagine del diario: `NIKKI_071`, `NIKKI_100`.
+- Completate 68 righe di testo e 1 riferimento di sola voce.
+  Verificati ID, ordine, opzioni e pause. Lint senza errori o avvisi.
+  87 pagine d'anteprima senza sforamenti.
+- La build ha impaginato 2013 righe di testo senza rifiuti. PPF e xdelta
+  riapplicate al dump verificato riproducono l'immagine byte per byte.
+  SHA-1 `19ee6e324b72d1a4c659af6d7fd49944f935c85c`.
+- In PCSX-ReARMed con BIOS HLE, caricato il giorno 31 e verificato in italiano `E3101`. Gli eventi `E3171`–`E3180` appartengono a `shared.txt` e restano da tradurre.
+- Test mirati: 74 passati e 5 saltati perché richiedono armips. Ruff è passato.
+
+## Prossimo lotto · Dialoghi condivisi
+
+Completati i file giornalieri da `day01.txt` a `day31.txt`. Prosegui con `translation/days/shared.txt`, che include anche gli ID `E3171`–`E3180` del giorno 31.

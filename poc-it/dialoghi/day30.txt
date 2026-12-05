@@ -89,3 +89,67 @@ E3033.1	Moe	Appena la trovo le do uno schiaffone. Ma guarda...
 E3030.0	Moe	Stai già facendo la valigia?
 E3030.1	Boku	Macché... ho portato solo una borsa piccola.
 E3030.2	Moe	...Ah, ecco perché avevi gli stessi vestiti tutti i giorni.
+
+E3042.0	Shirabe	Guarda che quando te ne vai non sentirà la tua mancanza nessuno! // Proprio nessuno, nessuno!
+E3042.1	Boku	...Tutti pensano che sei sparita e ti stanno cercando.
+E3042.2	Shirabe	Eh? Chi sarebbe sparito?
+E3042.3	Boku	Tu. Tap-pet-ta.
+E3042.4	Shirabe	Che vorresti dire?
+E3042.5	Boku	Comunque, perché non torni a casa?
+E3042.6	Shirabe	No! Ho una cosa da fare qui. // Piuttosto, hai visto il mio fiocco per terra vicino a casa? // L'ho perso stamattina... lo tengo fermo con un elastico.
+E3042.7	Boku	...Sono tutti preoccupati.
+E3042.8	Shirabe	Che insistenza... Pensaci tu! Sei il mio servo, il mio servo-Boku, no?
+E3042.9	Boku	...Che vorresti dire?
+E3042.10	Shirabe	Smettila di scocciarmi! Bleah!
+E3042.11	Boku	Bleah a te!
+E3042.12	Shirabe	Tu sei proprio...
+E3042.13	Boku	Cosa?
+E3042.14	Shirabe	Lascia stare. Fa' come ti pare!
+E3042.15	Boku	Ma che le prende?
+
+E3003.0	Moe	Mamma! È tornata Shirabe!
+E3003.1	Zia	...!
+
+E3005.0	Zio	Oh, ci hai fatto preoccupare. Meno male che non ti è successo niente. Meno male.
+E3005.1	Moe	Scema.
+E3005.2	Zia	Shirabe... dov'eri andata?
+E3005.3	Shirabe	Verso il mare...
+E3005.4	Zio	Non devi andare così lontano da sola.
+E3005.5	Shirabe	Scusate...
+E3005.6	Moe	Eh? Da quando fai la brava?
+E3005.7	Shirabe	Questo...... è per te.
+E3005.8	Boku	Eh?
+E3005.9	Shirabe	Ho detto che è per te!
+E3005.10	Boku	......
+
+E3013.0	Zio	ZzZzz......
+
+E3022.0	Zia	La zia, a dire il vero, voleva diventare una fotografa professionista a Tokyo, // una di quelle le cui foto restano anche dopo la loro morte... // Ma posso lasciare al mondo due figlie così care, // quindi forse il mio sogno si è avverato lo stesso, eheh... // Oh? A pensarci, non l'ho mai detto a nessuno prima d'ora... // chissà perché l'ho detto proprio a te, Boku... // Mah... che strano...
+
+E3031.0	Moe	Oggi, quando papà ha trovato Shirabe, pare che fosse nel campo di girasoli. // Abbi cura del suo regalo, mi raccomando...
+E3031.1	Boku	Sì!
+E3031.2	Moe	Chissà se Shirabe è uscita di prima mattina // per cogliere dei girasoli da regalarti, Boku.
+E3031.3	Boku	Chissà...
+E3031.4	Moe	Mi hanno detto che oggi hai trovato tu Shirabe, Boku. // Scusa se mia sorella ti ha dato da fare. Grazie...
+E3031.5	Moe	Ah, ci sono! Ti do un premio per ringraziarti.
+E3031.6	(unlabelled)	Un timbro in più sulla tessera della ginnastica alla radio!
+E3031.7	Moe	Ehehe, è un segreto...
+E3031.8	Moe	Aaah, dopodomani ricomincia la scuola...
+
+E3043.0	Shirabe	Ma sbrigati a tornartene a casa...
+E3043.1	Shirabe	Odio le vacanze estive...
+
+E3004.0	Zio	Grazie per la cena.
+E3004.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E3004.2	Zia	Senti, Boku... // secondo te le figlie della zia sono due bambine proprio, proprio brave?
+E3004.3	Boku	...Sì.
+E3004.4	Zia	Sai, alla zia... basta averle qui vicino // per pensare che sono contenta di essere nata, // e di essere diventata la loro mamma... // ecco quanto sono felice... // E voglio bene anche a Yusaku, per la famiglia felice che ha messo su...
+E3004.5	Boku	......
+E3004.6	Zia	In queste vacanze estive la zia è riuscita a regalare un po' di felicità anche a te, Boku?
+E3004.7	[SEL]	Sì! | Un po'
+E3004.8	Zia	Sono proprio contenta. Grazie, Boku...
+E3004.9	Zia	Eheh, capisco. Un po', eh... // Però noi siamo stati proprio, proprio bene con te qui, Boku. // Era da un bel pezzo che non c'era tanta allegria in casa...
+E3004.10	Boku	...Facevo così tanto chiasso?
+E3004.11	Zia	Eheh, figurati. Sei stato un bambino bravissimo...
+E3004.12	Boku	Davvero? Grazie, zia!
+E3004.13	Zia	Di niente.

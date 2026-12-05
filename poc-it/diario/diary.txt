@@ -37,3 +37,5 @@ nikki@NIKKI_066	Dentro un albero grande grande scorre tanta, tanta acqua. La sen
 nikki@NIKKI_067	Addio, signorina a cui volevo bene. Ti piaceva più il lupo giapponese di me, vero?
 nikki@NIKKI_069	Cof, cof. Ho preso un raffreddore d'estate. La zia ha appoggiato la fronte alla mia e il cuore mi ha fatto tum tum... Mi piacerebbe essere un bambino di questa casa.
 nikki@NIKKI_070	È nato il mio fratellino. Sono contento. Però le vacanze estive sono quasi finite. Sono contento. Sono triste.
+nikki@NIKKI_071	Shirabe era sparita per cercare i girasoli. Erano un regalo per me. Shirabe, grazie, grazie.
+nikki@NIKKI_100	Sono state delle vacanze estive stupende, tutte di niente di niente.

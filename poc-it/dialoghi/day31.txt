@@ -1,0 +1,16 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+
+E3101.0	Zio	Forse perché ieri mi sono addormentato in soggiorno, ma oggi mi fanno male tutte le ossa...
+E3101.1	Moe	Parli come un vecchietto.
+E3101.2	Zio	Ehi, a forza di dirlo poi succede davvero.
+E3101.3	Zia	Ti senti bene?
+E3101.4	Zio	Be', più o meno.
+E3101.5	Moe	Riguardati.
+E3101.6	Zio	Mm, grazie.
+E3101.7	Zio	E allora, buon appetitooo!
+E3101.8	Shirabe, Moe, Boku, Zia	Buon appetitooo!
+
+E3102.0	Zio	Grazie per la colazione.
+E3102.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
+E3102.2	(voice only)
+E3102.3	Zia	Bokuuu, è arrivato il tuo papà!
