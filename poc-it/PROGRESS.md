@@ -141,7 +141,31 @@
   salvataggio generato per il giorno 4. Il resto del giro è stato
   controllato in anteprima.
 
-## Prossimo lotto · Serata del giorno 4
+## 5 dicembre 2026 · Serata del giorno 4 e giorno 5 completati
 
-Riparti da `E0404` in `translation/days/day04.txt`, con il menu degli
-sciroppi, poi continua dal giorno 5.
+| ID completati | Scena |
+| --- | --- |
+| `E0404`, `E0406`, `E0434`, `E0441`, `E0446` | La cena, il ghiaccio tritato e i saluti di Shirabe. |
+| `E0502`, `E0520`, `E0510`, `E0540` | La riunione sulle lucciole, la nostalgia, l'aeroplanino e le formiche. |
+| `E0551`, `E0570` | La presentazione di Guts, il patto e i coleotteri della base. |
+| `E0512`, `E0504`, `E0541` | La riunione in paese, la cena e Shirabe davanti alla TV. |
+| `nikki@NIKKI_006` | L'uscita notturna per le lucciole. |
+
+- Completate 104 righe con testo e un riferimento di sola voce. Verificati
+  ID, ordine e pause. Le due versioni del menu `E0404` conservano in
+  anteprima le quattro opzioni di base e la quinta opzione quando prevista.
+- Il lint dei dialoghi ha dato zero errori e zero avvisi. Le 147 pagine
+  d'anteprima del lotto sono senza sforamenti. La build ha accettato tutte
+  le 411 righe con testo e le quattro pagine del diario.
+- PPF e xdelta riproducono il risultato byte per byte dal dump verificato.
+  SHA-1 dell'immagine patchata `fbb1941766a6feece28b751374e1626ad97b9db4`.
+- In PCSX-ReARMed con BIOS HLE è stata vista la conversazione di colazione
+  `E0502` da un salvataggio generato per il giorno 5. Restano da provare
+  in gioco il menu serale del giorno 4, l'incontro con Guts e l'uscita
+  verso il Ruscello delle Lucciole.
+- I test mirati hanno dato 224 successi e 5 salti per l'assenza di
+  `armips`. Ruff è passato.
+
+## Prossimo lotto · Giorno 6
+
+Riparti da `E0605` in `translation/days/day06.txt`.

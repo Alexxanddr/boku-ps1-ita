@@ -105,3 +105,38 @@ E0405.4	Narratore	Sono spacciato! Proprio mentre lo pensavo...
 E0405.5	(voice only)
 E0405.6	Ragazzo	Tsk! Sarà un cane selvatico sceso dai monti...
 E0405.7	Narratore	Quell'ululato veniva da lontano, dal cuore delle montagne. // In mezzo a quelle colline chiassose d'estate, suonava così solo e triste...
+
+E0404.0	Zio	Grazie per la cena.
+E0404.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E0404.2	Zio	Uff, che caldo anche stasera.
+E0404.3	Zia	Allora vi preparo del ghiaccio tritato?
+E0404.4	Zia	Che sciroppo ci vuoi sopra?
+E0404.5	Boku	Mmm, vediamo...
+E0404.6	[SEL]	Melone | Fragola | Limone | Mizore
+E0404.7	[SEL]	Melone | Fragola | Limone | Mizore | Speciale arcobaleno
+E0404.8	Zia	Bene, lo preparo subito.
+
+E0406.0	Boku	Uah, che meraviglia!
+E0406.1	Shirabe	Mi raccomando, mangialo come si deve e con tanta, tantissima gratitudine.
+E0406.2	Zia	Shirabe, insomma... // Boku, di ghiaccio ce n'è quanto ne vuoi, quindi mangia pure. // Qui, in mezzo ai monti, non c'è un dottore. // Se prendi un raffreddore o ti punge un'ape, non puoi mica correre all'ospedale, // perciò teniamo sempre del ghiaccio pronto.
+E0406.3	Moe	E fra una cosa e l'altra ci siamo fatte la scorza dura.
+E0406.4	Shirabe, Moe, Boku, Zia	Ah ah ah.
+E0406.5	Zio	A proposito, Boku, lascia stare quell'alveare. // Da piccolo, lo zio una volta ne ha buttato giù uno con la canna da pesca. // Gli è corso dietro uno sciame intero. Che brutta avventura!
+E0406.6	Boku	Sì, ho capito, zio. // Non lo farei mai.
+E0406.7	Boku	Zia, grazie!
+E0406.8	Zia	Ma figurati, è una sciocchezza.
+E0406.9	Zia	Oh, Boku, allora te ne preparo un altro po'.
+E0406.10	Zia	Però non mangiarne troppo, o ti viene mal di pancia.
+E0406.11	Shirabe	Mi raccomando, mangialo come si deve e con tanta, tantissima gratitudine. Da morire di gratitudine.
+E0406.12	Zia	Shirabe, insomma...
+E0406.13	Shirabe, Moe, Boku, Zia	Ah ah ah.
+E0406.14	Boku	Zia, grazie di tutto!
+
+E0434.0	Moe	Eh eh eh... // Il ghiaccio tritato è fantastico. Ha così poche calorie.
+E0434.1	Moe	Vorrei mangiare solo quello.
+
+E0441.0	Shirabe	Tu! Shirabe si è presa il disturbo di aspettarti per farti vedere un sacco di cose e tu... // te ne vai per conto tuo a metà strada. Sei proprio un ingrato!
+E0441.1	Shirabe	Ma insomma, che ti è saltato in mente...
+E0441.2	Shirabe	Oggi ci siamo divertiti tanto, tanto, vero? // La prossima volta ti porterò ancora più lontano...
+
+E0446.0	Shirabe	Oggi ci siamo divertiti tanto, tanto, vero? // La prossima volta ti porterò ancora più lontano...

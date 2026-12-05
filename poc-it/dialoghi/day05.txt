@@ -1,0 +1,84 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E0502.0	Zio	Grazie per la colazione.
+E0502.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
+E0502.2	Zia	Yu-chan, stasera vai alla riunione a Sagi-no-sato, vero?
+E0502.3	Zio	Sì! Si parla di far crescere le larve delle lucciole anche nei torrenti fuori da Tsukiyono, // facendo un po' più attenzione a come usiamo i pesticidi... Mi pare che la riunione sia per quello. // Ceno e poi vado.
+E0502.4	Boku	Le larve delle lucciole?
+E0502.5	Zio	Ah, c'è un tipo di lucciola che da larva vive nel fiume. // Mangia le lumachine d'acqua e cresce. // A proposito, stasera lo zio sarà fuori, ma // tu non andare al Ruscello delle Lucciole. È pericoloso.
+E0502.6	Boku	Sì, ho capito, zio.
+E0502.7	Narratore	Era la mia unica occasione per andare al Ruscello delle Lucciole di notte.
+
+E0520.0	Zia	Boku! Facciamo il gioco di indovinare la cena? // Se ti va, vieni a trovare la zia in cucina verso fine pomeriggio.
+E0520.1	Zia	Ogni giorno la zia non vede l'ora di cucinare per tutti...
+E0520.2	Zia	Boku, ormai la mamma ti mancherà. // Ti è venuta nostalgia di casa?
+E0520.3	Boku	Cos'è la nostalgia?
+E0520.4	Zia	Vedi, quando qualcuno che ti è sempre stato accanto, // qualcuno a cui vuoi tanto bene, non è più lì con te... // Il tuo papà e la tua mamma, per esempio. // Non ti senti un po' triste o solo?
+E0520.5	Boku	Perché?
+E0520.6	Zia	Oh? Non ti senti solo?
+E0520.7	Boku	...No.
+E0520.8	Zia	Ma guarda, Boku. Sei già un ometto.
+E0520.9	Boku	Sì. Però adesso che so cos'è la nostalgia, // mi viene quasi voglia di provarla.
+E0520.10	Zia	...Capisco. Be', allora impegnati.
+E0520.11	Zia	Sai, la zia... // appena arrivata a Tokyo, da ragazza, ha subito avuto nostalgia di casa.
+
+E0510.0	Boku	Oh, zio, lì davanti hai un aeroplanino!
+E0510.1	Zio	Sì! // Qui in casa c'era chi, da piccolo, andava matto per gli aerei. // Perciò la zia si è messa d'impegno e l'ha montato.
+E0510.2	Boku	Tu non li sai fare, zio?
+E0510.3	Zio	Ah ah ah, lo zio li sa fare e gli piace anche, // ma di queste cose di solito si occupa la zia.
+E0510.4	Boku	Zio, tu le hai mai viste, le lucciole?
+E0510.5	Zio	Mh mh. Una volta, poi, se ne vedevano dappertutto.
+
+E0540.0	Shirabe	Anche oggi le formiche operaie si danno da fare. Lavorano, lavorano... // Che meraviglia...
+E0540.1	Shirabe	Hai provato il Jizo-sama che predice la fortuna, oggi? // Se provi e riprovi finché non esce "Gran fortuna", // magari anche uno sfortunato come te avrà una vita un pochino migliore.
+E0540.2	Boku	Ma allora... Dovrei dare un colpo a Jizo-sama ogni volta!
+E0540.3	Shirabe	Sempre meglio che prenderle da me, no?
+
+E0551.0	Ragazzo	Eh? Tu chi sei?
+E0551.1	Boku	...Stavi mangiando l'anguria?
+E0551.2	Ragazzo	Sì, qui ce n'è a volontà.
+E0551.3	Boku	È buona?
+E0551.4	Ragazzo	Quelle di mio nonno a Okuzawa sono più buone. Questa, mah... così così. // Ne vuoi? Se vuoi, te ne porto un po'.
+E0551.5	Boku	Allora ne assaggio un po' uno di questi giorni.
+E0551.6	Ragazzo	Come ti chiami?
+E0551.7	Boku	...Mi chiamo Boku. // Sono qui solo per le vacanze estive, da mio zio giù di là.
+E0551.8	Ragazzo	Cosa! Ahi, questa è brutta... // Tuo zio sta in quella casa laggiù dove fanno la ceramica, vero?
+E0551.9	Boku	Sì...
+E0551.10	Boku	Anche quest'anguria viene da lì, sai.
+E0551.11	Ragazzo	Capisco...
+E0551.12	Ragazzo	Non fare la spia. // Capito? È un patto tra uomini. Se lo rompi, cento colpetti sul polso. // Promesso, stragiurato!
+E0551.13	Boku	Sì, lo so.
+E0551.14	Ragazzo	Bene, a posto!
+E0551.15	Ragazzo	Mi chiamo Guts.
+E0551.16	Guts	Questa è la nostra base segreta segretissima. // Eh, forte, vero?
+E0551.17	Guts	A dire il vero possono entrarci solo i membri, ma...
+E0551.18	Guts	Da oggi hai un permesso speciale per entrare!
+E0551.19	Boku	Perché so il segreto delle angurie?
+E0551.20	Guts	Eh, proprio così.
+E0551.21	Boku	Ehi, ehi, qual è la parola d'ordine?
+E0551.22	Guts	Eh? Che cosa?
+E0551.23	Boku	Non c'è una parola d'ordine per entrare nella base?
+E0551.24	Guts	Ah, quella? Be', è...
+E0551.25	Guts	Ehm... // Oh no! L'ho dimenticata!
+
+E0570.0	Guts	Qui ognuno fa lottare i suoi scarabei rinoceronte e cervi volanti, // e poi ce li scambiamo.
+
+E0512.0	Zio	Che seccatura, la riunione in paese... // Boku, ci vuoi andare tu al posto dello zio?
+E0512.1	Zia	Non ci provare! Se dici queste cose e Boku impara a fare il pelandrone come te, // poi danno la colpa a me...
+E0512.2	Zio	Da quanti giorni è che non esco da questa valle...
+
+E0504.0	(voice only)
+E0504.1	Zia	In macchina c'era la tuta larga di Moe, // così papà ha detto che se la metteva se faceva fresco.
+E0504.2	Moe	È larga perché papà ci si è infilato a forza.
+E0504.3	Shirabe	Papà potrebbe mettersi anche quella di Shirabe?
+E0504.4	Zia	Bene, allora...
+E0504.5	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E0504.6	Zia	Forse la mamma riuscirebbe a mettersela. // Però le farebbe da pantaloncini.
+
+E0541.0	Shirabe	Uh, ho di nuovo fame...
+E0541.1	Boku	Ehi, Tappetta...
+E0541.2	Shirabe	Ah! Ti avevo detto che è proibito!
+E0541.3	Boku	Ma quando vi mettete in fila per altezza a scuola, tu che numero sei partendo da davanti?
+E0541.4	Shirabe	...Be', con permesso. La prima.
+E0541.5	Shirabe	Se mi chiami Tappetta, non ti perdono. // Un giorno Shirabe diventerà grande...
+E0541.6	Boku	Lo conosci Guts?
+E0541.7	Shirabe	Sì, conosco Gacchan. // È amico di Quattrocchi, quel fifone della classe di Shirabe, e del ciccione di una classe più avanti.
