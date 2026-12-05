@@ -1,0 +1,117 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E0605.0	Shirabe	Buh!
+E0605.1	Boku	Uah!
+E0605.2	Shirabe	È ora di colazione.
+E0605.3	Boku	Mmm... Eh? E la ginnastica?
+E0605.4	Shirabe	Dormiglione!
+
+E0620.0	Zia	Boku, ieri sera non sarai mica evaso mentre lo zio era via.
+E0620.1	Zia	Stamattina hai dormito parecchio, eh?
+E0620.2	Boku	Sì.
+E0620.3	Zia	Boku, non è che nascondi qualcosa alla zia?
+E0620.4	Boku	Eh? Non mi pare di nascondere niente...
+E0620.5	Zia	Ah, daaavvero? // Ieri sera sei andato al Ruscello delle Lucciole, vero?
+E0620.6	Boku	Scusa. Ma... // Ma come l'hai saputo?
+E0620.7	Zia	Eh eh... Poco fa, quando sono andata a cambiarti le lenzuola, // è uscito un ospite dal tuo futon. // Alla zia è preso un tale spavento che ha cominciato a sbracciarsi, ma è riuscita ad acchiapparlo.
+E0620.8	Boku	Una lucciola? È uscita una lucciola?
+E0620.9	Zia	Però la tua gabbietta degli insetti sembrava piena, // così la zia è andata al ruscello e l'ha liberata.
+E0620.10	Boku	Nooo...
+E0620.11	Zia	Però la lucciola è rimasta con te fino al mattino. // Magari è stata bene...
+E0620.12	Zia	Mmm? Chissà. // Guarda nella tua gabbietta e lo scoprirai.
+E0620.13	Boku	Uah, grazie, zia!
+E0620.14	Zia	Però di giorno la lucciola sembra solo un cerambice, eh?
+
+E0606.0	(voice only)	Oggi, in occasione della cerimonia per la pace, una folla si è riunita al Parco della Pace di Hiroshima.
+
+E0640.0	Shirabe	Sai, Shirabe... // adora le formichine.
+E0640.1	Boku	Perché?
+E0640.2	Shirabe	Intendo imparare l'arte di regnare dal mondo delle formiche.
+E0640.3	Boku	...L'arte di re... gnare?
+E0640.4	Shirabe	E allora davanti a Shirabe si spalancherà un futuro glorioso.
+E0640.5	Boku	...
+E0640.6	Shirabe	E poi farò brum brum.
+E0640.7	Boku	...Con cosa?
+E0640.8	Shirabe	Con la mia Mercedes!
+E0640.9	Shirabe	Shirabe diventerà grande, a tutti i costi.
+
+E0614.0	Zio	Oggi faccio la guardia qui, così i ladri di angurie non si fanno vedere.
+E0614.1	Zio	Ah, con un caldo così ci vorrebbe proprio una fetta d'anguria fredda.
+
+E0650.0	Quattrocchi	Eccolo, eccolo...
+E0650.1	Fat	Sento la puzza marcia della città.
+E0650.2	Guts	Ehi, Germoglio, hai fatto una bella colazione?
+E0650.3	(voice only)
+E0650.4	Guts	Ve lo presento. Lui è Boku-chan.
+E0650.5	Boku	Piacere...
+E0650.6	Guts	Lui invece è il Mammut Ciccione.
+E0650.7	Fat	Sta' zitto!
+E0650.8	Guts	Lo chiamiamo Fat. Andate d'accordo, eh?
+E0650.9	Boku	Che vuol dire?
+E0650.10	Fat	Sai, una ragazza straniera era venuta a dare una mano in una fattoria a Sagi-no-sato. // Ha guardato il sottoscritto con gli occhi sognanti, tutti lucidi, e ha detto:
+E0650.11	Guts, Fat, Quattrocchi	Ohhh! Fat!
+E0650.12	(voice only)
+E0650.13	Boku	Allora, che vuol dire?
+E0650.14	Guts	E lui è Quattrocchi. È sveglio, ma sveeeglio.
+E0650.15	Quattrocchi	Ciao, Boku. Sai che hai dei begli occhi?
+E0650.16	Boku	...Eh?
+E0650.17	Guts	È un tipo un po' strano, ma // se lo prendi in giro, te la vedi con me.
+E0650.18	Boku	Ma ti dico che non lo farei!
+
+E0651.0	Guts	Non l'hai detto a tuo zio, il nostro segreto, vero?
+E0651.1	Boku	...Certo che no.
+E0651.2	Guts	Se rompi il patto...
+E0651.3	Guts, Fat, Quattrocchi	Penitenza: cento colpetti sul polso!
+E0651.4	Guts	Che classe fai?
+E0651.5	Boku	La terza.
+E0651.6	Guts	Ah, tutto qui? Io faccio la quinta.
+E0651.7	Fat	Il sottoscritto fa la quarta.
+E0651.8	Quattrocchi	Sono tutti più grandi di me. Faccio solo la seconda.
+E0651.9	Boku	Come Shirabe?
+E0651.10	Quattrocchi	Sì, sì, è tremenda! Tremenda! // Pensa, non passa giorno senza che mi prenda in giro. // È proprio tremenda! Tremenda!
+
+E0652.0	Fat	Ma tu adesso dove stai?
+E0652.1	Boku	Da mio zio... nella casa proprio qui sotto.
+E0652.2	Fat	Eh? Ma quella è casa Sorano!
+E0652.3	Boku	Sì, esatto.
+E0652.4	Fat	Capisco. Proprio quella casa, eh.
+E0652.5	Boku	Che c'è?
+E0652.6	Quattrocchi	A Fat piace la ragazza delle medie che abita lì.
+E0652.7	Boku	Eh? Moe-neechan?
+E0652.8	Fat	Ah, brutto...! // Vuoi che ti infili una mano in gola e ti rivolti come un calzino?
+E0652.9	Guts	Su, su, calmi, calmi.
+E0652.10	Fat	Moe-san è proprio meravigliosa, eh... // Beato te che puoi stare in casa con lei... // Senti, e se ci scambiassimo di nascosto, solo per un giorno?
+
+E0653.0	Quattrocchi	Boku, tu leggi tanti libri?
+E0653.1	Boku	Sì, mi piacciono un sacco.
+E0653.2	Quattrocchi	Meno male... Sai, qui faccio un po' fatica, perché agli altri non piace parlare delle stesse cose che piacciono a me.
+E0653.3	Guts, Fat	Detta così sembriamo scemi!
+
+E0607.0	Boku	Uaaah...
+E0607.1	Narratore	Si stava così tranquilli sulla collina che il panorama invitava meno a un bel respiro // che a un gran sbadiglio.
+E0607.2	Boku	Uaaah...
+
+E0608.0	Boku	Quest'albero tutto crepe, il mio gata-pon, è una quercia seghettata?
+
+E0609.0	Boku	Quest'albero tutto crepe, il mio gata-pon, è una quercia seghettata?
+
+E0612.0	Zio	Ah, che faticaccia. // Oggi lo zio ha fatto la guardia al campo di angurie tutto il giorno. // Sono lieto di annunciare che le perdite di oggi ammontano a zero.
+E0612.1	Zio	Oggi fare la guardia mi ha sfinito... // Ma figurati se in una giornata così si fanno vedere i ladri di angurie...
+E0612.2	Zio	Vabbè... Dopo un giorno solo, con la guardia al campo ho finiiito. // È una faticaccia. Dico sul serio...
+
+E0604.0	Zio	Grazie per la cena.
+E0604.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E0604.2	Boku	Zio, cosa mangiano gli scarabei rinoceronte?
+E0604.3	Zio	Mmm, vediamo. Direi che gli piace tutto quello che è dolce.
+E0604.4	Boku	Tutto quello che è dolce? Anche le caramelle?
+E0604.5	Zia	Ah ah ah, per quanto gli piacciano i dolci, // i bignè e le cialde per loro sarebbero sprecati, no? // Per esempio, un po' d'acqua e zucchero, o il succo che resta dopo aver mangiato l'anguria... // Li spalmavamo sulle querce seghettate e sugli spini di Giuda e andavamo a vedere al mattino o alla sera.
+E0604.6	Boku	Mmm, acqua e zucchero... // Senti, com'è fatta una quercia seghettata?
+E0604.7	Zio	È un albero grande e grosso, con dei crepacci sulla corteccia, // perciò secondo me lo riconosci appena lo vedi.
+E0604.8	Boku	Ah, capito.
+
+E0641.0	Shirabe	Ho guardato le formichine tutto il giorno e ho capito una cosa...
+E0641.1	Boku	Cosa? Che cos'hai capito?
+E0641.2	Shirabe	Che è una noia.
+E0641.3	Shirabe	Chissà se da qualche parte ci sono formiche divertenti, // come quelle di Tom e Jerry.
+
+E0670.0	(unlabelled)	Hai trovato lo zucchero.
+E0670.1	(unlabelled)	Hai preso l'acqua zuccherata.

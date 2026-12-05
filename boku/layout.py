@@ -424,7 +424,7 @@ def speaker_label(speaker: str) -> tuple[str, list[str]]:
     """
     if speaker in UNLABELLED_SPEAKERS:
         return "", []
-    labels = SPEAKER_LABELS | {"Papà", "Zio", "Zia", "Ragazzo"}
+    labels = SPEAKER_LABELS | {"Papà", "Zio", "Zia", "Ragazzo", "Quattrocchi"}
     unknown = [name for name in speaker.split(", ") if name not in labels]
     return speaker, unknown
 

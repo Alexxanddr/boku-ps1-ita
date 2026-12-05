@@ -166,6 +166,23 @@
 - I test mirati hanno dato 224 successi e 5 salti per l'assenza di
   `armips`. Ruff è passato.
 
-## Prossimo lotto · Giorno 6
+## 5 dicembre 2026 · Giorno 6 completato
 
-Riparti da `E0605` in `translation/days/day06.txt`.
+- `E0605`, `E0620`, `E0606`, `E0640`, `E0614`: il risveglio,
+  la lucciola, il notiziario, le formiche e la guardia alle angurie.
+- `E0650–E0653`, `E0607–E0609`, `E0612`, `E0604`, `E0641`,
+  `E0670`: i ragazzi della base, la collina, gli alberi, gli scarabei
+  e l'acqua zuccherata. Tradotta anche la pagina `NIKKI_030`.
+- Verificato `E0605` in PCSX-ReARMed con BIOS HLE, su un salvataggio
+  generato per il mattino dopo le lucciole. Il notiziario di Hiroshima
+  è stato impaginato in build. Resta da controllare la sincronia in gioco.
+- Completate 99 righe con testo e 2 riferimenti di sola voce.
+  Verificati ID, ordine, opzioni e pause. Lint dei dialoghi senza
+  errori o avvisi e 124 pagine d'anteprima senza sforamenti.
+- La build ha accettato 510 righe con testo. PPF e xdelta,
+  riapplicate al dump verificato, riproducono l'immagine byte per byte.
+  SHA-1 `14e7b16b60e7646217761b4f58c241cf67cd5c05`.
+
+## Prossimo lotto · Giorno 7
+
+Riparti da `E0701` in `translation/days/day07.txt`.
