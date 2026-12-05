@@ -1,0 +1,87 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E2160.0	Boku	Ma a leggere tutti quei libri non ti rovini gli occhi?
+E2160.1	Saori	Meglio che rovinarsi il cervello!
+
+E2101.0	Shirabe	Ehi, lo sai?
+E2101.1	Zia	Mh? Che c'è?
+E2101.2	Shirabe	Ieri non facevi che pensare alla Signorina del Bagno nella vasca, vero? // ...Spione!
+E2101.3	Boku	Eh? Non è vero.
+E2101.4	Zia	Shirabe, da cosa l'hai capito?
+E2101.5	Shirabe	Intuito femminile!
+E2101.6	Zia	Ma guarda!
+E2101.7	Zio	E allora, buon appetitooo!
+E2101.8	Shirabe, Moe, Boku, Zia	Buon appetitooo!
+
+E2120.0	Zia	La zia ha quaranta decimi, sai?
+E2120.1	Boku	Quaranta cosa?
+E2120.2	Zia	Di vista. Da tutti e due gli occhi...
+E2120.3	Zia	Eh? Saranno uccelli migratori...
+
+E2112.0	Zio	Kaoru, una birra... ah, lascia stare. Non la voglio più.
+E2112.1	Zio	Non so perché, ma ultimamente dormo poco...
+
+E2105.0	Moe	Stai bene? // Sembrava un episodio intitolato "La figuraccia di Moe-neechan"... // Ti gira ancora la testa?
+E2105.1	Boku	...Mhm.
+E2105.2	Moe	Papà si è arrabbiato con me. Dice che ultimamente faccio le cose senza pensare.
+E2105.3	Boku	...Onee-chan, davvero non andrai alle superiori?
+E2105.4	Moe	No.
+E2105.5	Boku	......
+E2105.6	Moe	Senti, anche ai maschi della tua età interessa vedere le ragazze nude?
+E2105.7	Boku	......
+E2105.8	Moe	Mmm, direi di no... // Ah, anch'io avevo un fratellino carino, una volta...
+E2105.9	Boku	Eh?
+E2105.10	Moe	Mmm, no, niente.
+
+E2109.0	Moe	Scusa, Boku. Dopo quello spavento nel bagno, però, // mi si è un po' diradata la nebbia nel cuore e mi sento più leggera.
+E2109.1	Boku	......
+E2109.2	Moe	Ma studiare, essere giovani e tutto il resto... // Le cose faticose, quelle proprio non ho voglia di farle...
+E2109.3	Moe	Ah, non ho voglia di fare proprio nieeente.
+
+E2113.0	Zio	Boku, tutto bene?
+E2113.1	Boku	Sì, sto bene.
+E2113.2	Zio	Ah, meno male.
+E2113.3	Zio	Le ragazze resistono di più a mollo, dopotutto.
+
+E2122.0	Boku	Zia, qualche volta batte forte anche a te il cuore?
+E2122.1	Zia	Mm-mm... // Vediamo. Ogni tanto mi capita ancora...
+E2122.2	Boku	Quando?
+E2122.3	Zia	Ah ah ah... è un segreto.
+
+E2130.0	Moe	Nella mia vita passata ero di sicuro una lumaca senza guscio. // O magari un lombrico... // Ah! Una medusa che galleggia tranquilla sulle onde... // Anche quella sarebbe un caso disperato... mi starebbe bene...
+E2130.1	Moe	Ma che cosa mi manca, in questo momento?
+E2130.2	Boku	...Il nutrimento.
+
+E2140.0	Shirabe	Spione!
+E2140.1	Boku	Gne gne! Tua mamma ha l'ombelico in fuori!
+E2140.2	Shirabe	Ah! Lo dico alla mamma!
+E2140.3	Boku	Ah! Non farlo! La zia fa paura quando si arrabbia...
+E2140.4	Shirabe	Eheh, quando la mamma si arrabbia, // chiude nel ripostiglio perfino papà.
+
+E2141.0	Shirabe	Sei proprio messo male.
+E2141.1	Boku	Scusa.
+E2141.2	Shirabe	Ti è schizzato il sangue dal naso?
+
+E2104.0	Zio	Grazie per la cena.
+E2104.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E2104.2	Moe	Ehi.
+E2104.3	Boku	Che c'è, Moe-neechan?
+E2104.4	Moe	Facciamo il bagno insieme.
+E2104.5	Boku	...Eh? Perché?
+E2104.6	Moe	Dai, vieni con me... ti lavo la schiena.
+E2104.7	(voice only)
+
+E2106.0	Zia	Boku, a fare il bagno con Moe ti batteva forte il cuore, vero?
+E2106.1	Boku	......
+E2106.2	Zia	Mm-mm... sei più grande di quanto sembri.
+E2106.3	Boku	Ma sai, zia, // anche quando ho visto un bel tramonto dietro le montagne, // o quando ho preso una farfalla con dei disegni strani, // il cuore mi è battuto un po' forte, come dire... // Mi si è stretto qualcosa in fondo al petto...
+E2106.4	Boku	...Sto male?
+E2106.5	Zia	Ah ah ah... Boku, vedi...
+E2106.6	Zia	...Le persone sono così sbadate // che ogni tanto si dimenticano dov'è il loro cuore... // Così, quando vedi un bel tramonto dietro i monti lontani, // o prendi una farfalla di un colore stranissimo, // il cuore ti trema piano piano...
+E2106.7	Zia	e ti dice "Sono qui, dentro di te!"
+E2106.8	Boku	Allora è una cosa importantissima.
+E2106.9	Zia	Mm-mm... se lo perdessi potresti perfino morire.
+
+E2108.0	Moe	Senti...
+E2108.1	Boku	Cosa?
+E2108.2	Moe	A Onee-chan... hanno spezzato il cuore.
+E2108.3	Moe	Oh!

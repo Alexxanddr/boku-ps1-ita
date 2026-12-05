@@ -1,0 +1,30 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E2221.0	Boku	Lo zio mi ha detto "Guai a dirlo alla zia", // perciò non ti dico niente.
+E2221.1	Zia	Ah, davvero? Grazie della preziosa informazione, Boku.
+
+E2260.0	Saori	Chissà quanto mi fermerò qui quest'anno?
+E2260.1	Saori	Aaah... ho dormito storta e ora non riesco a girare il collo...
+
+E2202.0	Zio	Grazie per la colazione.
+E2202.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
+E2202.2	Zio	Ta-daa! Allora, che giorno è oggi?
+E2202.3	Shirabe	Ogni anno, appena hai il calendario, ci fai un cerchio rosso. Come si fa a dimenticarselo?
+E2202.4	Boku	Che giorno è?
+E2202.5	Zio	È il nostro anniversario di matrimonio.
+E2202.6	Moe	A dire il vero, vi invidio un po'...
+E2202.7	(voice only)
+
+E2220.0	Zia	Ah, già. Oggi è il nostro anniversario...
+E2220.1	Zia	Me n'ero completamente dimenticata.
+
+E2212.0	Boku	Zio, quanti anni fa vi siete sposati, tu e la zia?
+E2212.1	Zio	Diciassette anni fa. // A dire il vero, doveva essere il giorno prima, // ma era domenica e il municipio di Suginami era chiuso.
+E2212.2	Zio	Accidenti... sono già passati diciassette anni...
+
+E2210.0	Zio	Boku, chissà che ragazza sposerai un giorno?
+E2210.1	[SEL]	Una gran bellezza | Una ricca ereditiera | Una donna più grande
+E2210.2	Zio	Secondo me non sai cosa vogliono dire quelle parole... ma in una persona conta il carattere!
+E2210.3	Zio	Immagino che sia meglio avere soldi che non averne... // Lo zio non è mai stato ricco, quindi non saprei proprio.
+E2210.4	Zio	A dire il vero, la zia ha un anno più dello zio. // Era un matrimonio combinato, eppure fino alla firma credevo che fosse più giovane.
+E2210.5	Boku	Perché?
+E2210.6	Zio	A quanto pare si fingeva un gattino innocente. E pure un cagnolino, un tanuki e chissà cos'altro... // Ah! Guai a dire alla zia quello che ti ho appena raccontato, capito?
