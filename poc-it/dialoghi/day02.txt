@@ -1,0 +1,73 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E0202.0	Zio	Grazie per la colazione.
+E0202.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
+E0202.2	Zia	Senti, Boku, ti piacciono i fiori?
+E0202.3	[SEL]	Sì | No
+E0202.4	Zia	Mmm, capisco. Allora...
+E0202.5	Zio	Boku, ti nomino capitano addetto ad annaffiare le campanelle!
+E0202.6	(voice only)
+E0202.7	Zia	Esci in giardino e gira a sinistra. Proprio accanto alla casa // c'è un graticcio con le campanelle. Annaffiale tutti i giorni. // Vedrai quanti bei fiori sbocceranno fra poco.
+E0202.8	Narratore	E così diventai capitano delle campanelle.
+
+E0220.0	Zia	Che bel cielo sereno! // È proprio un piacere fare il bucato in piena estate, eh?
+E0220.1	Boku	Mmm.
+E0220.2	Zia	Soprattutto in una giornata così bella... // Quando stendo tutto questo bucato, // mi sembra di issare le bandiere dei Sorano e far vedere a tutti che brava massaia abbiamo in casa... // E mi prende uno strano orgoglio di donna, sai?
+E0220.3	Boku	Ma che vuol dire...
+E0220.4	Zia	Eh eh. Quando ti sposerai anche tu, Boku... // e ti capiterà di stendere un bel po' di bucato, // magari lo capirai, almeno un pochino.
+E0220.5	Boku	Dici?
+E0220.6	Zia	Però devi proprio diventare... // un marito che sa dare una mano alla moglie.
+E0220.7	Zia	Eh eh... Che tristezza sarebbe passare tutta la vita senza capirlo.
+E0220.8	Zia	A proposito, mi pare che qui ci sia qualcuno... // che deve ancora fare quello che ha promesso stamattina...
+E0220.9	Zia	Ah, Boku... se fai il capitano delle campanelle tutti i giorni senza dimenticartene, // prima che finiscano le vacanze e torni a casa, la zia ti farà un regalo!
+
+E0210.0	Zio	Ciao.
+E0210.1	Zio	Boku! Questo è il laboratorio dello zio. // Che te ne pare? Un bel posticino, eh? // Si chiama Fornace di Tsukiyono, come il posto in cui siamo. // Qui impasto l'argilla e la lavoro al tornio.
+E0210.2	Zio	Quello grande, più avanti verso il torrente, è un forno a salita. // Per cuocere la ceramica dobbiamo tenere acceso il fuoco un giorno e una notte.
+E0210.3	Boku	Eh? Allora magari lo accendi mentre sono qui?
+E0210.4	Zio	Mmm, a dire il vero d'estate il forno fa un caldo tremendo e non ne ho molta voglia, // ma per fine agosto si sarà accumulata un bel po' di roba da cuocere. // Mi sa che allora dovrò accenderlo.
+E0210.5	Boku	Io ho quasi voglia di vederlo.
+E0210.6	Zio	Anch'io non vedo l'ora, se non fosse per il caldo.
+E0210.7	Zio	Oh, sei ancora qui? // Accanto alla veranda c'è il cancello sul retro. // Da lì puoi attraversare il ponte e andare su per i monti. // I bambini dovrebbero andare a giocare all'aria aperta. // Di notte sui monti è pericoloso, perciò il cancello è aperto solo di giorno.
+
+E0254.0	Narratore	Probabilmente era il ritrovo dei monelli del posto... // quella che si chiama una base segreta.
+
+E0255.0	Boku	Ma che roba èèè?
+E0255.1	Narratore	Erano le bucce che i ladri di angurie avevano lasciato in giro dopo essersele mangiate...
+
+E0206.0	Boku	Ma... di qui non si passaaa.
+E0206.1	Boku	E se tagliassi quest'albero per farci un ponte?
+
+E0205.0	Boku	Uah!
+E0205.1	Narratore	Il grosso alveare oscillava avanti e indietro... // Sembrava che bastasse qualche altro colpetto con la canna per farlo cadere a terra...
+E0205.2	Boku	Evvai!
+
+E0212.0	Zio	A quest'ora lo zio ha già smesso di lavorare ed è tornato a casa. // Il laboratorio resta aperto fino a poco prima di cena, // ma tu non entrarci quando lo zio non c'è, d'accordo?
+E0212.1	Zio	Ho visto che oggi hai annaffiato per bene le campanelle. Bravo, grazie. // Ricordatene anche domani e tutti gli altri giorni.
+
+E0240.0	Shirabe	Che sei venuto a fare?
+E0240.1	Boku	......
+E0240.2	Shirabe	Se ti fai male, non dare la colpa a me.
+E0240.3	Boku	Eh? Perché?
+E0240.4	Shirabe	Non te lo diiico.
+E0240.5	Shirabe	A Shirabe piace giocare da sola, quindi lasciala in pace, per cortesia!
+E0240.6	Boku	......
+
+E0204.0	Zio	Grazie per la cena.
+E0204.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E0204.2	Zio	A proposito, ultimamente i ladri di angurie si sono rimessi a fare danni. // Se va avanti così, ci toccherà mettere qualcuno di guardia.
+E0204.3	Zio	Anche tu, Boku. Se vedi qualcosa, fammelo sapere.
+E0204.4	Narratore	Quello che avevo scoperto alla base segreta... // chissà perché, quella volta non lo dissi allo zio.
+
+E0213.0	Boku	Zio... // se li prendi, i ladri di angurie, che gli fai?
+E0213.1	Zio	Mmm, che gli faccio? Da piccolo ne rubacchiavo anch'io, sai...
+E0213.2	Boku	Cooosa! // Anche tu facevi il ladro, zio?
+E0213.3	Zio	Ehi, ehi, detta così sembra chissà cosa... // Noi mica rubavamo roba grossa come le angurie. // Te ne potevi mangiare uno intero da solo. // Erano dei fruttini che allora chiamavamo ajiuri.
+E0213.4	Zia	Ma non sono...
+E0213.5	Zia	quelli che oggi chiamiamo meloni?
+E0213.6	Boku	È un reato.
+E0213.7	Zio	Ma perché devi sempre dirla così, che sembra una cosa terribile?
+
+E0241.0	Shirabe	Uffa, ho fame... // Eppure ho appena mangiato...
+E0241.1	Boku	Qual è il tuo piatto preferito?
+E0241.2	Shirabe	Ma insomma! Proprio mentre una signora si gode un momento di quiete dopo cena!
+E0241.3	Shirabe	Te l'ho detto, lascia in pace Shirabe!

@@ -71,8 +71,28 @@
 - PPF e xdelta riproducono l'immagine byte per byte dal dump verificato.
   SHA-1 dell'immagine patchata `c59989bec2a9aa4e4a86f20ca36af43517e31602`.
 
-## Prossimo lotto · Giorno 2
+## 5 dicembre 2026 · Dialoghi del giorno 2 completati
 
-Riparti da `E0202` in `translation/days/day02.txt` e completa le 60 righe del
-giorno. Il quiz `E0221` si può incontrare anche il giorno 1. È registrato
-in `translation/days/shared.txt`, con gli altri eventi condivisi.
+| ID completati | Scena |
+| --- | --- |
+| `E0202`, `E0220`, `E0210` | L'incarico delle campanelle, il bucato e la fornace. |
+| `E0254`, `E0255`, `E0206`, `E0205` | La base segreta, il ponte caduto e l'alveare. |
+| `E0212`, `E0240`, `E0204`, `E0213`, `E0241` | Il soggiorno, Shirabe, la cena e i ladri di angurie. |
+
+- Completate 60 righe di testo, più una riga di sola voce. ID, ordine,
+  opzioni e pause corrispondono alla base inglese. Il lint dei dialoghi ha
+  dato zero errori e zero avvisi. L'anteprima ha disegnato 94 pagine senza
+  sforamenti o caratteri mancanti.
+- La build ha accettato tutte le 145 righe con testo dei primi due giorni
+  e la prima pagina del diario. PPF e xdelta riproducono il risultato byte
+  per byte dal dump verificato. SHA-1 dell'immagine patchata
+  `9a702dfbec45202f3c8de9ea0c3156cc6f55f98f`.
+- In PCSX-ReARMed con BIOS HLE, da un salvataggio generato per il giorno 2,
+  sono stati controllati il menu «Sì / No» di `E0202` e la continuazione
+  della scena con l'incarico delle campanelle. Le scene facoltative e
+  quelle serali sono state controllate in anteprima.
+- Il quiz `E0221` resta nel gruppo degli eventi condivisi.
+
+## Prossimo lotto · Giorno 3
+
+Riparti da `E0301` in `translation/days/day03.txt` e completa il giorno.
