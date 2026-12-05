@@ -1,0 +1,44 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+
+E2560.0	Boku	Signorina, come ti chiamano i tuoi amici?
+E2560.1	Saori	Dicono che me la tiro.
+E2560.2	Boku	...Intendo come ti chiamano.
+E2560.3	Saori	Allora, "la samurai senza padrone fuggita dall'isola del confino".
+E2560.4	Boku	Dai, fammi un disegno.
+E2560.5	Saori	Non ci penso proprio...
+E2560.6	Boku	Perché?
+E2560.7	Saori	Il pennello... l'ho dimenticato.
+
+E2502.0	Zio	Grazie per la colazione.
+E2502.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
+E2502.2	Zia	A pensarci bene, ultimamente è un giorno di sole dietro l'altro...
+E2502.3	Zio	Già... Chissà quanti giorni sono passati dall'ultima pioggia.
+
+E2507.0	Zio	Aspetta, Boku. È piovuto da quando sei arrivato qui?
+E2507.1	Boku	...Non mi pare.
+E2507.2	Zio	Capisco... // Quest'estate abbiamo avuto un giorno di sole dietro l'altro, con certi nuvoloni che ti restano impressi negli occhi...
+E2507.3	Zia	È vero.
+E2507.4	Zio	Quando avrò qualche anno in più e sarò un vecchietto, // basterà una cosa da niente a farmela tornare in mente di colpo... // È una di quelle estati che ti restano dentro. Non so come dirlo...
+E2507.5	Moe	E adesso che finisce, sembra passata in un lampo, vero?
+E2507.6	Zia	...Già.
+E2507.7	Zio	Bene, sarà meglio andare a preparare il forno...
+
+E2520.0	Zia	Lo zio dice che da oggi avrà un bel da fare col forno. // A quanto pare, se non passi a vedere al momento giusto, // rischi di perderti il meglio. // Cerca di farci un salto più volte anche tu, Boku...
+E2520.1	Zia	Certo che quest'estate è piovuto proprio poco.
+E2520.2	Zia	Spero che non manchi l'acqua a casa della nonna, a Shikoku.
+
+E2510.0	Zio	Il forno è pronto. // Lo accendo stasera. Vieni a vedere, Boku.
+E2510.1	Boku	Sì, non vedo l'ora.
+
+E2514.0	Zio	Boku, sei venuto come avevi promesso. // Ora accendo il fuoco nella bocca del forno.
+E2514.1	Zio	Questo forno... // come vedi, è costruito lungo il pendio, come se salisse. Per questo si chiama forno a salita. // Fatto così, se accendi il fuoco in basso, il calore sale da solo lungo il pendio, // e la temperatura dentro supera i mille gradi senza sprecare calore. // Ecco perché è un lavoro caaaldo, che in piena estate non faccio volentieri.
+E2514.2	Boku	E dopo che fai?
+E2514.3	Zio	All'inizio, per un po', metto tanta legna ogni trenta o quaranta minuti. // Poi, verso l'alba, inizio a metterne sempre più spesso, e...
+E2514.4	Boku	Allora fai tutta la notte in piedi.
+E2514.5	Zio	Ah ah, per forza! // Poi, domani, nel primo pomeriggio, quando dentro si arriva ai 1.200 gradi, // ce la metto tutta per tenerli per un paio d'ore...
+E2514.6	Boku	Sì, sì.
+E2514.7	Zio	E verso sera chiudo questa bocca e spengo il fuoco.
+E2514.8	Boku	E allora è finito?
+E2514.9	Zio	Sì! // Ma prima di aprire il forno devo aspettare che si raffreddi da solo, // perciò per vedere com'è venuta la ceramica devi aspettare dopodomani sera.
+E2514.10	Boku	Uff... Quanto ci vuole.
+E2514.11	Zio	Mi sta già venendo fame.

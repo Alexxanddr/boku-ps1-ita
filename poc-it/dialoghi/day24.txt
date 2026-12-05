@@ -1,0 +1,73 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+
+E2460.0	Boku	Signorina, che cosa studi a scuola?
+E2460.1	Saori	......Scarabocchi.
+E2460.2	Boku	Eh?
+E2460.3	Boku	Ehi, quanti libri! Come hai fatto a portarli fin qui?
+E2460.4	Saori	......Forza di volontà.
+E2460.5	Boku	Eh?
+
+E2420.0	Zia	Comincio a non avere più idee per la cena...
+E2420.1	Zia	Ci sono! È da un po' che non lo preparo.
+
+E2412.0	Zio	Domani accendo il forno.
+E2412.1	Boku	Cosa? Davvero?
+E2412.2	Zio	Già! // Finché sei qui, almeno una volta devo farti vedere qualcosa di speciale.
+E2412.3	Zio	Dovrò badare al forno tutta la notte, // ma tu, Boku, non fare tardi con me.
+
+E2430.0	Moe	Ultimamente di giorno mi viene sonno. // Chissà se Onee-chan è diventata un tipo notturno.
+E2430.1	Boku	Un tipo nettuno?
+E2430.2	Moe	Vuol dire che si dà da fare di notte. // Come il signor gufo o il pipistrello... // O lo scoiattolo volante gigante e il momonga.
+E2430.3	Moe	Però non chiedermi che differenza c'è tra lo scoiattolo volante gigante e il momonga.
+E2430.4	Moe	Oh, e questo cos'è?
+E2430.5	Boku	Questo... ana-ana-bobon.
+E2430.6	Moe	Che sarebbe? // Ah, dentro ci sono un dizionario d'inglese e... una lettera tutta sciupata.
+E2430.7	Boku	Allora è proprio il libro di un alieno.
+E2430.8	Moe	Sciocchino, questo è inglese. In-gle-se!
+E2430.9	Boku	Onee-chan, tu lo capisci l'inglese?
+E2430.10	Moe	Figurati! Me lo insegna il prof che sopporto di meno.
+E2430.11	Moe	Provo a leggere un po' la lettera.
+E2430.12	Boku	Sì, fammi sentire, fammi sentire!
+E2430.13	(voice only)
+E2430.14	Moe	...Temo che anche la lettera sia in inglese.
+E2430.15	Boku	Uffa...
+E2430.16	Moe	Come faccio? Anche volendo tradurla, il mio dizionario è rimasto a scuola... // Chissà se qui in giro c'è un dizionario d'inglese?
+E2430.17	Boku	...Onee-chan, lo fai apposta?
+E2430.18	Moe	Eh? Cosa? Cooosa? Di che parli?
+E2430.19	Moe	Per cena avrò tradotto quella lettera.
+E2430.20	Boku	Ce la fai?
+E2430.21	Moe	E sta' zitto! // A pensare che qui dentro c'è il segreto di qualcuno, mi batte forte il cuore... // e i miei guai mi pesano già un po' meno.
+
+E2432.0	Boku	È proprio bello questo cielo pieno di stelle.
+E2432.1	Moe	Già.
+E2432.2	Boku	Quando torno in città non lo vedrò più.
+E2432.3	Moe	Già.
+E2432.4	Boku	Onee-chan, la prossima primavera vai a vivere da sola?
+E2432.5	Moe	Mmm...
+E2432.6	Boku	Capisco... allora te ne vai da qui.
+E2432.7	Moe	Sì.
+E2432.8	Boku	......
+E2432.9	Moe	Però...
+E2432.10	(voice only)
+E2432.11	Moe	Quando finisco la scuola, torno di sicuro.
+E2432.12	Boku	Di sicuro?
+E2432.13	Moe	Sì!
+E2432.14	(voice only)
+E2432.15	Moe	Stasera Onee-chan fa il venditore di tofu.
+E2432.16	Boku	Senti, ho trovato una cosa strana in fondo alla grotta.
+E2432.17	Moe	Eh? Che sarà? // Allora portamela domani pomeriggio in camera.
+E2432.18	Moe	Sai, dopo aver letto quella vecchia lettera... // e se i miei problemi fossero proprio piccini? // Ecco, mi è venuto da pensare così, e adesso mi gira tutto in testa...
+E2432.19	Boku	Ma di chi è?
+E2432.20	Moe	Non so di chi sia, ma, mmm, come dire... // deve averla lasciata una persona di gran cuore...
+E2432.21	Moe	Da domani...
+E2432.22	Boku	Cosa?
+E2432.23	Moe	Da domani mi metto d'impegno... ci ho pensato. Un pochino.
+
+E2440.0	Boku	Tappetta, ti piacciono proprio tanto le formichine, eh?
+E2440.1	Shirabe	Be', se nasci in un posto dove non c'è mai niente da fare, // anche tu fai amicizia con le formichine!
+E2440.2	Shirabe	In famiglia, a parte papà, abbiamo tutti venti decimi da entrambi gli occhi.
+
+E2441.0	Shirabe	Chissà che ci viene a fare la Ragazza Lupo fin quaggiù in campagna.
+E2441.1	Shirabe	Dev'esserle piaciuto proprio tanto il nostro bagno.
+E2441.2	Shirabe	Senti, il lupo è quello cattivo delle fiabe, vero?
+E2441.3	Shirabe	Le donne subiscono il fascino del male in ogni epoca, eh?
