@@ -14,3 +14,8 @@
 | bug-collecting kit | kit per raccogliere insetti | Il regalo dello zio a Boku. |
 | *itadakimasu* | buon appetito | Formula prima del pasto. Boku ne ripete solo la fine in `E0103.2`. |
 | *gochisosama deshita* | grazie per la cena | Formula a fine pasto. Adatta il pasto all'ora della scena. |
+| Pipsqueak | Tappetta | Il soprannome che Shirabe detesta, pronunciato da Moe e poi da Boku. |
+| Onee-chan | Onee-chan | È l'appellativo che la zia usa per Moe. |
+| Boy / Guts | Ragazzo / Guts | Usa «Ragazzo» come nome del parlante finché non si presenta. |
+| fortune-telling Jizo | Jizo-sama che predice la fortuna | La statua dà un responso quando la si colpisce. |
+| purple suck-suck | succhiasucchia viola | Nome inventato da Shirabe per il fiore da cui succhia il nettare. |

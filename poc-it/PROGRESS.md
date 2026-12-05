@@ -118,7 +118,30 @@
 - I test mirati per build, impaginazione, lint, font, patch e documentazione
   hanno dato 224 successi e 5 salti per l'assenza di `armips`. Ruff è passato.
 
-## Prossimo lotto · Giorno 4
+## 5 dicembre 2026 · Giorno 4, dalla colazione al campo di angurie
 
-Riparti da `E0401` in `translation/days/day04.txt`, con l'invito di
-Shirabe a esplorare i dintorni.
+| ID completati | Scena |
+| --- | --- |
+| `E0401`, `E0402`, `E0471` | L'invito di Shirabe e l'incontro in veranda. |
+| `E0442–E0445` | Il ponte, il Jizo-sama, i fiori e la foto tra i girasoli. |
+| `E0423`, `E0433`, `E0410`, `E0412` | La foto, la chiacchierata con Moe, la fornace e i consigli di pesca. |
+| `E0405` | Il ladro di angurie e l'ululato. |
+| `nikki@NIKKI_004`, `nikki@NIKKI_005` | La passeggiata con Shirabe e la foto della zia. |
+
+- Completate 86 righe con testo e 9 riferimenti di sola voce. ID, ordine e
+  pause corrispondono alla base inglese. Dal giapponese sono stati verificati
+  l'appellativo «Onee-chan», il nome inventato del fiore e la battuta sul
+  formaggio. Il ladro compare come «Ragazzo» prima di presentarsi.
+- Il lint dei dialoghi ha dato zero errori e zero avvisi. L'anteprima ha
+  disegnato 123 pagine senza sforamenti. La build ha accettato tutte le
+  307 righe con testo e le tre pagine del diario.
+- PPF e xdelta riproducono il risultato byte per byte dal dump verificato.
+  SHA-1 dell'immagine patchata `a54c0f9a0455da4044af9fd52ae3a9bfb1bd2e3a`.
+- In PCSX-ReARMed con BIOS HLE sono state viste `E0401` ed `E0402` da un
+  salvataggio generato per il giorno 4. Il resto del giro è stato
+  controllato in anteprima.
+
+## Prossimo lotto · Serata del giorno 4
+
+Riparti da `E0404` in `translation/days/day04.txt`, con il menu degli
+sciroppi, poi continua dal giorno 5.
