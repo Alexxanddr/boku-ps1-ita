@@ -1,0 +1,36 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+
+E2615.0	Zio	Ecco, ci siamo quasi con la temperatura!
+E2615.1	Boku	E quant'è adesso?
+E2615.2	Zio	Direi più del novanta per cento di quella che mi serve.
+E2615.3	Zio	Fiuu... ancora un pochino...
+
+E2616.0	Zio	Ce l'ho fatta! Finalmente ci siamo con la temperatura. // Se riesco a tenerla così per due ore, siamo a posto!
+E2616.1	Zio	Bene, un ultimo sforzo. Via!
+E2616.2	Zio	Fiuu... a proposito, quel rovescio è durato un attimo, ma come veniva giù!
+
+E2617.0	Zio	Fiuu, è finita finalmente.
+E2617.1	Boku	Bravo, zio. Hai lavorato tanto.
+E2617.2	Zio	Domani sera apro il forno e ti faccio vedere com'è venuto tutto.
+E2617.3	Zio	Fiuu... non c'è niente di meglio al mondo di questa sensazione...
+
+E2624.0	Zia	Forza, Yusaku! Tra poco entra qualche soldo, dopo tutto questo tempo!
+E2624.1	Zia	Mi sa che comincio a stancarmi anch'io.
+
+E2660.0	Saori	Questo mondo sta per finire...
+E2660.1	Boku	Cosa! Perché?
+E2660.2	Saori	L'autunno è alle porte. Inutile fare resistenza!
+E2660.3	Boku	......
+E2660.4	Boku	Signorina, non vieni quasi mai a fare il bagno.
+E2660.5	Saori	Già, non fa ancora così freddo, quindi di giorno mi lavo nello stagno.
+
+E2614.0	Boku	Zio, che hai fatto tutta la notte?
+E2614.1	Zio	Sono stato sempre qui. Spacca la legna, metti la legna... e ricomincia.
+E2614.2	Boku	Quanto caldo fa là dentro adesso?
+E2614.3	Zio	...Direi che siamo al settanta per cento. // Per ora sto cercando di buttare dentro legna più in fretta // per far salire la temperatura.
+E2614.4	Zio	Aaah... se è da un po' che non lo fai, ti viene proprio sonno.
+
+E2623.0	Zia	Forza, Yusaku! Tra poco entra qualche soldo, dopo tutto questo tempo!
+E2623.1	Zia	Mi sa che comincio a stancarmi anch'io.
+
+E2613.0	Zio	ZzZzz......

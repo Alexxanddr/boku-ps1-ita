@@ -339,6 +339,17 @@
   SHA-1 `c9ff71d1ae56e86535e95dccdc73cc89c1898de9`.
 - Avvio in PCSX-ReARMed con BIOS HLE verificato fino al titolo. Resta da controllare il testo in gioco.
 
-## Prossimo lotto · Giorno 25
+## 5 dicembre 2026 · Lotto 18, fine del giorno 25 e prima parte del giorno 26
 
-Riparti da `E2515` in `translation/days/day25.txt`.
+- ID completati in ordine di file: `E2515`, `E2530`, `E2532`, `E2540`, `E2541`, `E2615`, `E2616`, `E2617`, `E2624`, `E2660`, `E2614`, `E2623`, `E2613`.
+- Completate 80 righe di testo e 1 riferimento di sola voce.
+  Verificati ID, ordine, opzioni e pause. Lint senza errori o avvisi.
+  101 pagine d'anteprima senza sforamenti.
+- La build ha impaginato 1596 righe di testo senza rifiuti. PPF e xdelta
+  riapplicate al dump verificato riproducono l'immagine byte per byte.
+  SHA-1 `63675bcc4181bb58a35f2db3892fd5755996b195`.
+- Avvio in PCSX-ReARMed con BIOS HLE verificato fino al titolo. Resta da controllare il testo in gioco.
+
+## Prossimo lotto · Giorno 26
+
+Riparti da `E2630` in `translation/days/day26.txt`.

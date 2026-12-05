@@ -42,3 +42,62 @@ E2514.8	Boku	E allora è finito?
 E2514.9	Zio	Sì! // Ma prima di aprire il forno devo aspettare che si raffreddi da solo, // perciò per vedere com'è venuta la ceramica devi aspettare dopodomani sera.
 E2514.10	Boku	Uff... Quanto ci vuole.
 E2514.11	Zio	Mi sta già venendo fame.
+
+E2515.0	Zio	Nel canto dei grilli / trema / la tenue fiamma / del mio forno / e mi culla il bambino.
+E2515.1	Zio	Domani, verso l'alba, // mi servirà ancora più legna di adesso, // quindi stanotte mi tocca darci dentro a spaccarla...
+E2515.2	Boku	Ehi, che vuol dire la poesia di prima?
+E2515.3	Zio	Quando cala la notte, si sente proprio che è arrivato l'autunno... // Più o meno questo, direi.
+E2515.4	Zio	Nel canto dei grilli / trema / la tenue fiamma / del mio forno / e mi culla il bambino.
+E2515.5	Boku	.........
+
+E2530.0	Moe	Sai, è strano, ma... // quella storia del vicepreside che ha nascosto un tesoro da queste parti... // a Onee-chan non esce proprio dalla testa...
+E2530.1	Moe	Dove mai l'avrà nascosto? // Qui sui monti non c'è un posto che sembri fatto per nasconderci un tesoro...
+E2530.2	Moe	Ho studiato fino al mattino...
+E2530.3	Moe	Perciò vorrei stare sdraiata ancora un pochino.
+E2530.4	Moe	Oh, e questo cos'è?
+E2530.5	Boku	Questo... ana-ana-bobon.
+E2530.6	Moe	Che cos'è? // Ah, ci sono un dizionario d'inglese e... una lettera tutta sgualcita.
+E2530.7	Boku	Allora è proprio il libro di un alieno.
+E2530.8	Moe	Sciocchino, questo è inglese. In-gle-se!
+E2530.9	Boku	Onee-chan, tu lo capisci l'inglese?
+E2530.10	Moe	Figurati. Me lo insegna il professore che mi sta più antipatico.
+E2530.11	Moe	Provo a leggere un po' la lettera.
+E2530.12	Boku	Sì, fammi sentire, fammi sentire!
+E2530.13	(voice only)
+E2530.14	Moe	...Mi sa che anche la lettera è in inglese.
+E2530.15	Boku	Uffa...
+E2530.16	Moe	Come faccio? Anche a volerla tradurre, ho lasciato il dizionario a scuola... // Chissà se c'è un dizionario d'inglese qui in giro?
+E2530.17	Boku	...Onee-chan, lo fai apposta?
+E2530.18	Moe	Eh? Cosa? Cooosa? Che vuoi dire?
+E2530.19	Moe	Per cena avrò tradotto quella lettera.
+E2530.20	Boku	Ce la fai?
+E2530.21	Moe	Ma sta' zitto! // Se penso che qui dentro c'è il segreto di qualcuno, mi batte forte il cuore... // e chissà perché mi sento un po' meno giù.
+
+E2532.0	Moe	Chissà perché, è stata un'estate un po' triste...
+E2532.1	Boku	...?
+E2532.2	Moe	Uff... // Forse quando ti diverti è triste proprio perché finisce.
+E2532.3	Boku	Ma c'è l'anno prossimo, no?
+E2532.4	Moe	L'anno prossimo è l'anno prossimo. Quest'estate c'è solo quest'anno... // Ah, ecco perché volevo restare alle medie per sempre... // restare come sono quest'estate... // Ah... i grandi la chiamano "moratoria"...
+E2532.5	Boku	Per me è tutto cincin-panpan...
+E2532.6	Moe	Ahaha... sembra il nome di un panda.
+E2532.7	Moe	Accidenti... una moratoria, eh...
+E2532.8	Boku	A me sembra un planetario.
+E2532.9	Boku	Ehi, ho trovato una cosa strana in fondo alla grotta.
+E2532.10	Moe	Eh? Che sarà? // Allora portala in camera di Onee-chan domani pomeriggio.
+E2532.11	Moe	Chissà, dopo aver letto quella vecchia lettera... // magari le mie preoccupazioni sono, tipo, piccolissime? // ...Ecco cosa penso, e mi gira tutto per la testa, gira e rigira...
+E2532.12	Boku	Ma di chi è?
+E2532.13	Moe	Non so di chi sia, ma, mmm, come dire... // deve averla lasciata una persona di gran cuore...
+E2532.14	Moe	Da domani...
+E2532.15	Boku	Cosa?
+E2532.16	Moe	Da domani ce la metto tutta... È quel che ho pensato. Un pochino.
+
+E2540.0	Shirabe	Oggi papà lavora, per una volta.
+E2540.1	Shirabe	D'inverno, già che accendono il forno a salita, ci cuociono anche le patate dolci.
+E2540.2	Shirabe	Ma quello della lettera che ha letto Onee-chan, poi che fine ha fatto?
+E2540.3	Boku	Dice che non lo sa nessuno.
+E2540.4	Shirabe	Sembra proprio un tipo affascinante, eh?
+E2540.5	Boku	Dici? Ma adesso sarà un vecchietto.
+E2540.6	Shirabe	Quando c'è l'amore, l'età non conta.
+
+E2541.0	Shirabe	Stanotte a papà tocca stare al forno tutta la notte...
+E2541.1	Shirabe	Così Shirabe non dovrà litigare per il canale.
