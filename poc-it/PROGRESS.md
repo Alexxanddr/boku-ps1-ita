@@ -209,7 +209,7 @@
 - Verificato l'avvio del giorno 8 in PCSX-ReARMed con BIOS HLE. La scelta
   in `E0712` è stata controllata in anteprima. Le battute facoltative e
   la sincronia del notiziario restano da provare in gioco.
-- Completate 83 righe con testo e 1 riferimenti di sola voce.
+- Completate 83 righe con testo e un riferimento di sola voce.
   Verificati ID, ordine, opzioni e pause. Lint dei dialoghi senza
   errori o avvisi e 125 pagine d'anteprima senza sforamenti.
 - La build ha accettato 694 righe con testo. PPF e xdelta,
@@ -233,6 +233,27 @@
   riapplicate al dump verificato, riproducono l'immagine byte per byte.
   SHA-1 `7a4c64393168257dad4c87496f4d1c91e6d23ef4`.
 
-## Prossimo lotto · Giorno 12, commemorazione
+## 5 dicembre 2026 · Fine del giorno 12, giorno 13 e apertura del giorno 14
 
-Riparti da `E1203` in `translation/days/day12.txt`.
+- Giorno 12 da `E1203` a `E1204` in ordine di file: la commemorazione,
+  i commenti di Moe e Shirabe e il permesso di uscire.
+- Giorno 13: tutti gli eventi con testo in `day13.txt`, dalla guida
+  agli insetti alle nuvole. Nel giorno 14 sono stati completati
+  `E1405`, `E1406` ed `E1402`, nell'ordine del file. Tradotta
+  `NIKKI_017`, la pagina del tramonto sul mare.
+- In PCSX-ReARMed con BIOS HLE sono state viste `E1202`, l'apertura
+  di `E1203` ed `E1402`. Le scelte del giorno 13 sono state controllate
+  in anteprima. La passeggiata e le scene facoltative restano da
+  provare in gioco.
+- I test mirati hanno dato 224 successi e 5 salti per l'assenza di
+  `armips`. Ruff è passato.
+- Completate 88 righe con testo e 4 riferimenti di sola voce.
+  Verificati ID, ordine, opzioni e pause. Lint dei dialoghi senza
+  errori o avvisi e 113 pagine d'anteprima senza sforamenti.
+- La build ha accettato 872 righe con testo. PPF e xdelta,
+  riapplicate al dump verificato, riproducono l'immagine byte per byte.
+  SHA-1 `cc1eb14ea5a01aed3bdc608312eab96875fb22cf`.
+
+## Prossimo lotto · Giorno 14, racconto della zia
+
+Riparti da `E1420` in `translation/days/day14.txt`.

@@ -20,3 +20,32 @@ E1212.1	Boku	Qui vengono le scimmie?
 E1212.2	Zio	Certo che vengono. Qui siamo in mezzo ai monti. // Le scimmie girano per le valli qui intorno, facendo il giro ogni due o tre anni. // Ma sono sempre i cinghiali a fare più danni ai campi.
 E1212.3	Zio	Me ne accorgo solo ora... Ken-bo non starà mica diventando calvo?
 E1212.4	Zio	Ken-bo è con noi da quando abitavamo a Tokyo. // Ormai è un vecchietto. // Bisogna essere gentili con gli anziani.
+
+E1203.0	Monaco	Bene, allora...
+E1203.1	(voice only)
+E1203.2	(voice only)
+E1203.3	(voice only)
+E1203.4	(voice only)
+E1203.5	Monaco	Op là. Bene, direi che ci siamo...
+E1203.6	Zio	La ringrazio molto.
+E1203.7	Monaco	Sì, sì.
+E1203.8	Monaco	Oh, una faccia nuova... // Boku-chan, how-oldo are-you? // Ah ah ah ah... Quanti anni hai?
+E1203.9	Boku	...Nove.
+E1203.10	Monaco	Capisco, capisco. Hai proprio l'aria di un giovanotto sveglio. // Mi ricordi me stesso quand'ero più o meno della tua età.
+E1203.11	Monaco	E dove l'avete sequestrato?
+
+E1230.0	Moe	Che buffo quel monaco di prima, vero? // Ogni anno sale un po' di livello.
+E1230.1	Moe	Magari fossi anch'io così allegra...
+
+E1232.0	Boku	Perché oggi non suoni?
+E1232.1	Moe	Be'... Ci sono giornate così, tutto qui. // Oggi mi va di stare zitta e ascoltare le voci degli insetti e il rumore del vento...
+
+E1240.0	Shirabe	Chissà perché a mensa non danno mai il riso.
+E1240.1	Boku	Eh? Da noi sì, una o due volte al mese. // Quando c'è il curry, c'è il riso!
+E1240.2	Shirabe	Il riso a mensa? Da noi una cosa così non si è mai vista.
+
+E1241.0	Shirabe	Quando metti la polvere nel latte, devi berne un goccino prima, // se no quando mescoli trabocca, vero?
+E1241.1	Boku	Sì, da quando ci danno i cartoncini a piramide è anche peggio. // Per metterci la polvere devi tagliare la punta con le forbici.
+E1241.2	Shirabe	Da noi a scuola il latte arriva ancora in bottiglia...
+
+E1204.0	Zia	Il monaco è andato a casa. Ha detto "danke schoen". // Bravo, Boku. Adesso puoi andare fuori a giocare.

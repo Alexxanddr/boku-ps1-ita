@@ -1,0 +1,35 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E1405.0	Shirabe	Ah, era da un saaacco che non venivo al mare. // Senti, sai nuotare?
+E1405.1	Boku	......
+E1405.2	(unlabelled)	E tu, Tappetta?
+E1405.3	Shirabe	Shirabe ha chiesto per prima. Rispondi come si deve!
+E1405.4	Boku	Uffa, dimmelo prima tu.
+E1405.5	Shirabe	No, tu!
+E1405.6	Boku	...Ma è possibile che non sappia nuotare nessuno dei due?
+E1405.7	Shirabe	......
+E1405.8	Shirabe	Bene, siamo quasi al Capo dei Venti. // Forza e coraggio, su, in marcia!
+
+E1406.0	Shirabe	Eccoci, eccoci... Tu sei arrivato secondo e Shirabe vince il primo premio!
+E1406.1	Boku	Uff... Non pensavo fosse così lontano.
+E1406.2	Shirabe	Tanto tempo fa venivamo spesso tutti qui a fare picnic.
+E1406.3	Boku	Mmm, capito.
+E1406.4	Shirabe	Uaaah... // Il sole picchia e si sta così bene che mi viene sonno...
+E1406.5	Boku	Uaaah, anche a me...
+E1406.6	Boku	Aaah!
+E1406.7	Shirabe	Eh, cosa... Che c'è?
+E1406.8	Boku	Eh?
+E1406.9	Shirabe	Mmm? Che succede?
+E1406.10	Boku	...Niente.
+E1406.11	Boku	Uff... Mi ero appisolato.
+E1406.12	Shirabe	Uff... Mi ero appisolata.
+E1406.13	Boku	Eh? Non copiarmi!
+E1406.14	Shirabe	Oh, guarda, guarda! Il sole scende nel mare...
+
+E1402.0	Zio	Grazie per la colazione.
+E1402.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
+E1402.2	Zio	Mmm, che bel tempo anche oggi.
+E1402.3	Zia	Sentite, allora ci andate al Capo dei Venti, vero?
+E1402.4	Shirabe	Sì, ci andiamo!
+E1402.5	Zio	Comunque è lontano, quindi non perdete tempo per strada, va bene? // Se non ci arrivate prima di sera e poi vi viene da piangere, non venite da papà.
+E1402.6	Shirabe	Sì, ho capito.
+E1402.7	Shirabe	Bene, segui Shirabe come si deve. // Intanto Shirabe va avanti fino al ponte nuovo.
