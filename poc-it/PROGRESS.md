@@ -254,6 +254,18 @@
   riapplicate al dump verificato, riproducono l'immagine byte per byte.
   SHA-1 `cc1eb14ea5a01aed3bdc608312eab96875fb22cf`.
 
-## Prossimo lotto · Giorno 14, racconto della zia
+## 5 dicembre 2026 · Lotto 11, fine del giorno 14 e giorno 15
 
-Riparti da `E1420` in `translation/days/day14.txt`.
+- ID completati in ordine di file: `E1420`, `E1412`, `E1403`, `E1430`, `E1431`, `E1440`, `E1441`, `E1404`, `E1505`, `E1501`, `E1502`, `E1503`, `E1513`, `E1522`, `E1531`, `E1541`.
+- Pagine del diario: `NIKKI_018`, `NIKKI_020`.
+- Completate 88 righe di testo e 1 riferimento di sola voce.
+  Verificati ID, ordine, opzioni e pause. Lint senza errori o avvisi.
+  117 pagine d'anteprima senza sforamenti.
+- La build ha impaginato 960 righe di testo senza rifiuti. PPF e xdelta
+  riapplicate al dump verificato riproducono l'immagine byte per byte.
+  SHA-1 `0f9dc7745f74bb3ad48089e1382b0f28d2305a8a`.
+- Avvio in PCSX-ReARMed con BIOS HLE verificato fino al titolo. Resta da controllare il testo in gioco, compresa la sincronizzazione del sottotitolo E1505.0, incluso nella build.
+
+## Prossimo lotto · Giorno 16
+
+Riparti da `E1602` in `translation/days/day16.txt`.

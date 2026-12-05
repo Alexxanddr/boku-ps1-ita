@@ -33,3 +33,64 @@ E1402.4	Shirabe	Sì, ci andiamo!
 E1402.5	Zio	Comunque è lontano, quindi non perdete tempo per strada, va bene? // Se non ci arrivate prima di sera e poi vi viene da piangere, non venite da papà.
 E1402.6	Shirabe	Sì, ho capito.
 E1402.7	Shirabe	Bene, segui Shirabe come si deve. // Intanto Shirabe va avanti fino al ponte nuovo.
+E1420.0	Zia	Domani si va già al cimitero... // Le vacanze estive di Boku sono già a metà, eh?
+E1420.1	Boku	Senti, domani è l'anniversario della fine di che guerra?
+E1420.2	Zia	Be', domani è l'anniversario della fine della guerra... // Quel giorno finì la guerra del Pacifico. La zia aveva più o meno la tua età. // La zia è cresciuta a Otaru, una città di porto nell'Hokkaido. // Una mattina salì sulla collina vicino a casa // e di colpo vide il porto pieno di navi da guerra americane, tutte enormi. // La zia prese un tale spavento che corse a nascondersi in casa.
+E1420.3	Boku	Avevi paura di incontrare gli americani?
+E1420.4	Zia	Sì, perché se i soldati americani ci prendevano, // ci mettevano il sale addosso e ci sgranocchiavano, a cominciare dalla testa. Così ci dicevano. // Ma sai, uno dei soldati americani scesi a terra // raccolse un gattino randagio nel vicolo davanti a casa nostra. // Lo spiai da uno spiraglio della finestra. Gli faceva "Miao... miao..." // E la zia pensò: "Ma è una persona, proprio come noi."
+E1420.5	Zia	Sono già passati trent'anni da quel giorno...
+
+E1412.0	Zio	Che afa stasera...
+E1412.1	Zio	Forse è ora di tirar fuori almeno il ventilatore.
+
+E1403.0	Shirabe	Ah, eccolo che arriva, eccolo.
+E1403.1	Shirabe	Bene, bene, ce l'hai fatta.
+E1403.2	Shirabe	Senti, qui pare proprio di essere sperduti tra i monti. Fa un po' paura, eh?
+E1403.3	Boku	Eh? Perché? Ma neeenche un po'. Sto benissimo.
+E1403.4	Shirabe	Ah, sì? Uffa, con tutta la fatica che ho fatto...
+E1403.5	Shirabe	Be', io vado di nuovo avanti. // Prossima fermata, il campo di girasoli!
+
+E1430.0	Moe	Ah... La risposta dovrebbe arrivare a giorni...
+E1430.1	Boku	Che risposta?
+E1430.2	Moe	Ehehe... Chissà che sarà mai?
+E1430.3	Moe	Non avrò mica sbagliato a scrivere l'indirizzo?
+
+E1431.0	Moe	Domani è già il 15 agosto... // Ah, mi piacerebbe andare al mare o da qualche parte...
+E1431.1	Moe	Però non so proprio nuotare... // Una volta stavo per affogare lavandomi la faccia.
+E1431.2	Moe	Com'era il Capo dei Venti?
+E1431.3	Boku	Be', il sole è finito in mare e ha fatto sss!
+E1431.4	Moe	Ahaha... Sembra divertente.
+E1431.5	Boku	Però io... là sul capo ho pensato alla mamma.
+
+E1440.0	Shirabe	Ah, vorrei tornare al Capo dei Venti. È un sacco che non ci vado.
+E1440.1	Boku	Che cos'è?
+E1440.2	Shirabe	Un posto dove il tramonto è davvero bello... // Però il ponte sulla strada è crollato e non ci si arriva. // Tu! Fa' qualcosa!
+E1440.3	Shirabe	Il Capo dei Venti è proprio un bel posto, sai?
+
+E1441.0	Shirabe	Le vacanze estive sono già a metà. // Voglio ancora fare un sacco di cose in vacanza. Che tragedia.
+E1441.1	Boku	Che vuoi fare?
+E1441.2	Shirabe	Cose che si fanno solo d'estate...
+E1441.3	Shirabe	Tipo togliere i pallini dai calzettoni invernali...
+E1441.4	Shirabe	Shirabe ti ha aspettato buona buona. Ma dove ti eri cacciato?
+E1441.5	Boku	Ma prima che me ne accorgessi era già sera.
+E1441.6	Boku	Ehi, hai trovato qualche nuvola di ultimo modello?
+E1441.7	Shirabe	Macché.
+E1441.8	Shirabe	Perché, vedi, Shirabe... dormiva e sbavava.
+
+E1404.0	Shirabe	Siamo arrivaaati.
+E1404.1	Shirabe	Da qui fin quasi al mare c'è un campo di girasoli lungo lungo, bironcho.
+E1404.2	Boku	Bironcho?
+E1404.3	Shirabe	Incredibile, eh! // Il nostro Onii-chan...
+E1404.4	Shirabe	è morto quando Shirabe andava all'asilo, però...
+E1404.5	Shirabe	a lui i girasoli piacevano da matti.
+E1404.6	Boku	Eh? Come mai?
+E1404.7	Shirabe	Alla lotteria di Tanabata aveva vinto una maglietta coi girasoli.
+E1404.8	Shirabe	Ma, ma una volta ha vinto anche... // un carillon grande così.
+E1404.9	Boku	Ah, ecco. Gli piacevano perché aveva vinto la maglietta.
+E1404.10	Shirabe	E allora? Hai qualcosa da ridire?
+E1404.11	Boku	Nooo, niente! // Però...
+E1404.12	Shirabe	Cosa?
+E1404.13	Boku	Però anche a me piacciono da matti i girasoli!
+E1404.14	Shirabe	Ah, ti piacciono... // Ehehe, lo sapevo, lo sapevo.
+E1404.15	Boku	E allora? Hai qualcosa da ridire?
+E1404.16	Shirabe	Niente! Allora ci vediamo in spiaggia! // Ah! A un certo punto la strada si biforca, // ma tu tieni la destra verso la Grande Quercia e arrivi in spiaggia. // Ciaooo!

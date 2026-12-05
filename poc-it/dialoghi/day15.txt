@@ -1,0 +1,43 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+E1505.0	(voice only)	Oggi, a trent'anni da quel giorno, // forse è giunto il momento di riflettere sul vero significato della pace di cui godiamo.
+
+E1501.0	Zia	Boku, oggi noi di casa // andiamo tutti a trovare Onii-chan al cimitero, // te la senti di badare alla casa da solo?
+E1501.1	Boku	Sì, me la cavo da solo.
+E1501.2	Shirabe	Vedi di non combinare guai.
+E1501.3	Zia	Ma insomma, Shirabe.
+E1501.4	Zio	Allora, buon appetito!
+E1501.5	Shirabe, Moe, Boku, Zia	Buon appetito!
+
+E1502.0	[SEL]	Riso saltato e maiale in agrodolce | Riso al curry | Korokke
+E1502.1	Zio	Grazie per la colazione.
+E1502.2	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
+E1502.3	Zia	Bene, prima di andare facciamo il quiz della cena!
+E1502.4	Zia	Boku! Secondo te, che cosa si mangia stasera?
+E1502.5	Zia	Be', vedrai stasera che cosa c'è per cena.
+E1502.6	Zio	Bene, noi andiamo tutti al cimitero. // Qui i ladri non ci vengono, quindi fai pure come al solito.
+E1502.7	(voice only)
+
+E1503.0	Zia	Uff, oggi sono distrutta. Grazie di aver badato alla casa, Boku. // Tieni, ti ho portato un pensierino...
+E1503.1	Zia	Sono proprio buone queste gallette di riso, sai?
+E1503.2	Boku	Eh... Dentro non c'è una figurina in regalo?
+E1503.3	Zia	Ahaha, ma che ti aspetti da un regalino di campagna?
+E1503.4	Zio	È successo qualcosa mentre eravamo via?
+E1503.5	[SEL]	Tutto a gonfie vele | Laghi di vino e boschi di carne | Come un incubo
+E1503.6	Zio	Capisco. Meglio di così non poteva andare.
+E1503.7	Zio	Ahaha, quante parole difficili conosci.
+E1503.8	Zio	Allora grazie per tutta la fatica che hai fatto.
+E1503.9	Zio	Allora, buon appetito!
+E1503.10	Shirabe, Moe, Boku, Zia	Buon appetito!
+
+E1513.0	Zio	Oggi guidare mi ha proprio stancato. È da un po' che non guidavo.
+E1513.1	Zio	Già... Sono passati tre anni.
+
+E1522.0	Zia	Ho dormito così tanto in macchina, all'andata e al ritorno, // che mi è passata tutta la stanchezza di questi giorni.
+
+E1531.0	Moe	Che strano... // Oggi non è passato il postino, vero?
+E1531.1	Moe	Adesso mi viene il dubbio di averci messo il francobollo, quando l'ho spedita...
+
+E1541.0	Shirabe	In campagna è proprio meglio andarci d'estate, al cimitero.
+E1541.1	Boku	Perché?
+E1541.2	Shirabe	La tomba di famiglia è sperduta in mezzo ai monti.
+E1541.3	Shirabe	Una volta ci siamo andati d'inverno e ci siamo quasi persi nella neve.
