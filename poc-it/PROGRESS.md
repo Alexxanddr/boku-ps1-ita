@@ -453,7 +453,25 @@
   da provare in gioco.
 - Suite Python: 1809 passati, 256 saltati. Ruff è passato.
 
-## Prossimo lotto · Dialoghi condivisi da E8027
+## 7 dicembre 2026 · Lotto 26, dialoghi condivisi
 
-Riparti da `E8027` in `translation/days/shared.txt`. Gli ID
+- ID completati in ordine di file: `E8027`, `E8050`, `E8052`, `E8053`,
+  `E8055`, `E8057`, `E8058`, `E8059`, `E8060`, `E8061`, `E8062`,
+  `E8064`, `E8065`, `E8066`, `E0006`, `E0007`, `E0009`, `E4028`,
+  `E0020`, `E0002`, `E0010`, `E0023`, `E8026`, `E8028`, `E8029`,
+  `E0807`, `E0830`, `E0833`, `E0808`, `E0851`, `E0852`, `E0853`,
+  `E4001`, `E0906`, `E0923`, `E0950`.
+- Completate 85 righe con testo e 9 riferimenti di sola voce. Verificati
+  ID, ordine, opzioni e pause. Lint senza errori o avvisi e 107 pagine in
+  anteprima senza sforamenti.
+- La build ha impaginato 2270 righe senza rifiuti. PPF e xdelta riproducono
+  l'immagine byte per byte dal dump verificato. SHA-1
+  `2790bf786bd6cfb9434e307cb8952769223b8199`.
+- In PCSX-ReARMed r26 con BIOS HLE, sul giorno 2, verificati il menu
+  italiano di `E0020` e i risultati delle due opzioni. `E0002.2`
+  ed `E4028` sono stati verificati in anteprima.
+
+## Prossimo lotto · Dialoghi condivisi da E0904
+
+Riparti da `E0904` in `translation/days/shared.txt`. Gli ID
 `E3171`–`E3180` del giorno 31 restano da tradurre.

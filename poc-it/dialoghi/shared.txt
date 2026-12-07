@@ -262,3 +262,133 @@ E8023.0	(unlabelled)	Qui c'è un sandalo solo.
 E8024.0	(unlabelled)	Ho trovato un compito appallottolato.
 
 E8025.0	(unlabelled)	Qui c'è un martello senza testa.
+
+E8027.0	(voice only)
+E8027.1	(unlabelled)	È chiuso a chiave.
+
+E8050.0	(unlabelled)	Un fornello a gas bianco, lucidato a specchio.
+
+E8052.0	(unlabelled)	Una bocca spalancata che fa "Oink".
+
+E8053.0	(unlabelled)	La canna dell'acqua, azzurra come il cielo, brilla al sole.
+
+E8055.0	(unlabelled)	Sembra quasi una balena venuta sulla terraferma.
+E8055.1	(unlabelled)	Il signor Forno a salita è rosso di rabbia.
+
+E8057.0	(unlabelled)	Qui ci sono zappe, vanghe e concime. Chissà di chi è questo capanno?
+
+E8058.0	(unlabelled)	Tante tombe piccoline. Sembrano quasi pezzi degli scacchi.
+
+E8059.0	(unlabelled)	Un buco enorme nel tetto di lamiera. La baracca sulla spiaggia è tutta malandata.
+
+E8060.0	(unlabelled)	C'è scritto: "Taka... ...del... ...di... ...sarà... ...ato."
+
+E8061.0	(unlabelled)	Sul fondo della barca ci sono una stella marina secca, una buccia di banana... e pure un gatto morto!
+
+E8062.0	(unlabelled)	Un vecchio pozzo, nero come la pece... Fa paura e sa un po' di muffa.
+
+E8064.0	(unlabelled)	Una pila di libri che sanno tutti di fumo di falò.
+
+E8065.0	(unlabelled)	In fondo al bricco è rimasto un po' di caffè.
+
+E8066.0	(unlabelled)	Il signor Forno a salita è rosso di rabbia.
+
+E0006.0	Zio	Allora, buon appetiiito!
+E0006.1	Shirabe, Moe, Boku, Zia	Buon appetiiito!
+
+E0007.0	Zio	Grazie per la colazione.
+E0007.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
+
+E0009.0	Zio	Allora, buon appetito!
+E0009.1	Shirabe, Moe, Boku, Zia	Buon appetito!
+
+E4028.0	Zia	Esatto, Boku! Hai indovinato!
+E4028.1	(voice only)
+E4028.2	Zia	Proprio così! Complimenti!
+E4028.3	(voice only)
+E4028.4	Zia	Peccato, hai sbagliato.
+E4028.5	Zia	Ta-daa! Sbagliato! // Ricordati che in frigo ci sono anche gli ingredienti per la colazione.
+E4028.6	Zia	Mi sa che hai sbagliato. // Le vacanze estive stanno per finire, Boku. Vedi di indovinare, eh?
+E4028.7	Zia	Stasera per cena c'era... // Hamburger, verdure stufate e gamberetti di fiume fritti, alla maniera della zia.
+E4028.8	Zia	Stasera per cena c'era... // Tonkatsu, tofu all'uovo, vongole al vapore di sakè e fave appena raccolte.
+E4028.9	Zia	Stasera per cena c'era... // Involtini primavera, happosai, zuppa e insalata di tofu. Ho provato a fare tutto alla cinese.
+E4028.10	Zia	Stasera per cena c'era... // Sashimi, alghe hijiki stufate e tempura. Per un menu tutto giapponese.
+E4028.11	Zia	Stasera per cena c'era... // Branzino alla mugnaia, pollo bang bang, fagottini di tofu e tofu freddo. Tuutti i piatti preferiti della zia.
+E4028.12	Zia	Stasera per cena c'era... // Omurice, formaggio al cartoccio, tofu fritto in umido con verdure e altro. Ho provato a mescolare un po'.
+E4028.13	Zia	Stasera per cena c'era... // Riso saltato, zuppa cinese, maiale in agrodolce, shumai e altro. Tutto secondo i gusti di Shirabe.
+E4028.14	Zia	Stasera per cena c'era... // Involtini di verza, melanzane alla griglia e una frittata, il tutto secondo i gusti di Moe.
+E4028.15	Zia	Stasera per cena c'era... // Riso al curry, sugarello in carpione, insalata, edamame e via dicendo. Ci ho messo un bell'impegno!
+E4028.16	Zia	Stasera per cena c'era... // Spaghetti, melanzane fredde, tofu fritto alla griglia, zuppa e insalata. All'italiana, per modo di dire.
+E4028.17	Zia	Stasera per cena c'era... // Il menu Torre, con i nigiri più pregiati. Me lo sono fatto portare da Osho Sushi, a Sagi-no-sato.
+
+E0020.0	[SEL]	Vuoi fare il bagno? | Sì | No
+E0020.1	(voice only)
+
+E0002.0	Zio	Ehi, Boku... Boku, insomma...
+E0002.1	Zio	A quest'ora è vietato andare oltre. // Quando è buio e non vedi dove metti i piedi, finisci a mollo nel fiume Yukino. // Questa è la regola a casa dello zio. // ...Hai capito?
+E0002.2	[SEL]	Sì | No | Puoi ripeterlo?
+E0002.3	Zio	Beeene! Che bambino giudizioso. Bravo!
+
+E0010.0	Zio	Grazie per la cena.
+E0010.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+
+E0023.0	Zio	Boku, scriviamo sul diario illustrato e poi a nanna.
+E0023.1	Boku	Sì. Buonanotte, zio.
+
+E8026.0	(voice only)
+E8026.1	(unlabelled)	È chiuso a chiave.
+
+E8028.0	(voice only)
+E8028.1	(unlabelled)	È chiuso a chiave.
+
+E8029.0	(voice only)
+E8029.1	(unlabelled)	È chiuso a chiave.
+
+E0807.0	Boku	Oh issa!
+E0807.1	Boku	Oh issa! Ohi!
+E0807.2	Boku	Allora continuo domani.
+E0807.3	Boku	Oh issa!
+E0807.4	(voice only)
+E0807.5	Boku	Evviva!
+
+E0830.0	Moe	Eheh, alla fine Boku ci ha invaso...
+E0830.1	Boku	Moe-neechan... // posso venire a giocare qui quando voglio?
+E0830.2	Moe	Sì, certo. // Però fai piano quando studio.
+E0830.3	Boku	Ah, allora ti piace studiare, Moe.
+E0830.4	Moe	Ah ah ah... Mi piace solo studiare le cose che mi piacciono.
+E0830.5	Boku	E che cosa ti piace?
+E0830.6	Moe	Giapponese e disegno. Mi piace anche musica.
+E0830.7	Boku	E che cosa non ti piace?
+E0830.8	Moe	...Inglese! // ...Insegna il vicepreside, ma con lui proprio non riesco a trovarmi. // Ci mette un'energia tale che a fine lezione siamo tutti sfiniti.
+E0830.9	Boku	Mmm, si impegna anche troppo, allora.
+
+E0833.0	(unlabelled)	Qui ci sono un sacco di brutte copie di una lettera.
+
+E0808.0	(unlabelled)	Hai trovato l'accetta.
+
+E0851.0	Guts	Boku-chan, cosa ti piace guardare in TV?
+E0851.1	Boku	Mi piacciono quelli che si trasformano senza diventare giganti.
+E0851.2	Guts	Mmm, tipico di te, Boku-chan.
+
+E0852.0	Fat	Come li chiamate quei ghiaccioli lunghi nel tubetto di plastica? // Visto? Non hanno un nome, eh...
+
+E0853.0	Quattrocchi	Nel libro illustrato di Miffy... // perché ha la bocca a forma di X?
+
+E4001.0	Narratore	Era la prima volta che mettevo piede nella camera delle sorelle...
+
+E0906.0	Boku	Eh? Cos'è quello?
+E0906.1	Boku	Uah! Ma che cos'è?
+
+E0923.0	Boku	Eh? È la zia.
+E0923.1	Zia	Eheh, ciao, Boku!
+E0923.2	Boku	Zia, facevi delle foto?
+E0923.3	Zia	Sì, ti fotografavo mentre facevi volare l'aquilone.
+E0923.4	Boku	Ah, tutto qui.
+E0923.5	Zia	Allora, facciamo una foto per ricordo.
+E0923.6	Zia	Che cosa piace più di tutto allo zio?
+E0923.7	Boku	Eh?
+E0923.8	(voice only)
+E0923.9	Zia	Be', io torno a casa prima di te.
+
+E0950.0	Fat	Al negozio di giocattoli non vendono i cordini di ricambio per gli yo-yo della Coca-Cola, vero?
+E0950.1	Guts	Ma qui in paese non c'è un negozio di giocattoli.
