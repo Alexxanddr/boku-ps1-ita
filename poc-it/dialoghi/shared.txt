@@ -662,3 +662,123 @@ E2050.1	Fat	Che vuol dire? Il lirico è buono da mangiare?
 E2107.0	Narratore	"L'autunno è già qui. Affrettati a tornare a casa tua..." // Così sembrava dirmi lo sciame di libellule...
 
 E2161.0	Boku	Chissà se così verrà qui, quello strano fantasma...
+
+E6001.0	Boku	Eccomi.
+E6001.1	Saori	......
+E6001.2	Boku	Cosa leggi?
+E6001.3	Saori	...Un libro sul bosco.
+E6001.4	Boku	È interessante?
+E6001.5	Saori	......
+E6001.6	Boku	Da oggi è un pochino autunno.
+E6001.7	Saori	Eh?
+E6001.8	Saori	Cosa te lo fa pensare?
+E6001.9	Boku	Le libellule... Ce ne sono un sacco che volano.
+E6001.10	Saori	Ah, quando sono diventate così tante...
+E6001.11	Saori	Da piccola abitavo nel paese ai piedi di questa montagna. // Anche quel giorno c'erano un sacco di libellule in volo, proprio come oggi...
+E6001.12	Saori	Quando ero ancora più piccola di te, Boku... // Venni da queste parti a fare una camminata con la mia famiglia... // Quel giorno mi persi senza accorgermene... // Si fece sera e mi prese la paura... // Mi sedetti a piangere su un grosso sasso in riva al fiume... // E poi, quella voce...
+E6001.13	Boku	Che voce era?
+E6001.14	(voice only)
+E6001.15	Saori	Mi spaventai e corsi a gambe levate giù per il sentiero, nella luce del tramonto... // Quando me ne resi conto, mi avevano già trovata i ragazzi dell'associazione giovanile, saliti a cercarmi.
+E6001.16	Boku	Allora quella voce ti ha salvata?
+E6001.17	Saori	Sì, alla fine me la sono spiegata così.
+E6001.18	Boku	Chi è che ululava?
+E6001.19	Saori	Un lupo giapponese... // La voce di un lupo giapponese, che doveva essere estinto da tanto, tanto tempo...
+
+E2206.0	Boku	Aaah, un serpente!
+E2206.1	Boku	No, no, ho detto di no!
+E2206.2	Zio	Che succede? Boku, tutto bene?
+E2206.3	Zio	Ora sei al sicuro.
+E2206.4	Boku	......
+E2206.5	Zio	Ti sei spaventato?
+E2206.6	Boku	No, per niente.
+E2206.7	Zio	Ah ah ah, un maschietto non deve avere paura per così poco.
+
+E2207.0	Narratore	A terra c'era la pelle di un serpente, tanto secca da fare quasi tristezza.
+E2207.1	(unlabelled)	Hai trovato la muta del serpente.
+
+E2261.0	Narratore	L'acqua e zucchero era sparita.
+
+E6100.0	Boku	Congratulazioni, signorina strana.
+E6100.1	Saori	......
+E6100.2	Boku	Non sei contenta?
+E6100.3	Saori	Non so... sai com'è.
+E6100.4	Boku	Chissà perché?
+E6100.5	Saori	Proprio non ci riesco.
+E6100.6	Boku	Però adesso diventerai famosa in un attimo, no?
+E6100.7	Saori	Ah ah... Scemo. Hai mai sentito parlare dell'ibis crestato? // Finalmente ho trovato un posto dove vivono i lupi e non posso dirlo a nessuno.
+E6100.8	Boku	...Eh?
+E6100.9	Saori	Però perché mai si sarà avvicinato per dell'acqua e zucchero? // C'è chi ha scritto che gli piace il sale...
+E6100.10	Saori	Hai fatto qualcosa vicino alla macchina fotografica?
+
+E6101.0	Boku	Eccomi.
+E6101.1	Saori	......
+E6101.2	Boku	Cosa leggi?
+E6101.3	Saori	...Un libro sul bosco.
+E6101.4	Boku	È interessante?
+E6101.5	Saori	......
+E6101.6	Boku	Da oggi è un pochino autunno.
+E6101.7	Saori	Eh?
+E6101.8	Saori	Cosa te lo fa pensare?
+E6101.9	Boku	Le libellule... Ce ne sono un sacco che volano.
+E6101.10	Saori	Ah, quando sono diventate così tante...
+E6101.11	Saori	Da piccola abitavo nel paese ai piedi di questa montagna. // Anche quel giorno c'erano un sacco di libellule in volo, proprio come oggi...
+E6101.12	Saori	Quando ero ancora più piccola di te, Boku... // Venni da queste parti a fare una camminata con la mia famiglia... // Quel giorno mi persi senza accorgermene... // Si fece sera e mi prese la paura... // Mi sedetti a piangere su un grosso sasso in riva al fiume... // E poi, quella voce...
+E6101.13	Boku	Che voce era?
+E6101.14	(voice only)
+E6101.15	Saori	Mi spaventai e corsi a gambe levate giù per il sentiero, nella luce del tramonto... // Quando me ne resi conto, mi avevano già trovata i ragazzi dell'associazione giovanile, saliti a cercarmi.
+E6101.16	Boku	Allora quella voce ti ha salvata?
+E6101.17	Saori	Sì, alla fine me la sono spiegata così.
+E6101.18	Boku	Chi è che ululava?
+E6101.19	Saori	Un lupo giapponese... // La voce di un lupo giapponese, che doveva essere estinto da tanto, tanto tempo...
+
+E6102.0	Boku	Senti, non è venuta fuori una foto strana?
+E6102.1	Saori	Quant'è grande il cielo...
+
+E6103.0	Saori	Nella tenda c'è un sacco di roba interessante. Vai a dare un'occhiata...
+
+E6104.0	Boku	Ciao.
+E6104.1	Saori	Shirabe-chan mi ha detto che hai incontrato un serpente...
+E6104.2	Boku	......
+E6104.3	Saori	Le nuvole cominciano a prendere le forme dell'autunno...
+E6104.4	Boku	Eh? E il serpente...
+E6104.5	Saori	Una nuvola triste, tutta sola...
+E6104.6	Boku	...Senti, Ragazza Lupo...
+E6104.7	Saori	Hai avuto paura?
+E6104.8	Boku	Eh?
+E6104.9	Saori	Hai incontrato un serpente e sei scappato, vero?
+E6104.10	Boku	......
+E6104.11	[SEL]	Sono scappato | Non mi ha fatto paura
+E6104.12	Saori	Ah ah ah...
+E6104.13	Boku	Hai qualcosa da ridire? Mi fai rimanere male...
+E6104.14	Saori	...Eheh, scusa. // Però, sai, uno che ha un po' paura...
+E6104.15	Saori	Smack!
+E6104.16	Saori	...è più affascinante.
+E6104.17	Boku	Allora non ridere di me.
+E6104.18	Boku	Hic!
+E6104.19	Saori	Proprio quelli che di fronte alla natura non hanno paura di niente // vanno a costruire città nuove senza un briciolo di calore umano, come lavate col detersivo... // Insomma, è una questione di equilibrio...
+E6104.20	Boku	Adesso parli di paesi stranieri?
+E6104.21	Boku	Hic!
+E6104.22	Saori	No.
+E6104.23	Saori	Parlo di qui intorno.
+E6104.24	Boku	...Le tette?
+E6104.25	Boku	Hic!
+E6104.26	Saori	...Non proprio. // Ah, già... Ho dato un bacio a un bambino delle elementari, ora mi toccherà sposarlo.
+E6104.27	Boku	......
+E6104.28	Saori	Ecco perché mi sento una nuvola triste, tutta sola...
+E6104.29	Saori	Buh!
+E6104.30	Boku	Aaah, che spavento!
+E6104.31	Saori	Eheh, adesso come va?
+E6104.32	Boku	Eh? Ha funzionato.
+E6104.33	Saori	Oh, davvero?
+E6104.34	Boku	...Sì.
+E6104.35	Saori	Doveva essere un serpente minuscolo, eh?
+E6104.36	Boku	Ma va'...
+E6104.37	Saori	Lungo 5 centimetri, più o meno.
+E6104.38	Boku	Quello è un lombrico.
+E6104.39	Saori	Allora era un lombrico.
+E6104.40	Boku	Uffa, Ragazza Lupo...
+
+E6105.0	Saori	Ecco, Boku, le tue foto sono pronte.
+E6105.1	Saori	Ecco, Boku, le tue foto sono pronte.
+E6105.2	Narratore	Fu allora che mi chiesi // se quello strano, misterioso fantasma // non si potesse attirare in qualche modo fino alla macchina fotografica di Saori.
+E6105.3	Narratore	Sì... lo sapevo // qual era il cibo preferito di quello strano fantasma...

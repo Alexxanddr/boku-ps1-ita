@@ -509,7 +509,26 @@
   etichette e l'impaginazione di `E1861.0`, `E1861.4`, `E1861.28` e
   i tre sottotitoli di `E1861.30–32`.
 
-## Prossimo lotto · Dialoghi condivisi da E6001
+## 7 dicembre 2026 · Lotto 29, dialoghi condivisi
 
-Riparti da `E6001` in `translation/days/shared.txt`. Gli ID
+- ID completati in ordine di file: `E6001`, `E2206`, `E2207`, `E2261`,
+  `E6100`, `E6101`, `E6102`, `E6103`, `E6104`, `E6105`.
+- Completate 108 righe con testo e 2 riferimenti di sola voce. Verificati
+  ID, ordine, opzioni e pause. Le varianti `E6100–E6105` riprendono
+  parola per parola le righe corrispondenti di `E6000–E6005`.
+- Lint senza errori o avvisi e 133 pagine in anteprima senza sforamenti.
+  La rilettura dal BIN ha confermato il bytecode originale di `E6104`
+  ed `E6105`.
+- La build ha impaginato 2571 righe senza rifiuti. PPF e xdelta riproducono
+  l'immagine byte per byte dal dump verificato. SHA-1
+  `5f12e7d13be52e127d6c5087bbd7c3f949e3d988`.
+- In PCSX-ReARMed r26 con BIOS HLE, sul giorno 22, verificati il testo
+  italiano di `E2207.0`, il menu `E6104.11` e l'avvio di entrambe
+  le diramazioni da uno stato di prova.
+- Suite Python: 1810 passati, 256 saltati. Ruff è passato.
+
+## Prossimo lotto · Dialoghi condivisi da E2251
+
+Riparti da `E2251` in `translation/days/shared.txt`. Restano 131 righe
+con testo nei dialoghi condivisi. Gli ID
 `E3171`–`E3180` del giorno 31 restano da tradurre.
