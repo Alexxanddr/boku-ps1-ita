@@ -411,6 +411,27 @@
 - In PCSX-ReARMed con BIOS HLE, caricato il giorno 31 e verificato in italiano `E3101`. Gli eventi `E3171`–`E3180` appartengono a `shared.txt` e restano da tradurre.
 - Test mirati: 74 passati e 5 saltati perché richiedono armips. Ruff è passato.
 
-## Prossimo lotto · Dialoghi condivisi
+## 7 dicembre 2026 · Lotto 24, prima parte dei dialoghi condivisi
 
-Completati i file giornalieri da `day01.txt` a `day31.txt`. Prosegui con `translation/days/shared.txt`, che include anche gli ID `E3171`–`E3180` del giorno 31.
+- ID completati in ordine di file: `E0022`, `E0221`, `E4029`, `E8051`,
+  `E0835`, `E8014`, `E4014`, `E4041`, `E1006`, `E0003`, `E8054`,
+  `E4054`, `E0004`, `E4017`, `E4019`, `E4020`, `E4022`, `E4023`,
+  `E4024`, `E8056`, `E8063`, `E4026`, `E4027`, `E4033`, `E4034`,
+  `E4035`, `E4036`, `E4038`, `E4039`, `E4042`.
+- Completate 84 righe di testo e 15 riferimenti di sola voce. Verificati ID,
+  ordine e pause. Le 30 terne di `E0221` riprendono quelle già tradotte di
+  `E3023`, nello stesso ordine.
+- Lint senza errori o avvisi. Anteprima di 99 pagine senza sforamenti,
+  controllate a vista tutte le terne di `E0221`.
+- La build ha impaginato 2097 righe di testo senza rifiuti. PPF e xdelta,
+  riapplicate al dump verificato, riproducono l'immagine byte per byte.
+  SHA-1 `f5dbdf2f67804e94001fbe323b60493143a1158b`.
+- In PCSX-ReARMed r26 con BIOS HLE, sul giorno 2, verificati il menu
+  italiano di `E0022` e l'esito di entrambe le opzioni. Gli altri eventi
+  con testo sono stati verificati con l'anteprima.
+- Test mirati: 74 passati e 5 saltati perché richiedono armips. Ruff è passato.
+
+## Prossimo lotto · Dialoghi condivisi da E4046
+
+Riparti da `E4046` in `translation/days/shared.txt`. Gli ID
+`E3171`–`E3180` del giorno 31 restano da tradurre.

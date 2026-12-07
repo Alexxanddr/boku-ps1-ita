@@ -1,0 +1,130 @@
+# Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+
+E0022.0	[SEL]	Cosa vuoi leggere? | Guida agli insetti rari | Enciclopedia degli aquiloni
+
+E0221.0	Zia	Boku! Secondo te, che cosa si mangia stasera?
+E0221.1	Zia	Be', vedrai stasera che cosa c'è per cena.
+E0221.2	[SEL]	Riso al curry | Cotoletta di pollo | Salmone alla mugnaia
+E0221.3	[SEL]	Riso hayashi | Hamburger | Dadini di manzo
+E0221.4	[SEL]	Carne e verdure saltate | Pollo karaage | Tonkatsu
+E0221.5	[SEL]	Hiyashi chuka | Maiale e verza in salsa d'ostrica | Involtini primavera e happosai
+E0221.6	[SEL]	Sanma al sale | Sashimi e tempura | Sardine fritte
+E0221.7	[SEL]	Gamberi fritti | Nikujaga | Involtini di verza
+E0221.8	[SEL]	Omurice | Salmone fritto | Pollo saltato
+E0221.9	[SEL]	Katsudon | Sugarello in carpione | Riso al curry
+E0221.10	[SEL]	Menchi-katsu | Riso saltato e maiale in agrodolce | Hamburger
+E0221.11	[SEL]	Spaghetti | Maiale grigliato al miso | Omurice
+E0221.12	[SEL]	Branzino alla mugnaia | Sanma kabayaki | Sardine fritte
+E0221.13	[SEL]	Involtini di verza | Tonkatsu | Korokke
+E0221.14	[SEL]	Sashimi e tempura | Involtini primavera e happosai | Radice di loto ripiena e fritta
+E0221.15	[SEL]	Gyoza | Oyakodon | Hamburger
+E0221.16	[SEL]	Riso saltato e maiale in agrodolce | Riso al curry | Korokke
+E0221.17	[SEL]	Spaghetti | Hiyamugi | Oyakodon di salmone e uova
+E0221.18	[SEL]	Curry con cotoletta | Inari-zushi | Omurice
+E0221.19	[SEL]	Involtini di verza | Pollo al pomodoro | Peperoni verdi ripieni
+E0221.20	[SEL]	Maiale allo zenzero | Riso saltato e maiale in agrodolce | Branzino alla mugnaia
+E0221.21	[SEL]	Tonkatsu | Involtini primavera e happosai | Pollo karaage
+E0221.22	[SEL]	Gamberi fritti | Tataki di sugarello | Hamburger
+E0221.23	[SEL]	Jingisukan | Sushi | Dadini di manzo
+E0221.24	[SEL]	Sashimi e tempura | Hokke alla griglia | Radice di loto ripiena e fritta
+E0221.25	[SEL]	Pollo saltato | Katsudon | Involtini primavera e happosai
+E0221.26	[SEL]	Curry asciutto | Pollo al pomodoro | Omurice
+E0221.27	[SEL]	Spaghetti | Riso al curry | Gratin
+E0221.28	[SEL]	Sugarello in carpione | Riso saltato e happosai | Nikujaga
+E0221.29	[SEL]	Involtini di verza | Peperoni verdi ripieni | Riso hayashi
+E0221.30	[SEL]	Riso al curry | Maiale allo zenzero | Korokke
+E0221.31	[SEL]	Pollo karaage | Branzino alla mugnaia | Jingisukan
+
+E4029.0	(voice only)
+E4029.1	[SEL]	Cosa vuoi bere? | Latte marca Nora | Tè d'orzo
+E4029.2	(voice only)
+E4029.3	(voice only)
+E4029.4	(voice only)
+
+E8051.0	(unlabelled)	Da destra: farina, zucchero, sale.
+
+E0835.0	(voice only)
+E0835.1	(unlabelled)	È chiuso a chiave.
+
+E8014.0	(unlabelled)	C'è uno zainetto rosso di scuola tutto coperto di adesivi.
+
+E4014.0	(voice only)
+
+E4041.0	(voice only)
+E4041.1	(voice only)
+
+E1006.0	Boku	Scusami...
+E1006.1	(voice only)
+E1006.2	Boku	Op!
+E1006.3	(voice only)
+
+E0003.0	Boku	......
+E0003.1	Zio	Ah, non toccare lì, è pericoloso. // Quello scaffale è fatto male, mi sa che traballa un po'. // L'ho riparato un sacco di volte. Ma come mai continua a cadere?
+E0003.2	Zio	Mi sa che quello è caduto durante la notte... // Eppure dovrebbe essere un po' più robusto...
+
+E8054.0	(unlabelled)	Piatti e ciotole color terra si godono il sole.
+
+E4054.0	Boku	Che freddo...
+
+E0004.0	Boku	Che freddo...
+
+E4017.0	(voice only)
+
+E4019.0	Boku	Che freddo...
+
+E4020.0	Boku	Che freddo...
+
+E4022.0	Boku	Oh, oh, oh......
+E4022.1	Boku	Aaah!
+E4022.2	Zia	Ti sei svegliato, finalmente. // Devi stare attento agli alveari. // Se ti pungono in un punto delicato, sono guai.
+E4022.3	Zia	Be', credevo che ci avessi lasciato le penne, // ma a vederti direi che stai ancora benone!
+E4022.4	Zia	Che peccato... Boku, mentre eri svenuto, // volevamo andare tuuutti a mangiare qualcosa di buono.
+
+E4023.0	Boku	Oh, oh, oh......
+E4023.1	Boku	Aaah!
+E4023.2	Zia	Ti sei svegliato, finalmente. // Devi stare attento agli alveari. // Se ti pungono in un punto delicato, sono guai.
+E4023.3	Zia	Be', credevo che ci avessi lasciato le penne, // ma a vederti direi che stai ancora benone!
+E4023.4	Zia	Che peccato... Boku, mentre eri svenuto, // volevamo andare tuuutti a mangiare qualcosa di buono.
+
+E4024.0	Boku	Oh, oh, oh......
+E4024.1	Boku	Aaah!
+E4024.2	Zia	Ti sei svegliato, finalmente. // Devi stare attento agli alveari. // Se ti pungono in un punto delicato, sono guai.
+E4024.3	Zia	Be', credevo che ci avessi lasciato le penne, // ma a vederti direi che stai ancora benone!
+E4024.4	Zia	Che peccato... Boku, mentre eri svenuto, // volevamo andare tuuutti a mangiare qualcosa di buono.
+
+E8056.0	(unlabelled)	Le offerte sono piene di formichine nere come il carbone!
+
+E8063.0	(unlabelled)	Un albero gata-pon tutto crepe, grande grande.
+
+E4026.0	[SEL]	Vuoi far volare l'aquilone? | Sì | No
+
+E4027.0	[SEL]	Cosa vuoi guardare? | Kit per raccogliere insetti | Diario illustrato
+
+E4033.0	Boku	Chissà se c'è qualcosa.
+E4033.1	Boku	Non c'è niente.
+E4033.2	[SEL]	Spalma acqua e zucchero | Dai un calcio all'albero
+E4033.3	Boku	Evviva!
+
+E4034.0	Boku	Chissà se c'è qualcosa.
+E4034.1	Boku	Non c'è niente.
+E4034.2	[SEL]	Spalma acqua e zucchero | Dai un calcio all'albero
+E4034.3	Boku	Evviva!
+
+E4035.0	Boku	Chissà se c'è qualcosa.
+E4035.1	Boku	Non c'è niente.
+E4035.2	[SEL]	Spalma acqua e zucchero | Dai un calcio all'albero
+E4035.3	Boku	Evviva!
+
+E4036.0	Boku	Chissà se c'è qualcosa.
+E4036.1	Boku	Non c'è niente.
+E4036.2	[SEL]	Spalma acqua e zucchero | Dai un calcio all'albero
+E4036.3	Boku	Evviva!
+
+E4038.0	Boku	......
+
+E4039.0	Boku	......
+
+E4042.0	(voice only)
+E4042.1	(voice only)
+E4042.2	(voice only)
+E4042.3	(voice only)
