@@ -544,8 +544,25 @@
   tutte le 13 pagine di `E2303.7` ed entrambe le pagine di `E2305.0`.
 - Suite Python: 1810 passati, 256 saltati. Ruff è passato.
 
-## Prossimo lotto · Dialoghi condivisi da E4064
+## 8 dicembre 2026 · Lotto 31, dialoghi condivisi completati
 
-Riparti da `E4064` in `translation/days/shared.txt`. Restano 43 righe
-con testo nei dialoghi condivisi. Gli ID
-`E3171`–`E3180` del giorno 31 restano da tradurre.
+- ID completati in ordine di file: `E4064`, `E3171`, `E3172`, `E3173`,
+  `E3174`, `E3175`, `E3176`, `E3177`, `E3178`, `E3179`, `E3180`.
+- Completate 43 righe con testo e 6 riferimenti di sola voce. Le 18 righe
+  di `E4064` riprendono quelle corrispondenti di `E4028`.
+- Verificati ID, ordine, numero di opzioni e pause di tutti i 31 file
+  giornalieri e di `shared.txt` rispetto alla base inglese. Lint senza
+  errori o avvisi e 65 pagine del lotto in anteprima senza sforamenti.
+- Il BIN contiene tutte le 2702 righe italiane con testo. Il bytecode
+  degli 11 eventi del lotto corrisponde a quello del dump originale.
+  PPF e xdelta riproducono l'immagine byte per byte. SHA-1
+  `f8b5adecf42eef137a8063241c3680533c49f2a9`.
+- In PCSX-ReARMed r26 con BIOS HLE, dal salvataggio del giorno 31,
+  verificata la progressione da `E3101` a `E3180`. Controllate a vista
+  entrambe le pagine di `E3171.0`, `E3171.1` ed `E3180.0`.
+- Suite Python: 1810 passati, 256 saltati. Ruff è passato.
+
+## Prossima fase · Diario illustrato
+
+Riparti da `NIKKI_002` in `translation/textures/diary.txt`. Sono pronte
+40 pagine su 93. Le 53 mancanti corrispondono a 26 testi distinti.

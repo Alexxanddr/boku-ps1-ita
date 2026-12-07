@@ -890,3 +890,63 @@ E2651.2	Guts	Cooosa? Non lo sai? È un rover lunare!
 E2652.0	Fat	Hai presente quelle superpalline di gomma coi colori tutti mischiati? // A me quelle non vanno giù! // Perché? Non mi serve un motivo!
 
 E2653.0	Quattrocchi	Guri e Gura, quei due topolini amici per la pelle... // Quello vestito di blu era Guri?
+
+E4064.0	Zia	Esatto, Boku! Hai indovinato!
+E4064.1	(voice only)
+E4064.2	Zia	Proprio così! Complimenti!
+E4064.3	(voice only)
+E4064.4	Zia	Peccato, hai sbagliato.
+E4064.5	Zia	Ta-daa! Sbagliato! // Ricordati che in frigo ci sono anche gli ingredienti per la colazione.
+E4064.6	Zia	Mi sa che hai sbagliato. // Le vacanze estive stanno per finire, Boku. Vedi di indovinare, eh?
+E4064.7	Zia	Stasera per cena c'era... // Hamburger, verdure stufate e gamberetti di fiume fritti, alla maniera della zia.
+E4064.8	Zia	Stasera per cena c'era... // Tonkatsu, tofu all'uovo, vongole al vapore di sakè e fave appena raccolte.
+E4064.9	Zia	Stasera per cena c'era... // Involtini primavera, happosai, zuppa e insalata di tofu. Ho provato a fare tutto alla cinese.
+E4064.10	Zia	Stasera per cena c'era... // Sashimi, alghe hijiki stufate e tempura. Per un menu tutto giapponese.
+E4064.11	Zia	Stasera per cena c'era... // Branzino alla mugnaia, pollo bang bang, fagottini di tofu e tofu freddo. Tuutti i piatti preferiti della zia.
+E4064.12	Zia	Stasera per cena c'era... // Omurice, formaggio al cartoccio, tofu fritto in umido con verdure e altro. Ho provato a mescolare un po'.
+E4064.13	Zia	Stasera per cena c'era... // Riso saltato, zuppa cinese, maiale in agrodolce, shumai e altro. Tutto secondo i gusti di Shirabe.
+E4064.14	Zia	Stasera per cena c'era... // Involtini di verza, melanzane alla griglia e una frittata, il tutto secondo i gusti di Moe.
+E4064.15	Zia	Stasera per cena c'era... // Riso al curry, sugarello in carpione, insalata, edamame e via dicendo. Ci ho messo un bell'impegno!
+E4064.16	Zia	Stasera per cena c'era... // Spaghetti, melanzane fredde, tofu fritto alla griglia, zuppa e insalata. All'italiana, per modo di dire.
+E4064.17	Zia	Stasera per cena c'era... // Il menu Torre, con i nigiri più pregiati. Me lo sono fatto portare da Osho Sushi, a Sagi-no-sato.
+
+E3171.0	Papà	Be', vi ringrazio tutti per come vi siete presi cura di lui... // Ehi, mi raccomando, ringraziali come si deve...
+E3171.1	Narratore	Rivedevo mio padre dopo un mese e, chissà perché, sprizzava energia, // come se fosse diventato un'altra persona.
+
+E3172.0	Narratore	Rivedevo mio padre dopo un mese e, chissà perché, sprizzava energia, // come se fosse diventato un'altra persona.
+
+E3173.0	Zio	La vedo proprio in forma, sa... // O meglio... c-che cosa le è successo?
+
+E3174.0	Papà	Be', come dire... È nato il nostro secondo figlio, ecco. // E insomma ho preso una gran decisione: d'ora in poi voglio mettercela proprio tutta.
+E3174.1	Zia	Onii-chan! Ma in che cosa vuoi mettercela tutta, di preciso?
+E3174.2	Papà	Mmm, chissà... Ah ah ah ah!
+E3174.3	(voice only)
+E3174.4	Zia	Onii-chan, come mi fa piacere vederti così felice!
+E3174.5	Papà	Dici? Be', anche tu sembri felice, Kaoru.
+E3174.6	Zia	Sì!
+
+E3175.0	(voice only)
+
+E3176.0	Zia	Onii-chan, come mi fa piacere vederti così felice!
+E3176.1	Papà	Dici? Be', anche tu sembri felice, Kaoru.
+E3176.2	Zia	Sì!
+
+E3177.0	Moe	Ehi, mamma! Non vale!
+E3177.1	Zio	Che succede?
+E3177.2	Moe	Almeno per ora, per il momento... // quello a cui voglio bene dovresti essere tu, papà...
+E3177.3	Zio	Per il momento, eh... Mmm... // E qui il dolore di un padre di figlie raggiunge l'apice, con tutti gli onori...
+E3177.4	Zia	Ah, sì? // Se vuoi papà come fidanzato, ricordati che proprio qui c'è una rivale temibile!
+E3177.5	Moe	Ah, sì? Be', neanch'io mi lascerò battere!
+
+E3178.0	(voice only)
+
+E3179.0	(voice only)
+E3179.1	Papà	Be', ormai è quasi ora...
+E3179.2	Boku	Senti, zia...
+E3179.3	Zia	Mmh? Che c'è?
+E3179.4	Boku	Un ultimo favore...
+E3179.5	Zia	Eh? Che cosa sarà mai?
+E3179.6	Boku	Prendimi in braccio.
+E3179.7	Boku	......
+
+E3180.0	Zia	Su, su, così non va... I maschietti non devono piangere. // Questa... è la regola a casa della zia...
