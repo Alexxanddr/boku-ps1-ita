@@ -392,3 +392,138 @@ E0923.9	Zia	Be', io torno a casa prima di te.
 
 E0950.0	Fat	Al negozio di giocattoli non vendono i cordini di ricambio per gli yo-yo della Coca-Cola, vero?
 E0950.1	Guts	Ma qui in paese non c'è un negozio di giocattoli.
+
+E0904.0	Zio	Grazie per la cena.
+E0904.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E0904.2	Boku	Ah, già! Un pesce grosso grosso grosso // è saltato fuori dall'acqua dello stagno. Che tonfo!
+E0904.3	Zio	Sarà stato il padrone dello stagno. Sarà venuto a salutarti, Boku.
+E0904.4	Boku	Senti, zio... // potrei prenderlo anche se è così grosso?
+E0904.5	Zio	Mmm, ci vorrebbe una mosca da tenkara bella grossa.
+E0904.6	Boku	Cosa devo fare?
+E0904.7	Zio	Vediamo... // Va' a cercare su per i monti qualcosa che vada bene per fare la mosca. // Poi lo zio te ne prepara una bella grande a mano.
+E0904.8	Boku	Che cosa ci vuole per farla?
+E0904.9	Zio	Mmm... per esempio, il nostro cagnolino... // Qualche pelo di Ken-bo o una penna d'uccello un po' rigida...
+E0904.10	Boku	Ah, è facile.
+E0904.11	Zio	Dici? Allora buona fortuna...
+
+E1008.0	Narratore	...un satellite, che avanzava in silenzio come se planasse.
+E1008.1	Narratore	Ne fissavo il freddo luccichio metallico senza battere ciglio...
+
+E1050.0	Fat	Insomma, dicono che sia uno yamame grosso da non crederci, una specie di mostro...
+E1050.1	Guts	Tsk, sarà una balla.
+E1050.2	Quattrocchi	Qualcuno se lo sarà sognato. Scommetto che è così!
+
+E1005.0	Boku	Oh, zia! Sono sbocciate! Sono sbocciate!
+E1005.1	Zia	Ma bravo, Boku! Ce l'hai fatta!
+E1005.2	Zia	Che bei fiori, di un viola così delicato! // Boku, bravo, bravo!
+E1005.3	Zia	Allora più tardi faccio una foto.
+
+E1010.0	Boku	Zio, ho trovato qualcosa per fare la mosca.
+E1010.1	Zio	Fammi vedere.
+E1010.2	Zio	Eh? Questo è... come si chiamava? // Be', è un po' troppo morbido, ma farò del mio meglio. // Dovrebbe essere pronta fra un paio di giorni, // torna a prenderla allora, mi raccomando.
+
+E1007.0	Narratore	Era una composizione di delicati fiori gialli pressati, molto bella e ancora a metà.
+
+E1051.0	Guts	Ho sentito che in città ci sono delle scuole di nuoto. // Basta imparare da soli al fiume...
+
+E1052.0	Fat	Ehi, cosa mangia di solito Moe-san?
+E1052.1	Boku	...Le solite cose, tipo il riso.
+E1052.2	Fat	E poi?
+E1052.3	Boku	E poi, chissà...
+E1052.4	Fat	Ehi, a me non vorrai mica nascondere qualcosa?
+E1052.5	Boku	Non nascondo nieeente.
+
+E1053.0	Quattrocchi	Il vero mistero è la tartaruga africana del dottor Dolittle. // Quante decine di migliaia di anni avrà?
+
+E1150.0	Quattrocchi	Perché qui nessuno legge mai un libro?
+E1150.1	Fat	Ghe ghe ghe, perché se divento ancora più sveglio di così, // non posso più prendere il posto di mio padre al lavoro.
+
+E1205.0	Narratore	Chissà quanti anni aveva... // Quella quercia seghettata gigantesca si ergeva fra me e il cielo azzurro, // con la chioma che ondeggiava quieta, al sole...
+E1205.1	Narratore	In quel momento... // piccolo com'ero, desiderai conoscere il cuore grande di quella grande quercia...
+E1205.2	Narratore	e mi sollevai un poco in punta di piedi...
+
+E1214.0	Zio	Boku, la mosca grande è pronta.
+E1214.1	Boku	Uau, grazie mille, zio!
+
+E1251.0	Guts	Boku-chan, a baseball che ruolo hai?
+E1251.1	Boku	...Sto in panchina.
+
+E1252.0	Fat	Anche da te andavano di moda gli aeroplanini?
+E1252.1	Boku	Sì! Però sono... // una frana a piegare le stecche di bambù e a tagliare i tubicini d'alluminio...
+
+E1253.0	Quattrocchi	Da grande diventerò una persona importante e farò costruire una grande biblioteca in questo paese.
+
+E1305.0	Narratore	Le campanelle erano appassite...
+
+E1306.0	(voice only)
+E1306.1	(voice only)
+
+E1451.0	Guts	Il mio primo ricordo è una cosa proprio strana. // Mi sa che era in TV o qualcosa del genere... // Un tipo un po' impacciato con un cascone // in un deserto tutto nero, piantato lì con una bandiera.
+E1451.1	Quattrocchi	Ma quello non era... // il comandante Armstrong dell'Apollo?
+
+E1452.0	Fat	Quanti album di figurine dei Rider hai?
+E1452.1	Boku	Sette!
+E1452.2	Fat	Uffa, com'è possibile?
+E1452.3	Boku	A casa mia... le collezionava papà.
+
+E1453.0	Quattrocchi	Ieri ho toccato un serpente per la prima volta in vita mia.
+E1453.1	Boku	Eh? I s-serpenti...
+E1453.2	Quattrocchi	Gacchan e Fat li toccano senza problemi. Ero l'unico a cui... faceva troppa paura toccarli.
+
+E1506.0	Boku	Chissà cos'è?
+
+E4058.0	Boku	Oh, oh, oh......
+E4058.1	(voice only)
+E4058.2	Boku	Aaah!
+
+E4059.0	Boku	Oh, oh, oh......
+E4059.1	(voice only)
+E4059.2	Boku	Aaah!
+
+E4060.0	Boku	Oh, oh, oh......
+E4060.1	(voice only)
+E4060.2	Boku	Aaah!
+
+E1504.0	Zio	Grazie per la cena.
+E1504.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E1504.2	Boku	Ah, già! Vicino al mare ho trovato una cosa strana.
+E1504.3	Zia	Una cosa strana? E che cosa avrai mai trovato?
+E1504.4	Shirabe	Dimmelo, dimmelo.
+E1504.5	Boku	Una pietra a forma di nuvolone da temporale, come non ne avevo mai viste, // che mi è rotolata di colpo fra i piedi.
+E1504.6	Zio	Ah, forse è proprio quella... Forse è quella.
+E1504.7	Shirabe	Dimmelo, dimmelo.
+E1504.8	Zio	Sì! Quando lo zio era ancora più piccolo di te, // suo nonno gli raccontò una storia... // Ogni tanto, fra gli scogli sulla riva, si trova // una pietra dalla forma strana, come un gran polpo pelato.
+E1504.9	Boku	Sì, sì, è proprio così.
+E1504.10	Zio	E quella pietra, sapete...
+E1504.11	Zio	è nientemeno che un osso dell'orecchio di una balena!
+E1504.12	Boku	Eh? Di una balena!
+E1504.13	Zio	Proprio così. // Le balene e i delfini sono mammiferi che vivono nel mare... // Quando muoiono, il corpo va a fondo, // ma le ossa dell'orecchio non sono attaccate alle altre, // così si staccano per prime e il mare le porta a riva, a quanto pare.
+E1504.14	Boku	Ma si può trovare davvero una cosa così?
+E1504.15	Zio	Be', non è tanto probabile, // però se cammini lungo la riva e guardi bene, // con un po' di fortuna dicono che se ne possano trovare due o tre in un giorno. // Forse le balene, che evolvendosi sono tornate dalla terra al mare, // a un certo punto sentono nostalgia della terraferma e ci tornano.
+E1504.16	Boku	Mmm, ho capito.
+
+E1605.0	(voice only)
+E1605.1	(voice only)
+E1605.2	(voice only)
+
+E1606.0	Zia	Guarda chi si rivede, Boku! // Bene, qui ti faccio una foto!
+E1606.1	Zia	Prontiii! Che cosa piace più di tutto allo zio?
+E1606.2	(voice only)
+E1606.3	Zia	Be', prima di tornare a casa la zia fa ancora un giretto qui intorno.
+
+E1650.0	Guts	Domani tiriamo fuori la nostra arma segretissima!
+E1650.1	Fat	Ma dai, Gacchan! Così non vale.
+E1650.2	Guts	Eh... in gara vale tutto!
+E1650.3	Quattrocchi	Ragazzi... vincere o perdere conta poco. Dovreste essere più magnanimi...
+E1650.4	Guts, Fat	Ma vaaa!
+
+E1651.0	Guts	Eh eh eh, la prossima volta gli do una bella legnata.
+
+E1652.0	Fat	Sul sacchetto dei Rider Snack c'è scritto "prodotto gemello dei Kappa Ebisen", // ma sapevano di tutt'altro, vero?
+
+E1653.0	Quattrocchi	Certi programmi in TV hanno titoli strani, no? Voglio dire... // che vuol dire quel "romper" in Romper Room, per esempio?
+
+E1604.0	Zio	Grazie per la cena.
+E1604.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E1604.2	Zia	Ecco, Boku, questo è per te.
+E1604.3	Boku	Ah, la foto è pronta. Grazie, zia.

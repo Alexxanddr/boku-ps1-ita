@@ -471,7 +471,25 @@
   italiano di `E0020` e i risultati delle due opzioni. `E0002.2`
   ed `E4028` sono stati verificati in anteprima.
 
-## Prossimo lotto · Dialoghi condivisi da E0904
+## 7 dicembre 2026 · Lotto 27, dialoghi condivisi
 
-Riparti da `E0904` in `translation/days/shared.txt`. Gli ID
+- ID completati in ordine di file: `E0904`, `E1008`, `E1050`, `E1005`,
+  `E1010`, `E1007`, `E1051`, `E1052`, `E1053`, `E1150`, `E1205`,
+  `E1214`, `E1251`, `E1252`, `E1253`, `E1305`, `E1306`, `E1451`,
+  `E1452`, `E1453`, `E1506`, `E4058`, `E4059`, `E4060`, `E1504`,
+  `E1605`, `E1606`, `E1650`, `E1651`, `E1652`, `E1653`, `E1604`.
+- Completate 94 righe con testo e 9 riferimenti di sola voce. Verificati
+  ID, ordine e pause. Lint senza errori o avvisi e 129 pagine in
+  anteprima senza sforamenti.
+- La build ha impaginato 2364 righe senza rifiuti. PPF e xdelta riproducono
+  l'immagine byte per byte dal dump verificato. SHA-1
+  `19823aced5280b08dc118f3f5fa1acde79ac8a28`.
+- In PCSX-ReARMed r26 con BIOS HLE, sul giorno 4, verificate in italiano
+  `E1005.0`, `E1005.1` e la prima pagina di `E1005.2`. La seconda pagina
+  e gli altri eventi con testo sono stati verificati in anteprima.
+- Suite Python: 1809 passati, 256 saltati. Ruff è passato.
+
+## Prossimo lotto · Dialoghi condivisi da E1707
+
+Riparti da `E1707` in `translation/days/shared.txt`. Gli ID
 `E3171`–`E3180` del giorno 31 restano da tradurre.
