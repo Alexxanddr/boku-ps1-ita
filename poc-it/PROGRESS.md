@@ -527,8 +527,25 @@
   le diramazioni da uno stato di prova.
 - Suite Python: 1810 passati, 256 saltati. Ruff è passato.
 
-## Prossimo lotto · Dialoghi condivisi da E2251
+## 8 dicembre 2026 · Lotto 30, dialoghi condivisi
 
-Riparti da `E2251` in `translation/days/shared.txt`. Restano 131 righe
+- ID completati in ordine di file: `E2251`, `E2252`, `E2253`, `E2306`,
+  `E2302`, `E2303`, `E2305`, `E2304`, `E2405`, `E2401`, `E2451`,
+  `E2452`, `E2453`, `E2505`, `E2506`, `E2504`, `E2605`, `E2651`,
+  `E2652`, `E2653`.
+- Completate 88 righe con testo, di cui un sottotitolo. Verificati ID,
+  ordine e pause. Lint senza errori o avvisi e 126 pagine in anteprima
+  senza sforamenti.
+- La build ha impaginato 2659 righe senza rifiuti. La rilettura dal BIN
+  ha confermato le 12 pause originali di `E2303.7` e la presenza di
+  `E2305.0`. PPF e xdelta riproducono l'immagine byte per byte dal dump
+  verificato. SHA-1 `2bfadf899111104be2bec19a43aa16d7e3de522b`.
+- In PCSX-ReARMed r26 con BIOS HLE, sul giorno 23, verificate in italiano
+  tutte le 13 pagine di `E2303.7` ed entrambe le pagine di `E2305.0`.
+- Suite Python: 1810 passati, 256 saltati. Ruff è passato.
+
+## Prossimo lotto · Dialoghi condivisi da E4064
+
+Riparti da `E4064` in `translation/days/shared.txt`. Restano 43 righe
 con testo nei dialoghi condivisi. Gli ID
 `E3171`–`E3180` del giorno 31 restano da tradurre.

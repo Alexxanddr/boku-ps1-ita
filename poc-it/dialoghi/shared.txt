@@ -782,3 +782,111 @@ E6105.0	Saori	Ecco, Boku, le tue foto sono pronte.
 E6105.1	Saori	Ecco, Boku, le tue foto sono pronte.
 E6105.2	Narratore	Fu allora che mi chiesi // se quello strano, misterioso fantasma // non si potesse attirare in qualche modo fino alla macchina fotografica di Saori.
 E6105.3	Narratore	Sì... lo sapevo // qual era il cibo preferito di quello strano fantasma...
+
+E2251.0	Guts	Hai presente Le avventure di Gamba? Gli occhi di Noroi fanno proprio troppa paura...
+
+E2252.0	Fat	Hai mai parlato con Moe-san?
+E2252.1	Boku	Sì.
+E2252.2	Fat	Uah! Ma dai!
+E2252.3	Boku	Abitiamo nella stessa casa. È ovvio.
+
+E2253.0	Quattrocchi	Perché i protagonisti dei cartoni non si lamentano mai di come sono pettinati? // Dico sul serio. Secondo me dovrebbero far valere di più i loro diritti.
+
+E2306.0	Zio	Abbiamo appena finito di fare colazione.
+E2306.1	Saori	Vi voglio far vedere una cosa... // Eeehi, Boku, vieni fuori un attimo!
+E2306.2	Zio	Mmh? Di che si tratta?
+E2306.3	Zio	Alla fine ce l'hai fatta.
+E2306.4	Saori	Sì. Grazie.
+E2306.5	Saori	Ah, buongiorno, moccioso strano.
+E2306.6	Boku	Buongiorno, signorina strana.
+E2306.7	Saori	Eheh. Secondo te, cos'è questo?
+E2306.8	Boku	È un lupo giapponese! Ce l'hai fatta, signorina!
+E2306.9	Saori	Allora c'erano davvero. Su questa montagna, fin dall'inizio...
+E2306.10	Boku	...Chissà come, chissà perché... Eeeh?
+
+E2302.0	Zio	Grazie per la colazione.
+E2302.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
+E2302.2	Zio	Oh, buongiorno.
+E2302.3	Saori	Buo-buongiorno! Boku è già sveglio?
+
+E2303.0	Boku	Onee-chan, che c'è?
+E2303.1	Moe	Tipo "nella vita ne capitano di tutti i colori"... Oppure, tipo, sbam...
+E2303.2	Shirabe	Non si capisce niente.
+E2303.3	Moe	...
+E2303.4	(unlabelled)	Comunque, ve la leggo.
+E2303.5	Shirabe	Che cos'è?
+E2303.6	Moe	Shirabe, zitta! // Sto per leggere...
+E2303.7	Moe	Primavera: lo scorrere del grande fiume, il profumo dei fiori rigogliosi... // Ora l'America, il paese dei sogni che ho conosciuto nei romanzi d'avventura di Mark Twain, e // il paese in cui sono nato... questa mia amata patria, il Giappone, sono in guerra. // Tom Sawyer. Huckleberry Finn. // Il vento e la luce del sole sui prati e sulle colline dove hanno giocato... // Avrei voluto sentirli un giorno sulla mia pelle... // Fino a oggi ho studiato la loro lingua in segreto, con tutto l'impegno di cui ero capace, ma... // a quanto pare, ormai anche questo sta per finire. // Ho dovuto nascondere qui anche il mio dizionario d'inglese. // Se questa guerra dovesse finire e io fossi ancora in vita, // questo mio proposito innocente, limpido come acqua di sorgente... // e questa gioia, come il vento del sud che annuncia la primavera... // vorrei trasmetterli a me stesso, negli anni a venire.    Primavera, Showa 17...
+E2303.8	Zio	E il nome?
+E2303.9	Moe	Non c'è scritto.
+E2303.10	Zio	Capisco...
+E2303.11	Zia	Questa persona... Spero che sia ancora in vita.
+
+E2305.0	(voice only)	A proposito, hai presente il vicepreside della mia scuola, quello che si dà fin troppo da fare? // Dicono che in guerra abbia nascosto un suo tesoro sulla collina qui dietro.
+E2305.1	Narratore	Forse era qualcosa a cui qualcuno teneva... // Con questo pensiero, decisi di portare il libro a casa con me.
+
+E2304.0	Zio	Grazie per la cena.
+E2304.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+E2304.2	Zia	Ecco, Boku, questo è per te.
+E2304.3	Boku	Ah, la foto è pronta. Grazie, zia.
+
+E2405.0	Narratore	Quel buco sembrava portare da qualche parte... // Almeno, così mi parve.
+
+E2401.0	Moe	Ehm...
+E2401.1	Zio	Che c'è?
+E2401.2	Moe	Papà, mamma... Volevo dirvi che mi dispiace...
+E2401.3	Zia	Cosa succede?
+E2401.4	Moe	Mi sa che alla fine continuerò gli studi. Andrò alle superiori...
+E2401.5	Zio	Ho capito. Bene.
+E2401.6	Zia	Mm, brava! Forza, Moe! La mamma fa il tifo per te.
+E2401.7	Moe	Però...
+E2401.8	Zio	Che c'è, Moe?
+E2401.9	Moe	...Niente.
+E2401.10	Zio	Vuoi dire che, per andare alle superiori, // dovrai lasciare questa casa e andare a vivere da sola?
+E2401.11	Moe	Sì... Fa un po' tristezza, no?
+E2401.12	Shirabe	Shirabe diventerà una cantante idol!
+E2401.13	Moe	Ah sì? Che meraviglia.
+E2401.14	Shirabe	E poi farò brum brum.
+E2401.15	Boku	...Con cosa?
+E2401.16	Shirabe	Con la mia Mercedes!
+E2401.17	Zio	Allora, buon appetiiito!
+E2401.18	Shirabe, Moe, Boku, Zia	Buon appetiiito!
+
+E2451.0	Guts	L'anno scorso ho rubato un campione di minerale dall'aula di scienze... // Be', è solo minerale di ferro, ma è un tesoro. Pesa in mano e luccica...
+
+E2452.0	Fat	Menko? E che roba è? // Da queste parti li chiamiamo patchi. // Quelle fossette servono a tenerli insieme con gli elastici, sai. // Eh? Lo sanno tutti...?
+
+E2453.0	Quattrocchi	Della Leggenda degli otto cani dei Satomi so tutti i nomi delle gemme, // ma sull'ordine ho sempre dei dubbi...
+
+E2505.0	Boku	Uaaau...
+E2505.1	Narratore	Proprio sulla cima del monte Teppen, chissà perché, quel panorama che avevo conquistato con un po' di fatica... // con tutta la cura possibile, piano, pianissimo... // decisi di osservarlo bene da un capo all'altro...
+E2505.2	Narratore	Più in là, dove il mio sguardo sfiorava le cime degli alberi del bosco più vicino... // c'erano prima di tutto la casa dello zio e il cachi in giardino, // che luccicavano appena al sole estivo... // e ancora più in là, dove il profilo dei monti si addolciva, // vedevo i tetti di tegole rosse delle case di Sagi-no-sato...
+E2505.3	Narratore	E a ovest della collina, quasi fra le braccia del bosco che l'avvolgeva, // correva un'autostrada, dritta davanti a sé... // e laggiù, dove puntava la strada, scintillava il mare d'agosto, pieno di vita...
+
+E2506.0	Narratore	L'avevano costruito quelli che erano saliti fin lassù, posando con cura una pietra dopo l'altra.
+
+E2504.0	Boku	Sapete, oggi sono // arrivato fino in cima alla montagna con le due antenne.
+E2504.1	Zio	Eh? Sei salito fin sul monte Teppen... Che vista da lassù, vero?
+E2504.2	Boku	Sì.
+E2504.3	Zia	Ci siamo saliti anche noi, poco dopo esserci trasferiti. // Quando vidi il panorama da lassù... // ah... pensai con tutto il cuore che ero contenta di essere venuta a vivere qui.
+E2504.4	Boku	Io...
+E2504.5	Zia	Mmh? Che c'è?
+E2504.6	Narratore	Non volevo ancora tornare a casa... // Per qualche ragione, non riuscii a dire quelle poche parole.
+E2504.7	Boku	...Anch'io sono contento di essere venuto qui.
+E2504.8	Zia	Mm-mm-mm... Grazie. // Sono contenta che qui ti piaccia, Boku.
+E2504.9	Shirabe	Senza neanche accorgertene, sei diventato uno di famiglia, proprio come noi.
+E2504.10	Boku	Allora sono anche l'Onii-chan di Shirabe?
+E2504.11	Shirabe	Neanche per sogno!
+E2504.12	Zia	Su, sbrighiamoci a dire grazie per la cena.
+E2504.13	Zio	Grazie per la cena.
+E2504.14	Shirabe, Moe, Boku, Zia	Grazie per la cena.
+
+E2605.0	Narratore	D'un tratto l'aria si fece fredda e mi fermai dov'ero...
+
+E2651.0	Guts	Ehi, hai visto l'omaggio di Kagaku di questo mese?
+E2651.1	Boku	Eh? Cos'è, cos'è?
+E2651.2	Guts	Cooosa? Non lo sai? È un rover lunare!
+
+E2652.0	Fat	Hai presente quelle superpalline di gomma coi colori tutti mischiati? // A me quelle non vanno giù! // Perché? Non mi serve un motivo!
+
+E2653.0	Quattrocchi	Guri e Gura, quei due topolini amici per la pelle... // Quello vestito di blu era Guri?
