@@ -431,7 +431,29 @@
   con testo sono stati verificati con l'anteprima.
 - Test mirati: 74 passati e 5 saltati perché richiedono armips. Ruff è passato.
 
-## Prossimo lotto · Dialoghi condivisi da E4046
+## 7 dicembre 2026 · Lotto 25, dialoghi condivisi
 
-Riparti da `E4046` in `translation/days/shared.txt`. Gli ID
+- ID completati in ordine di file: `E4046`, `E4047`, `E4052`, `E5047`,
+  `E5048`, `E5049`, `E5050`, `E6000`, `E6002`, `E6003`, `E6004`,
+  `E6005`, `E8000`, `E8001`, `E8002`, `E8003`, `E8004`, `E8005`,
+  `E8006`, `E8007`, `E8009`, `E8010`, `E8011`, `E8012`, `E8013`,
+  `E8015`, `E8016`, `E8017`, `E8018`, `E8019`, `E8020`, `E8021`,
+  `E8022`, `E8023`, `E8024`, `E8025`.
+- Completate 88 righe con testo, di cui 4 sottotitoli, e 10 riferimenti
+  di sola voce. Verificati ID, ordine, opzioni e pause. Lint senza errori
+  o avvisi e 93 pagine in anteprima senza sforamenti.
+- La build ha impaginato 2185 righe senza rifiuti. La rilettura dal BIN ha
+  confermato i quattro sottotitoli di `E4052` e l'identità del bytecode di
+  `E4052` ed `E6004` con l'originale. PPF e xdelta riproducono l'immagine
+  byte per byte dal dump verificato. SHA-1
+  `73f29bccdc4b358fa19f09ccb3c9d4ac345b6a7f`.
+- In PCSX-ReARMed r26 con BIOS HLE, verificati `E8004` e tutti i sottotitoli
+  di `E4052`, selezionando ciascuno in uno stato di prova. Il menu
+  `E6004.11` è stato verificato in anteprima. Le due diramazioni restano
+  da provare in gioco.
+- Suite Python: 1809 passati, 256 saltati. Ruff è passato.
+
+## Prossimo lotto · Dialoghi condivisi da E8027
+
+Riparti da `E8027` in `translation/days/shared.txt`. Gli ID
 `E3171`–`E3180` del giorno 31 restano da tradurre.

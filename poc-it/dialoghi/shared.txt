@@ -128,3 +128,137 @@ E4042.0	(voice only)
 E4042.1	(voice only)
 E4042.2	(voice only)
 E4042.3	(voice only)
+
+E4046.0	(voice only)
+
+E4047.0	(voice only)
+
+E4052.0	(voice only)
+E4052.1	(voice only)
+E4052.2	(voice only)	Oggi, in una scuola materna di Toyohashi, nella prefettura di Aichi, // la capra dell'asilo ha mangiato tutta l'enorme scorta di carta igienica.
+E4052.3	(voice only)	Da gennaio spopolano gli aquiloni di plastica. // In tutto il paese si moltiplicano gli incidenti per i fili impigliati nei cavi elettrici.
+E4052.4	(voice only)	Oggi, nel quartiere Koto di Tokyo, ha aperto il primo minimarket del Giappone.
+E4052.5	(voice only)	Che cosa avrà in serbo il destino?
+E4052.6	(voice only)
+E4052.7	(voice only)
+
+E5047.0	(voice only)
+
+E5048.0	(voice only)
+
+E5049.0	(voice only)
+
+E5050.0	(voice only)
+
+E6000.0	Boku	Congratulazioni, signorina strana.
+E6000.1	Saori	......
+E6000.2	Boku	Non sei contenta?
+E6000.3	Saori	Non so... sai com'è.
+E6000.4	Boku	Chissà perché?
+E6000.5	Saori	Proprio non ci riesco.
+E6000.6	Boku	Però adesso diventerai famosa in un attimo, no?
+E6000.7	Saori	Ah ah... Scemo. Hai mai sentito parlare dell'ibis crestato? // Finalmente ho trovato un posto dove vivono i lupi e non posso dirlo a nessuno.
+E6000.8	Boku	...Eh?
+E6000.9	Saori	Però perché mai si sarà avvicinato per dell'acqua e zucchero? // C'è chi ha scritto che gli piace il sale...
+E6000.10	Saori	Hai fatto qualcosa vicino alla macchina fotografica?
+E6000.11	Boku	......
+
+E6002.0	Boku	Senti, non è venuta fuori una foto strana?
+E6002.1	Saori	Quant'è grande il cielo...
+
+E6003.0	Saori	Nella tenda c'è un sacco di roba interessante. Vai a dare un'occhiata...
+
+E6004.0	Boku	Ciao.
+E6004.1	Saori	Shirabe-chan mi ha detto che hai incontrato un serpente...
+E6004.2	Boku	......
+E6004.3	Saori	Le nuvole cominciano a prendere le forme dell'autunno...
+E6004.4	Boku	Eh? E il serpente...
+E6004.5	Saori	Una nuvola triste, tutta sola...
+E6004.6	Boku	...Senti, Ragazza Lupo...
+E6004.7	Saori	Hai avuto paura?
+E6004.8	Boku	Eh?
+E6004.9	Saori	Hai incontrato un serpente e sei scappato, vero?
+E6004.10	Boku	......
+E6004.11	[SEL]	Sono scappato | Non mi ha fatto paura
+E6004.12	Saori	Ah ah ah...
+E6004.13	Boku	Hai qualcosa da ridire? Mi fai rimanere male...
+E6004.14	Saori	...Eheh, scusa. // Però, sai, uno che ha un po' paura...
+E6004.15	Saori	Smack!
+E6004.16	Saori	...è più affascinante.
+E6004.17	Boku	Allora non ridere di me.
+E6004.18	Boku	Hic!
+E6004.19	Saori	Proprio quelli che di fronte alla natura non hanno paura di niente // vanno a costruire città nuove senza un briciolo di calore umano, come lavate col detersivo... // Insomma, è una questione di equilibrio...
+E6004.20	Boku	Adesso parli di paesi stranieri?
+E6004.21	Boku	Hic!
+E6004.22	Saori	No.
+E6004.23	Saori	Parlo di qui intorno.
+E6004.24	Boku	...Le tette?
+E6004.25	Boku	Hic!
+E6004.26	Saori	...Non proprio. // Ah, già... Ho dato un bacio a un bambino delle elementari, ora mi toccherà sposarlo.
+E6004.27	Boku	......
+E6004.28	Saori	Ecco perché mi sento una nuvola triste, tutta sola...
+E6004.29	Saori	Buh!
+E6004.30	Boku	Aaah, che spavento!
+E6004.31	Saori	Eheh, adesso come va?
+E6004.32	Boku	Eh? Ha funzionato.
+E6004.33	Saori	Oh, davvero?
+E6004.34	Boku	...Sì.
+E6004.35	Saori	Doveva essere un serpente minuscolo, eh?
+E6004.36	Boku	Ma va'...
+E6004.37	Saori	Lungo 5 centimetri, più o meno.
+E6004.38	Boku	Quello è un lombrico.
+E6004.39	Saori	Allora era un lombrico.
+E6004.40	Boku	Uffa, Ragazza Lupo...
+
+E6005.0	Saori	Ecco, Boku, le tue foto sono pronte.
+E6005.1	Saori	Ecco, Boku, le tue foto sono pronte.
+E6005.2	Narratore	Fu allora che mi chiesi // se quello strano, misterioso fantasma // non si potesse attirare in qualche modo fino alla macchina fotografica di Saori.
+E6005.3	Narratore	Sì... lo sapevo // qual era il cibo preferito di quello strano fantasma...
+
+E8000.0	(unlabelled)	In piena estate, la stufa è fredda al tatto.
+
+E8001.0	(unlabelled)	Qui sono appesi un calendario, gli avvisi della scuola e il menu della mensa.
+
+E8002.0	(unlabelled)	Una lavatrice... e del detersivo in polvere che profuma di fiori.
+
+E8003.0	(unlabelled)	C'è un cestino con patate e cipolline.
+
+E8004.0	(unlabelled)	Una credenza col vetro ondulato... Le ciotole del riso e della zuppa sono tutte in fila.
+
+E8005.0	(unlabelled)	Uno specchio che luccica... Controlliamo bene se ci sono carie!
+
+E8006.0	(unlabelled)	Fa bella mostra di sé una pianta in vaso.
+
+E8007.0	(unlabelled)	In un vaso grande sono sistemati dei rami secchi.
+
+E8009.0	(unlabelled)	Un berretto da baseball bianco. Di chi sarà?
+
+E8010.0	(unlabelled)	Dalla toeletta della zia viene uno strano odore di cipria.
+
+E8011.0	(unlabelled)	Sull'altare di famiglia sono stati offerti un po' di riso e dei dolcetti.
+
+E8012.0	(unlabelled)	Ci sono i libri di terza elementare e qualche fumetto.
+
+E8013.0	(unlabelled)	Ho trovato un compito appallottolato. C'è scritto "Sorano Shirabe".
+
+E8015.0	(unlabelled)	Accanto al capanno ci sono cataste di legna spaccata.
+
+E8016.0	(unlabelled)	Dai barili viene un odore acidulo di verdure in salamoia.
+
+E8017.0	(unlabelled)	Un secchio grandissimo. Chissà se serve allo zio per lavorare?
+
+E8018.0	(unlabelled)	Sembra che qui si impasti l'argilla.
+
+E8019.0	(unlabelled)	Su una bombola del gas c'è scritto "Combustibili Fujiyama".
+
+E8020.0	(unlabelled)	Un secchio grande con su scritto "Smalto segreto"...
+
+E8021.0	(unlabelled)	Ci sono due panini ammuffiti della mensa.
+
+E8022.0	(unlabelled)	Ho trovato una carta Rider dell'Uomo Ragno! Ma è fradicia e cade a pezzi.
+
+E8023.0	(unlabelled)	Qui c'è un sandalo solo.
+
+E8024.0	(unlabelled)	Ho trovato un compito appallottolato.
+
+E8025.0	(unlabelled)	Qui c'è un martello senza testa.
