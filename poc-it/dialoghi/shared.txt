@@ -527,3 +527,138 @@ E1604.0	Zio	Grazie per la cena.
 E1604.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
 E1604.2	Zia	Ecco, Boku, questo è per te.
 E1604.3	Boku	Ah, la foto è pronta. Grazie, zia.
+
+E1707.0	Narratore	Sul cartello... // "Per la vostra sicurezza, iniziate la salita entro le 11 del mattino." // ...c'era scritto proprio così.
+
+E1761.0	(voice only)
+E1761.1	Narratore	All'improvviso era comparso uno strano marchingegno...
+
+E1762.0	Boku	Chissà cos'è?
+
+E1763.0	Narratore	Lì c'era un pollo morto, appeso.
+
+E1706.0	Narratore	Il libro era scritto in caratteri strani. Non riuscivo a leggere niente.
+E1706.1	Boku	È un po' strano... ana-ana-bobon...
+E1706.2	Narratore	Come prima, il libro era scritto in caratteri bizzarri e impossibili da decifrare.
+E1706.3	Boku	Sì, è proprio ana-ana-bobon...
+E1706.4	Narratore	Per inciso, questa parola non significa proprio niente.
+
+E1750.0	Guts	Eh eh eh eh, finalmente entra in scena la mia arma segreta! // Se vuoi sfidarla, scegli un incontro contro il Re nel sumo degli insetti!
+
+E1751.0	Guts	Boku-chan, adesso sei uno di noi sul serio.
+
+E1754.0	Guts	Ma dai! Com'è possibile che abbia perso?!
+E1754.1	Fat	Mi sa che a barare non si combina niente...
+E1754.2	Quattrocchi	Però, Gacchan, Boku è diventato fortissimo!
+E1754.3	Guts	Sì, è vero...
+E1754.4	Guts	Vieni con me un attimo. Ti faccio vedere una cosa bella.
+E1754.5	Guts	Boku-chan, guarda qua! Prova a premere il tasto Cerchio qui!
+E1754.6	Boku	Eh? Che succede?
+E1754.7	Guts	Eh eh... benvenuto nella scorciatoia segreta che conosciamo solo noi!
+E1754.8	Boku	Segreta?
+E1754.9	Fat	Sì! Di qui arrivi in un attimo allo Stagno del Dio Drago o al monte Teppen.
+E1754.10	Guts	Dai, prova a premere il tasto.
+E1754.11	Boku	Eh? Ma dove siamo...
+
+E1805.0	Boku	Ziaaa, ziaaa! // Mi sa che le campanelle sono appassite.
+E1805.1	Zia	Ah, hai ragione... Sarà finito il loro tempo. // Adesso mi sa che ci daranno un sacco di semi belli sani. // Boku... grazie per tutto il lavoro che hai fatto.
+
+E1861.0	Donna	Ehi, bel lavoro.
+E1861.1	Boku	Ma tu chi sei?
+E1861.2	Donna	Presentati prima tu, Ragazzo Numero Uno.
+E1861.3	Boku	Io sono Boku.
+E1861.4	Donna	Eh? "Io sono io"? Allora da oggi ti chiamo Boku.
+E1861.5	Boku	Appunto, è quello che ho detto.
+E1861.6	Donna	Che bambino strano.
+E1861.7	Boku	Da che pulpito.
+E1861.8	Donna	Vedi, questo apparecchio ha un sensore qui...
+E1861.9	Boku	Non ti ho ancora chiesto niente!
+E1861.10	Donna	Ma stavi per farlo, no?
+E1861.11	Boku	Allora non te lo chiedo.
+E1861.12	Donna	Ti mollo uno schiaffo.
+E1861.13	Boku	Non farlo.
+E1861.14	Donna	Questo sensore rileva tutto quello che passa di qui, // e allora parte il flash e scatta la macchina.
+E1861.15	(voice only)
+E1861.16	Boku	A che cosa fai le foto?
+E1861.17	Donna	Ai lupi.
+E1861.18	Boku	Eh?
+E1861.19	Donna	Al lupo giapponese... Be', tanto non saprai neanche cos'è.
+E1861.20	Boku	Sei tu la Ragazza Lupo?
+E1861.21	Donna	Eh?
+E1861.22	Boku	E ti chiamano anche la Signora del Bagno...
+E1861.23	Donna	Gah ah ah... Ma tu chi diavolo sei?
+E1861.24	Boku	Un essere umano.
+E1861.25	Donna	Uffa, queste battute da mocciosi mi spiazzano.
+E1861.26	Donna	Sono Saori. Studio all'università a Sendai. Faccio scienze naturali...
+E1861.27	Boku	Io sono Boku! Vado alle elementari in città, e il mio maestro è Nakajima-sensei!
+E1861.28	Saori	E questa che roba è?
+E1861.29	Saori	E qui c'è un microfono. Quando capta un rumore, parte la registrazione.
+E1861.30	(voice only)	Ehi, bel lavoro.
+E1861.31	(voice only)	Ma tu chi sei?
+E1861.32	(voice only)	Presentati prima tu, Ragazzo Numero Uno.
+E1861.33	Saori	Ecco, così.
+E1861.34	Saori	Domani vieni alla mia tenda. // Ho un sacco di libri interessanti.
+
+E1850.0	Quattrocchi	Ehi, dicono che il campione di yo-yo sia arrivato fin qui, al paese vicino!
+E1850.1	Fat	Il campione? Ah, parli di me.
+
+E1909.0	(voice only)
+
+E1960.0	Saori	Che vuoi?
+E1960.1	Boku	Signorina, mi avevi detto di venire alla tua tenda.
+E1960.2	Saori	Nella tenda ci sono libri di tutti i tipi e roba interessante. Guarda pure.
+E1960.3	Saori	Però non guardare nello zaino. // Sono cose da signorina.
+E1960.4	Boku	Chi è la signorina?
+E1960.5	Boku	Che storie raccontano i libri nella tenda?
+E1960.6	Saori	Mmm, libri di scienze naturali, dotti, difficili e inquietanti... // Libri di ideologia, tutti amore, pace e vita su Marte... // E poi libri sul mio caro Lupo-kun, e via dicendo...
+E1960.7	Boku	C'era un quadro con dei bei fiori. Chi l'ha dipinto?
+E1960.8	Saori	Io.
+E1960.9	Saori	Boku! Ti piace qui?
+E1960.10	Boku	Sì.
+E1960.11	Saori	Allora torna a trovarmi.
+
+E1961.0	Narratore	Nella tenda c'erano moltissimi libri e fotografie, // e quadri di fiori, erbe e alberi dai tratti delicati...
+
+E1962.0	Boku	Che storie raccontano i libri nella tenda?
+E1962.1	Saori	Mmm, libri di scienze naturali, dotti, difficili e inquietanti... // Libri di ideologia, tutti amore, pace e vita su Marte... // E poi libri sul mio caro Lupo-kun, e via dicendo...
+E1962.2	Boku	C'era un quadro con dei bei fiori. Chi l'ha dipinto?
+E1962.3	Saori	Io.
+E1962.4	Saori	Boku! Ti piace qui?
+E1962.5	Boku	Sì.
+E1962.6	Saori	Allora torna a trovarmi.
+
+E1970.0	(voice only)
+E1970.1	(voice only)
+E1970.2	(voice only)
+E1970.3	(voice only)
+E1970.4	(voice only)
+
+E1907.0	(unlabelled)	Hai trovato il mazzetto di petardi!
+
+E1908.0	(unlabelled)	Hai usato i petardi.
+E1908.1	(voice only)
+
+E1951.0	Guts	Il mese scorso a scuola... // Il maestro ha radunato solo le femmine per fare non so cosa. // Nel frattempo noi maschi giocavamo a palla prigioniera.
+
+E1952.0	Fat	Sai quei gelati che sotto il coperchio ti dicono se hai vinto? // Una volta ho vinto tre volte di fila.
+
+E1953.0	Quattrocchi	Le cronache di Narnia... Che storia hai letto per prima?
+
+E2005.0	Boku	Mi è caduta l'acqua e zucchero.
+E2005.1	Boku	Ti piacciono le cose dolci?
+E2005.2	(voice only)
+
+E2003.0	Zio	Boku, sei già andato a trovare la Ragazza Lupo?
+E2003.1	Boku	Sì, ci sono andato. Mi ha dato una foto.
+E2003.2	Shirabe	Una foto di che?
+E2003.3	Boku	Eh? Di me.
+E2003.4	Shirabe	Ma guarda... Come siete in confidenza, voi due!
+E2003.5	Zio	Allora, buon appetito!
+E2003.6	Shirabe, Moe, Boku, Zia	Buon appetito!
+
+E2050.0	Quattrocchi	La signorina accampata allo Stagno del Dio Drago è proprio un tipo interessante. // Anch'io da grande vorrei essere lirico come lei...
+E2050.1	Fat	Che vuol dire? Il lirico è buono da mangiare?
+
+E2107.0	Narratore	"L'autunno è già qui. Affrettati a tornare a casa tua..." // Così sembrava dirmi lo sciame di libellule...
+
+E2161.0	Boku	Chissà se così verrà qui, quello strano fantasma...

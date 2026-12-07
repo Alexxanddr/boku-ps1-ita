@@ -562,6 +562,7 @@ def marked(*marks: str) -> dict[str, int]:
     ("shape", "speaker", "prefix", "suffix", "problem"),
     [
         ("labelled", "Uncle", "Uncle「", "」", False),
+        ("labelled", "Donna", "Donna「", "」", False),
         ("labelled", "(unlabelled)", "「", "」", False),
         ("labelled", "Unlce", "Unlce「", "」", True),
         ("bare", "Uncle", "「", "」", False),

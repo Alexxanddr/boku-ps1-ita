@@ -489,7 +489,27 @@
   e gli altri eventi con testo sono stati verificati in anteprima.
 - Suite Python: 1809 passati, 256 saltati. Ruff è passato.
 
-## Prossimo lotto · Dialoghi condivisi da E1707
+## 7 dicembre 2026 · Lotto 28, dialoghi condivisi
 
-Riparti da `E1707` in `translation/days/shared.txt`. Gli ID
+- ID completati in ordine di file: `E1707`, `E1761`, `E1762`, `E1763`,
+  `E1706`, `E1750`, `E1751`, `E1754`, `E1805`, `E1861`, `E1850`,
+  `E1909`, `E1960`, `E1961`, `E1962`, `E1970`, `E1907`, `E1908`,
+  `E1951`, `E1952`, `E1953`, `E2005`, `E2003`, `E2050`, `E2107`,
+  `E2161`.
+- Completate 99 righe con testo, di cui 3 sottotitoli, e 10 riferimenti
+  di sola voce. Verificati ID, ordine e pause. Lint senza errori o avvisi
+  e 115 pagine in anteprima senza sforamenti.
+- Il renderer accetta l'etichetta italiana `Donna`; il caso è coperto
+  dal test di impaginazione delle etichette. Verificata dal BIN
+  l'identità del bytecode di `E1861` ed `E1960` con l'originale.
+- La build ha impaginato 2463 righe senza rifiuti. PPF e xdelta riproducono
+  l'immagine byte per byte dal dump verificato. SHA-1
+  `57e40e9e268dbc78a16bbd2af1a5841222fbf533`.
+- In PCSX-ReARMed r26 con BIOS HLE, sul giorno 18, verificate le
+  etichette e l'impaginazione di `E1861.0`, `E1861.4`, `E1861.28` e
+  i tre sottotitoli di `E1861.30–32`.
+
+## Prossimo lotto · Dialoghi condivisi da E6001
+
+Riparti da `E6001` in `translation/days/shared.txt`. Gli ID
 `E3171`–`E3180` del giorno 31 restano da tradurre.
