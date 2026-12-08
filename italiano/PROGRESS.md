@@ -582,7 +582,7 @@
 
 ## 8 dicembre 2026 · Lotto 33, testi di sistema completati
 
-- Completate tutte le 314 righe di `poc-it/dialoghi/arrays.txt`.
+- Completate tutte le 314 righe di `italiano/dialoghi/arrays.txt`.
   Verificati ID, ordine, glifi espliciti, segnaposto, opzioni e pause.
   La build ha inserito 281 righe di sistema. Le 33 segnalazioni del lint
   riguardano righe tradotte senza un percorso di visualizzazione nella

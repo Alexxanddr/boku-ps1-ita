@@ -2,7 +2,7 @@
 set -euo pipefail
 
 if [[ $# != 1 ]]; then
-    printf 'Uso: bash crea-poc-it.sh /percorso/al/disco.cue (oppure .bin, .img, .chd)\n' >&2
+    printf 'Uso: bash crea-italiano.sh /percorso/al/disco.cue (oppure .bin, .img, .chd)\n' >&2
     exit 2
 fi
 
@@ -24,7 +24,7 @@ fi
 "$python" -m boku import "$dump"
 "$python" -m boku extract
 "$python" tools/vwf/build_prototype.py --edits-only --out build/vwf-it --italian --armips "$armips" \
-    --clip-subs poc-it/sottotitoli/clips.txt --movie-cues poc-it/sottotitoli/movies.txt
-"$python" -m boku build --vwf build/vwf-it/edits.json --translation poc-it/dialoghi \
-    --textures poc-it/diario --name italiano-demo --out build/italiano-demo
-printf '\nApri nell’emulatore: %s/build/italiano-demo/image.cue\n' "$PWD"
+    --clip-subs italiano/sottotitoli/clips.txt --movie-cues italiano/sottotitoli/movies.txt
+"$python" -m boku build --vwf build/vwf-it/edits.json --translation italiano/dialoghi \
+    --textures italiano/diario --name italiano --out build/italiano
+printf '\nApri nell’emulatore: %s/build/italiano/image.cue\n' "$PWD"

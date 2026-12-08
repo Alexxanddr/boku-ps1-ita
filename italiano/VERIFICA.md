@@ -4,7 +4,7 @@ Esegui i comandi dalla radice del clone. Servono un dump del tuo disco
 giapponese SCPS-10088, Python 3.12 o successivo, `armips` e `xdelta3`. Per
 partire da un CHD serve anche `chdman`. Per la suite Python usa `uv`.
 
-La PoC è stata verificata con `armips` al commit
+La build italiana è stata verificata con `armips` al commit
 `62adab4ef30da765f5cf22a451eb08a59c54dc8b`. Il
 [riferimento tecnico upstream](../research/tooling-setup.md#reproducing-it-on-a-fresh-mac)
 riporta i comandi CMake per compilarlo. Su macOS Homebrew installa `xdelta3`
@@ -14,13 +14,13 @@ con `brew install xdelta`.
 
 ```bash
 export BOKU_PYTHON=python3.12
-bash crea-poc-it.sh "/percorso/al/tuo/disco.cue"
+bash crea-italiano.sh "/percorso/al/tuo/disco.cue"
 ```
 
 Se `armips` non è nel `PATH`, imposta `BOKU_ARMIPS` sul percorso assoluto
 dell'eseguibile. Lo script accetta CUE, BIN, IMG e CHD. Importa e verifica il
 dump, estrae i dati in `disc/`, prepara i glifi italiani in `build/vwf-it/` e
-costruisce `build/italiano-demo/image.cue` con l'immagine associata.
+costruisce `build/italiano/image.cue` con l'immagine associata.
 La build include i [sottotitoli dei clip vocali](sottotitoli/clips.txt)
 e quelli [dei filmati](sottotitoli/movies.txt), disegnati in riproduzione.
 
@@ -28,8 +28,8 @@ e quelli [dei filmati](sottotitoli/movies.txt), disegnati in riproduzione.
 
 ```bash
 "$BOKU_PYTHON" -m boku lint --cells build/vwf-it/edits.json --no-additive \
-  --movies poc-it/sottotitoli/movies.txt poc-it/dialoghi
-"$BOKU_PYTHON" tools/vwf/mockup.py poc-it/dialoghi --events E0171 E0112 \
+  --movies italiano/sottotitoli/movies.txt italiano/dialoghi
+"$BOKU_PYTHON" tools/vwf/mockup.py italiano/dialoghi --events E0171 E0112 \
   --edits build/vwf-it/edits.json --out work/mockup-it
 ```
 
@@ -38,12 +38,12 @@ ID, i caratteri, le larghezze, le pagine e il numero di opzioni. Controlla a
 vista l'ordine delle opzioni, le pause e l'impaginazione nell'anteprima. La
 build segnala anche le pagine del diario che non rientrano nello spazio.
 
-Per le verifiche di gioco, apri `build/italiano-demo/image.cue` in Beetle PSX.
+Per le verifiche di gioco, apri `build/italiano/image.cue` in Beetle PSX.
 Per una prova automatizzata usa il runner esistente con il tuo core libretro e
 la directory del tuo BIOS.
 
 ```bash
-"$BOKU_PYTHON" tools/libretro/run_core.py build/italiano-demo/image.cue \
+"$BOKU_PYTHON" tools/libretro/run_core.py build/italiano/image.cue \
   --core "/percorso/al/core-mednafen_psx" --system "/percorso/al/bios" \
   --work work/beetle-it --frames 5850 \
   --press-file tools/libretro/boot-to-dialogue.press --shot 5850:arrivo
@@ -56,7 +56,7 @@ Annota nel file di avanzamento quali scene e risposte hai effettivamente visto.
 ## Generare e riapplicare le patch
 
 ```bash
-"$BOKU_PYTHON" -m boku patch --italian --modified build/italiano-demo/image.img \
+"$BOKU_PYTHON" -m boku patch --italian --modified build/italiano/image.img \
   --out build/italiano-patch
 
 (
@@ -65,7 +65,7 @@ Annota nel file di avanzamento quali scene e risposte hai effettivamente visto.
   for formato in ppf xdelta; do
     "$BOKU_PYTHON" -m boku apply-patch disc/image.img \
       build/italiano-patch/*."$formato" --out "$verifica_it/$formato.img"
-    cmp build/italiano-demo/image.img "$verifica_it/$formato.img"
+    cmp build/italiano/image.img "$verifica_it/$formato.img"
   done
 )
 ```
@@ -89,5 +89,5 @@ La suite include test upstream che richiedono risorse locali, come build
 inglesi, emulatori, salvataggi o un'installazione di `armips` nel percorso
 previsto dagli strumenti originali (`~/Dev/dist/armips/build/armips`).
 `pytest -rs` mostra il motivo dei test
-saltati. Esegui anche i controlli manuali della PoC descritti qui e registra in
+saltati. Esegui anche i controlli manuali della build italiana descritti qui e registra in
 [PROGRESS.md](PROGRESS.md) l'esito e le configurazioni effettivamente provate.

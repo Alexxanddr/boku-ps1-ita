@@ -3,17 +3,17 @@
 ## Riprendere un lotto
 
 1. Quando l'utente scrive «prossimo lotto», leggi
-   [PROGRESS.md](poc-it/PROGRESS.md). Riparti dalla scena indicata e punta a
+   [PROGRESS.md](italiano/PROGRESS.md). Riparti dalla scena indicata e punta a
    80–100 righe, rispettando i confini delle scene. Se il resto del giorno
    rientra in un lotto, chiudilo nello stesso passaggio.
 2. Leggi solo le righe inglesi pertinenti in `translation/days/`, il contesto
-   della scena e le voci utili in [GLOSSARY.md](poc-it/GLOSSARY.md). Consulta il
+   della scena e le voci utili in [GLOSSARY.md](italiano/GLOSSARY.md). Consulta il
    giapponese in `disc/script/` per risolvere ambiguità, battute, giochi di
    parole o dubbi di registro.
 3. Scrivi in italiano naturale, secondo il personaggio e la situazione. Salva i
-   dialoghi in `poc-it/dialoghi/` e le pagine del diario in `poc-it/diario/`.
+   dialoghi in `italiano/dialoghi/` e le pagine del diario in `italiano/diario/`.
    Conserva ID, ordine delle opzioni, diramazioni e pause ` // `.
-4. Esegui i controlli in [VERIFICA.md](poc-it/VERIFICA.md). Prova in emulatore i
+4. Esegui i controlli in [VERIFICA.md](italiano/VERIFICA.md). Prova in emulatore i
    passaggi nuovi o delicati quando possibile. Registra nel file di avanzamento
    gli ID completati, i controlli eseguiti, i dubbi aperti e la prossima scena.
 5. A fine lotto verifica i file che entrano nel commit, poi fai commit e push

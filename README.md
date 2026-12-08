@@ -15,7 +15,7 @@ illustrato, scritte grafiche e sottotitoli per i filmati e i clip vocali.
    indicato per l'immagine in uscita, così il CUE del pacchetto può aprirla.
 4. Verifica lo SHA-1 dell'immagine patchata e apri il CUE nell'emulatore.
 
-Per compilare dai sorgenti, segui la [guida a build e test](poc-it/VERIFICA.md).
+Per compilare dai sorgenti, segui la [guida a build e test](italiano/VERIFICA.md).
 
 ## Come riconoscere la versione
 
@@ -33,7 +33,7 @@ I due formati di patch producono la stessa immagine.
 
 Le build italiane sono state provate con Beetle PSX e PCSX-ReARMed. Sulla
 build 1.0.0 sono stati ricontrollati campioni dei sottotitoli in PCSX-ReARMed
-r26. Il [file di avanzamento](poc-it/PROGRESS.md) elenca le verifiche per lotto.
+r26. Il [file di avanzamento](italiano/PROGRESS.md) elenca le verifiche per lotto.
 
 ## A chi si rivolge
 
@@ -49,8 +49,8 @@ parole e dubbi sul registro. Si lavora per scene e si verifica ogni lotto con gl
 strumenti del repository.
 
 Per contribuire, parti dalle [istruzioni di lavoro](AGENTS.md). Il
-[glossario](poc-it/GLOSSARY.md) raccoglie le scelte terminologiche e il
-[file di avanzamento](poc-it/PROGRESS.md) documenta i lotti e il collaudo.
+[glossario](italiano/GLOSSARY.md) raccoglie le scelte terminologiche e il
+[file di avanzamento](italiano/PROGRESS.md) documenta i lotti e il collaudo.
 
 ## Progetti collegati e crediti
 
