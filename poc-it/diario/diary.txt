@@ -39,3 +39,56 @@ nikki@NIKKI_069	Cof, cof. Ho preso un raffreddore d'estate. La zia ha appoggiato
 nikki@NIKKI_070	È nato il mio fratellino. Sono contento. Però le vacanze estive sono quasi finite. Sono contento. Sono triste.
 nikki@NIKKI_071	Shirabe era sparita per cercare i girasoli. Erano un regalo per me. Shirabe, grazie, grazie.
 nikki@NIKKI_100	Sono state delle vacanze estive stupende, tutte di niente di niente.
+nikki@NIKKI_002	Gli insetti sono veloci. Io sono lento. Ho solo 2 gambe. Loro ne hanno un sacco. Ho perso.
+nikki@NIKKI_003	Sono andato a pescare per la prima volta. Un pesce che abbocca pure a un'esca finta è un pochino più goloso di me.
+nikki@NIKKI_007	Ho preso un pesce grosso grosso. Dalla sorpresa mi sono fatto un pochino di pipì addosso.
+nikki@NIKKI_008	Ho dato un colpetto all'alveare con la canna e l'ho buttato giù. Le api si sono spaventate. Anch'io.
+nikki@NIKKI_010	Finalmente ho preso un cervo volante. È nero ed è proprio forte. È il mio insetto numero uno!
+nikki@NIKKI_011	In cima alla collina ho fatto volare l'aquilone dello zio. È stata dura, ma è salito in alto, nel cielo azzurro.
+nikki@NIKKI_012	Sulla collina degli aquiloni, una stella cadente di giorno. Era un satellite, amico pure degli UFO. Dietro il cielo azzurro c'è tutto l'universo.
+nikki@NIKKI_013	La mosca speciale che mi ha dato lo zio. Con questa, il grosso yamame dello Stagno dello Zio è mio. Tutto quanto, tutto mio.
+nikki@NIKKI_016	La mia campanella è sbocciata. Che bella! Però a mezzogiorno appassisce. Le manca il nutrimento?
+nikki@NIKKI_021	Quella cosa misteriosa era un osso dell'orecchio di una balena! Dai, raccontami storie del mare lontano lontano.
+nikki@NIKKI_024	Il mio primo lavoro è fare il capitano delle campanelle. Spero che sboccino tanti, tanti bei fiori.
+nikki@NIKKI_025	Ho scoperto in segreto una base segreta! C'era pure un'anguria mangiata a metà. Chiii sarà il colpevole?
+nikki@NIKKI_026	Uff, puff, che fatica lavorare! Ho aiutato lo zio nel campo. Come sono bravo!
+nikki@NIKKI_027	Crac crac, il ghiaccio tritato. Se ci versi un sacco di sciroppo di fragola e di melone, ti viene la lingua del colore di un alieno.
+nikki@NIKKI_028	Com'è veloce a scappare il ladro d'angurie. La prossima volta di sicuro non me lo lascio scappare. Credo.
+nikki@NIKKI_029	Ho finito per fare amicizia con un ladro... La vita è fatta così.
+nikki@NIKKI_033	Una trappola per scarabei rinoceronte! Un sacco d'acqua e zucchero! Chissà se adesso verranno tanti insetti?
+nikki@NIKKI_035	Tutti, tutti, ciao. Tutti, tutti, fate del vostro meglio. Tutti, tutti, vi voglio bene.
+nikki@NIKKI_036	Buio, buio, in fondo al pozzo. Paura, paura, verrà fuori un fantasma. Verranno fuori tante, tante cose spaventose.
+nikki@NIKKI_037	Nello stagno brillava uno yamame grosso e tutto viscido. Scommetto che mi guardava.
+nikki@NIKKI_040	Uno scarabeo rinoceronte che non rispetta le regole. È enorme e pesante, chi lo tiene a bada? Fa certe mosse che si fanno notare!
+nikki@NIKKI_041	Finalmente il ponte di tronchi è finito. È cominciato un grande balzo per l'umanità.
+nikki@NIKKI_042	La campanella è appassita. Chissà se aveva fame.
+nikki@NIKKI_048	Addio, campanella. Sboccia da qualche parte anche l'anno prossimo, va bene? Di sicuro. Promesso.
+nikki@NIKKI_068	Gira, gira, mi gira la testa. Gira, gira. I fiori, il cielo, che giri tutto!
+nikki@NIKKI_072	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_073	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_074	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_075	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_076	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_077	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_078	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_079	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_080	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_081	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_082	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_083	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_084	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_085	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_086	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_087	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_088	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_089	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_090	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_091	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_092	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_093	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_094	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_095	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_096	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_097	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_098	Oggi è stata una giornata stupenda, tutta di niente di niente.
+nikki@NIKKI_099	Oggi è stata una giornata stupenda, tutta di niente di niente.

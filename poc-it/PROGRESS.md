@@ -562,7 +562,25 @@
   entrambe le pagine di `E3171.0`, `E3171.1` ed `E3180.0`.
 - Suite Python: 1810 passati, 256 saltati. Ruff è passato.
 
-## Prossima fase · Diario illustrato
+## 8 dicembre 2026 · Lotto 32, diario illustrato completato
 
-Riparti da `NIKKI_002` in `translation/textures/diary.txt`. Sono pronte
-40 pagine su 93. Le 53 mancanti corrispondono a 26 testi distinti.
+- Completate le 53 pagine mancanti, per 26 testi distinti. ID:
+  `NIKKI_002–003`, `NIKKI_007–008`, `NIKKI_010–013`, `NIKKI_016`,
+  `NIKKI_021`, `NIKKI_024–029`, `NIKKI_033`, `NIKKI_035–037`,
+  `NIKKI_040–042`, `NIKKI_048`, `NIKKI_068`, `NIKKI_072–099`.
+- Generati i PNG di tutte le 93 pagine e controllate a vista le 53
+  nuove impaginazioni. Nessuno sforamento o glifo mancante.
+- La rilettura dal BIN ha confermato tutte le pagine e le modifiche
+  circoscritte al pannello del testo, con illustrazioni e riquadri
+  della data preservati. La build ha accettato anche tutte le 2702
+  righe di dialogo. PPF e xdelta riproducono l'immagine byte per byte
+  dal dump verificato. SHA-1 `a75a9ca279198ee20dd988e2bd8ceb77169293c4`.
+- In PCSX-ReARMed r26 con BIOS HLE, sfogliate e controllate a vista
+  `NIKKI_002`, `NIKKI_012`, `NIKKI_072` e `NIKKI_099` da uno
+  stato di prova con quattro pagine nello storico.
+- Suite Python: 1810 passati, 256 saltati. Ruff è passato.
+
+## Prossima fase · Testi di sistema
+
+Riparti da `translation/days/arrays.txt`. La base inglese contiene
+314 righe per menu, comandi e altri testi di sistema.
