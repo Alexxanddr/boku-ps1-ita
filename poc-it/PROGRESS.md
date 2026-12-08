@@ -634,7 +634,27 @@
   percorso `E4025` e la prova diretta nel modo 7 si sono fermati
   prima dell'incontro.
 
-## Prossima fase · Sottotitoli
+## 8 dicembre 2026 · Lotto 36, sottotitoli completati
 
-Restano i sottotitoli di `translation/clips.txt` (46 clip) e
-`translation/movies.txt` (43 segmenti).
+- Tradotte 89 righe tra [clip vocali](sottotitoli/clips.txt) (46) e
+  [filmati](sottotitoli/movies.txt) (43). Conservati gli ID, i tempi,
+  le interruzioni di pagina dei clip e le opzioni dei filmati.
+  Tutti i sottotitoli dei filmati rientrano nei 17 caratteri al secondo.
+- La build italiana carica i due file dal nuovo percorso. Il confronto
+  con il dump ha confermato che le 26 risorse audio e video in `/__STR/`
+  coincidono byte per byte.
+- In PCSX-ReARMed r26 con BIOS HLE, verificati i 43 sottotitoli
+  campionando un fotogramma interno a ogni intervallo su `M27`,
+  `M28`, `M60`, `M120` e `M260`. Per `XCH.41–45`, verificati
+  i tempi di tutte le 31 pagine nel modo 16. Le altre 41 voci
+  `XCH` hanno passato i controlli di compilazione e impaginazione.
+- Lint senza errori, con le 33 segnalazioni già registrate. Ruff
+  è passato. Suite Python con 1811 test passati e 256 saltati.
+- PPF e xdelta riproducono il BIN byte per byte dal dump verificato.
+  SHA-1 `1a1ca56a61172388e00fd80bf0a4a9395032de74`.
+
+## Prossima fase · Collaudo finale
+
+Restano il collaudo dei clip vocali non ancora provati in emulatore,
+la prova di `sumo@move` del lotto 35 e la preparazione della patch per
+la distribuzione.

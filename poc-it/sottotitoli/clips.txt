@@ -1,0 +1,46 @@
+XCH.34	Narratore	E così finì il primo giorno di quelle vacanze estive.
+XCH.41	Narratore	Alla fine, le due sorelle si trasferirono in città, // fecero due matrimoni da favola e misero su famiglia. // Ora la figlia maggiore di Moe fa la terza media... // sì, ha già l'età che aveva sua madre allora.	5.3 12.4 17.0 21.3
+XCH.42	Narratore	Dopo l'università lavorai per circa sette anni in una casa editrice d'arte, // poi, per uno strano caso, poco prima dei trent'anni, // seguii le orme di mio zio e diventai ceramista. // Oggi mi affidano persino tutta la preparazione dell'argilla, // eppure ogni tanto al tornio mi gira ancora la testa.	7.0 10.1 16.2 20.7 26.4
+XCH.43	Narratore	Da quell'estate sono già passati venticinque anni. // Oggi lavoro per un grande produttore di elettronica. // Scrivo soprattutto programmi di controllo e progetti per apparati di comunicazione. // Divisori bianchi e moquette grigia. // Il chiarore freddo dei neon, accesi giorno e notte. // In un ufficio grigio, con le scadenze addosso, // a volte mi tornano in mente // il sole a picco, il sudore che mi colava sul collo, // le corse per campi e colline... // quei giorni di quell'estate.	8.3 12.0 18.2 21.5 25.9 29.4 31.6 35.9 38.2 41.7
+XCH.44	Narratore	Questo era tutto ciò che ricordavo di quell'estate. // Poi ho avuto successo come romanziere. // Oggi vivo in un albergo a New York, con vista sul ponte di Brooklyn, // in cerca delle parole con cui chiudere questa storia della mia infanzia. // A proposito, per festeggiare l'arrivo del 2001 // pare che anche Shirabe e Moe verranno dal Giappone, dopo tanto tempo. // Addio, ventesimo secolo.	9.5 12.8 17.5 25.0 29.1 35.1 38.8
+XCH.45	Narratore	Una quindicina d'anni dopo quell'estate, // nella valle di Tsukiyono fu costruita un'enorme diga per vari usi. // Là dove sorgeva la casa di mio zio, // con le piogge l'acqua è profonda 200 metri. // Di quei giorni non rimane più nulla.	5.3 12.2 15.0 18.1 24.2
+XCH.00	Guts	Ti sfido io per primo.
+XCH.01	Guts	Ah, non ne ho uno. Mi sostituisce qualcuno?
+XCH.02	Guts	Mi sa che non ce l'ha nessuno.
+XCH.03	Guts	Finalmente è il suo momento!
+XCH.04	Guts	Forza, vai!
+XCH.05	Guts	Sì, sì, sì, sì!
+XCH.06	Guts	Dai, forza!
+XCH.07	Guts	Eh eh, visto?
+XCH.08	Guts	Evvai! Ho vinto!
+XCH.09	Guts	Eh eh, certo che ho vinto.
+XCH.10	Guts	Uffa, ho perso.
+XCH.11	Guts	Accidenti, che rabbia!
+XCH.12	Guts	Allora facciamo a cambio con quello.
+XCH.13	Fat	Il primo a sfidarti è il sottoscritto!
+XCH.14	Fat	Non ce l'ho. Cambiamo.
+XCH.15	Fat	Dacci dentro!
+XCH.16	Fat	Eh eh, va bene, va benissimo!
+XCH.17	Fat	Oh, oh, oh, oh!
+XCH.18	Fat	Ah ah ah... Ce l'ho fatta!
+XCH.19	Fat	Un gioco da ragazzi.
+XCH.20	Fat	Eh? Com'è successo?
+XCH.21	Fat	Tsk, ho perso.
+XCH.22	Fat	Va bene, facciamo a cambio.
+XCH.23	Quattrocchi	A quanto pare, comincio io.
+XCH.24	Quattrocchi	Scusa, non ne ho uno.
+XCH.25	Quattrocchi	Dai, forza!
+XCH.26	Quattrocchi	Evviva! Forse ce la faccio!
+XCH.27	Quattrocchi	Oh no, sto per perdere.
+XCH.28	Quattrocchi	Eh? Ho vinto?
+XCH.29	Quattrocchi	Pare che abbia vinto io.
+XCH.30	Quattrocchi	Uffa... Ho perso.
+XCH.31	Quattrocchi	Ah, vorrei diventare più forte.
+XCH.32	Quattrocchi	Oh, grazie. Allora lo scambiamo con quello.
+XCH.33	(unlabelled)	Evviva! Ce l'ho fatta!
+XCH.35	Guts	Bene, adesso tocca a me.
+XCH.36	Guts	Allora che ne dici di questo?
+XCH.37	Fat	Bene, tocca al sottoscritto.
+XCH.38	Fat	E va bene. Che ne dici di questo?
+XCH.39	Quattrocchi	Ora tocca a me, eh?
+XCH.40	Quattrocchi	Allora, va bene questo?

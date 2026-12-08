@@ -23,7 +23,8 @@ fi
 
 "$python" -m boku import "$dump"
 "$python" -m boku extract
-"$python" tools/vwf/build_prototype.py --edits-only --out build/vwf-it --italian --armips "$armips"
+"$python" tools/vwf/build_prototype.py --edits-only --out build/vwf-it --italian --armips "$armips" \
+    --clip-subs poc-it/sottotitoli/clips.txt --movie-cues poc-it/sottotitoli/movies.txt
 "$python" -m boku build --vwf build/vwf-it/edits.json --translation poc-it/dialoghi \
     --textures poc-it/diario --name italiano-demo --out build/italiano-demo
 printf '\nApri nell’emulatore: %s/build/italiano-demo/image.cue\n' "$PWD"

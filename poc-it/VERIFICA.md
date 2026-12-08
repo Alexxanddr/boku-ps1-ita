@@ -21,11 +21,14 @@ Se `armips` non è nel `PATH`, imposta `BOKU_ARMIPS` sul percorso assoluto
 dell'eseguibile. Lo script accetta CUE, BIN, IMG e CHD. Importa e verifica il
 dump, estrae i dati in `disc/`, prepara i glifi italiani in `build/vwf-it/` e
 costruisce `build/italiano-demo/image.cue` con l'immagine associata.
+La build include i [sottotitoli dei clip vocali](sottotitoli/clips.txt)
+e quelli [dei filmati](sottotitoli/movies.txt), disegnati in riproduzione.
 
 ## Controllare testo e impaginazione
 
 ```bash
-"$BOKU_PYTHON" -m boku lint --cells build/vwf-it/edits.json --no-additive poc-it/dialoghi
+"$BOKU_PYTHON" -m boku lint --cells build/vwf-it/edits.json --no-additive \
+  --movies poc-it/sottotitoli/movies.txt poc-it/dialoghi
 "$BOKU_PYTHON" tools/vwf/mockup.py poc-it/dialoghi --events E0171 E0112 \
   --edits build/vwf-it/edits.json --out work/mockup-it
 ```

@@ -1,0 +1,43 @@
+M27	619	660	Mi sa che è agli sgoccioli.
+M27	1050	1104	『Quel giorno faceva un caldo tremendo.』
+M27	1105	1213	『Faceva un caldo come se tutti i meccanismi | della vita sulla Terra si fossero ingarbugliati,
+M27	1214	1288	e un dio smarrito, chissà dove,
+M27	1289	1324	stesse sciogliendo tutto
+M27	1325	1402	e, con l'innocenza di un bambino, | disegnasse il mondo che sognava...
+M27	1403	1460	...era un caldo strano, che dava le vertigini.』
+M27	1461	1592	『Era il primo agosto dell'anno | in cui nacque mio fratello,
+M27	1593	1625	e avevo appena compiuto nove anni.
+M27	1626	1670	Da quel giorno alla fine delle vacanze,
+M27	1671	1738	per aiutare mia madre, | all'ultimo mese di gravidanza,
+M27	1739	1816	mi avrebbero affidato a mio zio, | che viveva in un paese del Kanto settentrionale.』
+M27	2080	2151	『In quel momento i nuvoloni | crescevano al sole forte di agosto,
+M27	2152	2217	bianchi e splendenti. A vederli mi sentii felice,
+M27	2218	2292	e mi sporsi appena dal finestrino, | quel tanto da non spaventare papà.』
+M27	2436	2510	Chissà che ricordi mi lascerà quest'estate...	caption
+M27	2545	2631	『Quando mi lasciai andare sul sedile | e feci un piccolo respiro profondo,
+M27	2632	2735	ebbi una strana sensazione, come se in testa | si accendessero e spegnessero puntini di luce.』
+M28	961	1043	『Non dimenticherò mai, proprio mai, | quel che successe quell'estate.』
+M60	133	218	『In quel momento mi chiesi se da quella finestra | avessi già visto lo stesso spettacolo...
+M60	219	300	...un pensiero in qualche modo bizzarro.』
+M120	21	90	『Volava in un cielo così azzurro e terso | che a guardarlo mi girava la testa,
+M120	91	152	tutto preso dalla sua missione | e avvolto dalla solitudine...』
+M260	79	150	『Era un sogno, chissà perché, tanto tanto triste.』
+M260	166	234	『In quel sogno, il sibilo gelido | del vento d'inverno mi sembrava
+M260	235	285	proprio l'ululato solitario | di quel lupo giapponese...』
+M260	294	347	『Era un sogno tanto, tanto triste.』
+M27	3034	3258	Tutti i fiori che sbocciano | in questo grande prato,	panel
+M27	3259	3393	te li regalerò tutti, uno per uno,	panel
+M27	3394	3570	in un mazzo con un nastro rosso.	panel
+M27	3604	3708	Tutte le stelle che sbocciano | in questo grande cielo notturno,	panel
+M27	3717	3783	tutte, una per una,	panel
+M27	3799	4030	te le regalerò in un vetro | che brilla come l'arcobaleno.	panel
+M28	1044	1158	Anche i fiori che sbocciano | in questo grande prato,	panel
+M28	1159	1284	te li regalerò tutti, uno per uno,	panel
+M28	1285	1445	in un mazzo con un nastro rosso.	panel
+M28	1525	1629	E anche le stelle che sbocciano | in questo grande cielo notturno,	panel
+M28	1630	1752	te le regalerò tutte, una per una,	panel
+M28	1753	1925	in un vetro che brilla come l'arcobaleno.	panel
+M28	2299	2388	Tutto quel che c'è in questo grande mondo	panel
+M28	2389	2513	te lo regalerò, ogni singola cosa.	panel
+M28	2514	2680	Perciò scrivimi una lettera.	panel
+M28	2703	2800	Scrivimi una lettera.	panel
