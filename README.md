@@ -1,20 +1,21 @@
 # Boku no Natsuyasumi · Patch italiana
 
-Prototipo italiano per il disco giapponese di *Boku no Natsuyasumi* su PlayStation
-(SCPS-10088). Comprende le 85 righe di dialogo del giorno 1, inclusa la scelta
-«Sì / No», e la prima pagina del diario, `NIKKI_001`. Gli eventi condivisi
-tra più giorni sono in lavorazione.
+Traduzione italiana di *Boku no Natsuyasumi* per il disco giapponese PlayStation
+SCPS-10088. La versione 1.0.0 include dialoghi, testi di sistema, diario
+illustrato, scritte grafiche e sottotitoli per i filmati e i clip vocali.
 
 ## Come ottenere e applicare la patch
 
-Parti da un dump del tuo disco SCPS-10088. Per compilare la PoC usa la
-[guida a build e test](poc-it/VERIFICA.md), che descrive anche come generare la
-PPF e la xdelta e verificarle sul dump. Le patch e gli hash vengono scritti in
-`build/italiano-patch/`.
+1. Scarica `boku-ps1-ita-v1.0.0.zip` dalla pagina [Release](../../releases).
+2. Prepara un dump BIN o IMG del tuo disco SCPS-10088, con una traccia
+   `MODE2/2352`. Se parti da un CHD, estrai prima il BIN con `chdman`.
+   Verifica lo SHA-1 del dump con la tabella qui sotto.
+3. Applica la patch xdelta con `xdelta3` oppure la PPF con uno strumento
+   compatibile. Segui le istruzioni nel `README.txt` incluso e usa il nome
+   indicato per l'immagine in uscita, così il CUE del pacchetto può aprirla.
+4. Verifica lo SHA-1 dell'immagine patchata e apri il CUE nell'emulatore.
 
-Se hai già una patch, applicala al BIN originale a settori da 2352 byte. Per un
-dump in formato CHD, estrai prima il BIN con `chdman`. Controlla l'hash del
-risultato, poi apri nell'emulatore un CUE che punti all'immagine patchata.
+Per compilare dai sorgenti, segui la [guida a build e test](poc-it/VERIFICA.md).
 
 ## Come riconoscere la versione
 
@@ -24,15 +25,15 @@ I due formati di patch producono la stessa immagine.
 
 | versione | SHA-1 del dump originale | SHA-1 dell'immagine patchata |
 |---|---|---|
+| Patch italiana 1.0.0 | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` | `7a6e8ad333716b87e3a50d236647dfe536be044d` |
 | PoC italiana | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` | `f800ae8de8db00423cc48ac40b3b89ba8bb4af2b` |
 | Dialoghi del giorno 1 | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` | `c59989bec2a9aa4e4a86f20ca36af43517e31602` |
 
 ## Dove è stata provata
 
-Il dialogo d'arrivo e la prima pagina del diario sono stati verificati con
-Beetle PSX. Le presentazioni e la scena del futon sono state provate con
-PCSX-ReARMed. Le verifiche per scena sono nel
-[file di avanzamento](poc-it/PROGRESS.md).
+Le build italiane sono state provate con Beetle PSX e PCSX-ReARMed. Sulla
+build 1.0.0 sono stati ricontrollati campioni dei sottotitoli in PCSX-ReARMed
+r26. Il [file di avanzamento](poc-it/PROGRESS.md) elenca le verifiche per lotto.
 
 ## A chi si rivolge
 
@@ -49,7 +50,7 @@ strumenti del repository.
 
 Per contribuire, parti dalle [istruzioni di lavoro](AGENTS.md). Il
 [glossario](poc-it/GLOSSARY.md) raccoglie le scelte terminologiche e il
-[file di avanzamento](poc-it/PROGRESS.md) indica il prossimo lotto.
+[file di avanzamento](poc-it/PROGRESS.md) documenta i lotti e il collaudo.
 
 ## Progetti collegati e crediti
 
