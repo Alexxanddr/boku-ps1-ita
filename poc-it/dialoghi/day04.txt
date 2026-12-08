@@ -112,8 +112,8 @@ E0404.2	Zio	Uff, che caldo anche stasera.
 E0404.3	Zia	Allora vi preparo del ghiaccio tritato?
 E0404.4	Zia	Che sciroppo ci vuoi sopra?
 E0404.5	Boku	Mmm, vediamo...
-E0404.6	[SEL]	Melone | Fragola | Limone | Mizore
-E0404.7	[SEL]	Melone | Fragola | Limone | Mizore | Speciale arcobaleno
+E0404.6	[SEL]	Melone | Fragola | Limone | Zucchero
+E0404.7	[SEL]	Melone | Fragola | Limone | Zucchero | Speciale arcobaleno
 E0404.8	Zia	Bene, lo preparo subito.
 
 E0406.0	Boku	Uah, che meraviglia!

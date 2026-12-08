@@ -653,8 +653,64 @@
 - PPF e xdelta riproducono il BIN byte per byte dal dump verificato.
   SHA-1 `1a1ca56a61172388e00fd80bf0a4a9395032de74`.
 
-## Prossima fase · Collaudo finale
+## 8 dicembre 2026 · Collaudo finale dei sottotitoli e del banner
 
-Restano il collaudo dei clip vocali non ancora provati in emulatore,
-la prova di `sumo@move` del lotto 35 e la preparazione della patch per
-la distribuzione.
+- In PCSX-ReARMed r26 con BIOS HLE, sul BIN SHA-1
+  `1a1ca56a61172388e00fd80bf0a4a9395032de74`, verificati tutti i 41
+  clip vocali rimasti. Per `XCH.00–33` e `XCH.35–40`, raggiunto
+  `E4025` il giorno 10 da `sumo-maxed-cage`. Richiamato il lettore
+  XA per ID nel modo 7. Per `XCH.34`, impostati il giorno 1 e la
+  coda del modo 14. Controllati l'audio, il testo nella banda e la
+  chiusura del sottotitolo dopo la fine del clip. In una partita
+  giocata con i comandi normali sono comparsi anche `XCH.25`,
+  `XCH.27` e `XCH.30`.
+- Verificato `sumo@move.0` dopo una partita completata con i comandi
+  normali. Dallo stato finale, provate anche le altre 21 varianti.
+  I pixel visibili corrispondono alle texture della build nei colori
+  a 5 bit. In `sumo@move.20` l'intestazione è assente come previsto.
+  Verificato il ritorno in `A18` senza sottotitoli a schermo.
+- Catture, log e script di prova sono in `work/collaudo-italiano/`.
+
+## 8 dicembre 2026 · Controverifica delle traduzioni
+
+Il foglio di controllo comprende 130 segnalazioni per 128 ID distinti.
+Le doppie segnalazioni riguardano `E0305.2` e `E0305.4`.
+
+| Gruppo | ID segnalati distinti | ID modificati |
+| --- | ---: | ---: |
+| Dialoghi | 72 | 55 |
+| Sistema | 6 | 6 |
+| Diario | 14 | 5 |
+| Grafiche | 19 | 6 |
+| Sottotitoli | 17 | 2 |
+
+Aggiornati anche 36 ID collegati, fra cui le quattro descrizioni
+`hhon@5328` e le 27 ripetizioni `NIKKI_073–099`.
+Conservati ordine delle opzioni, pause delle battute e tempi dei sottotitoli.
+
+- Le texture giapponesi confermano i passaggi segnalati come possibili
+  aggiunte in `NIKKI_038`, `061` e `066`. Per `052` e `055`
+  la grafia infantile riprende `E1912.3–4`. La figura di `tzkan@7`
+  conferma il riferimento di `E0710.23` e `.38`.
+- Verificati i nomi di `exe@8003D2E0.0/.1/.7/.9` nel glossario
+  e nella [collezione dell’Università di Kagawa](https://www.kagawa-u.ac.jp/museum/collection/digital/butterfly/).
+- Le trascrizioni automatiche su estratti mirati confermano le letture di
+  `M27@619`, `M27@1050` e `M28@2514`. Per il nome proprio in
+  `E0305.0/.4` resta la lettura documentata nelle note di ascolto
+  di `translation/days/day03.txt`. Un nuovo passaggio sui due estratti XA
+  ha confermato la discordanza della trascrizione automatica.
+- Build locale in `build/controcheck-it-finale/`. Lint a zero errori,
+  33 avvisi per voci irraggiungibili. Anteprime di nove scene e 118
+  pagine senza sforamenti. Suite Python con 1.811 test superati e
+  256 saltati. Ruff e controllo del diff superati.
+- In PCSX-ReARMed verificati quattro sottotitoli consecutivi di
+  `M27@1050–1289` e tutte le dieci pagine di `XCH.43` sulla build
+  finale. Catture in `work/controcheck-it/finale/`.
+
+## 8 dicembre 2026 · Patch 1.0.0
+
+Le patch PPF e xdelta, applicate al dump originale con SHA-1
+`5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa`, riproducono byte per byte
+l'immagine revisionata con SHA-1 `7a6e8ad333716b87e3a50d236647dfe536be044d`.
+Il pacchetto della release comprende entrambe le patch, il CUE, il manifesto,
+le istruzioni e le licenze.

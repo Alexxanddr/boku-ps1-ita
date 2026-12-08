@@ -48,7 +48,7 @@ E0650.7	Fat	Sta' zitto!
 E0650.8	Guts	Lo chiamiamo Fat. Andate d'accordo, eh?
 E0650.9	Boku	Che vuol dire?
 E0650.10	Fat	Sai, una ragazza straniera era venuta a dare una mano in una fattoria a Sagi-no-sato. // Ha guardato il sottoscritto con gli occhi sognanti, tutti lucidi, e ha detto:
-E0650.11	Guts, Fat, Quattrocchi	Ohhh! Fat!
+E0650.11	Guts, Fat, Quattrocchi	Ohhh! Fat! (Grasso!)
 E0650.12	(voice only)
 E0650.13	Boku	Allora, che vuol dire?
 E0650.14	Guts	E lui è Quattrocchi. È sveglio, ma sveeeglio.
@@ -90,9 +90,9 @@ E0607.0	Boku	Uaaah...
 E0607.1	Narratore	Si stava così tranquilli sulla collina che il panorama invitava meno a un bel respiro // che a un gran sbadiglio.
 E0607.2	Boku	Uaaah...
 
-E0608.0	Boku	Quest'albero tutto crepe, il mio gata-pon, è una quercia seghettata?
+E0608.0	Boku	Quest'albero tutto crepe, tutto gata-pon... è una quercia seghettata?
 
-E0609.0	Boku	Quest'albero tutto crepe, il mio gata-pon, è una quercia seghettata?
+E0609.0	Boku	Quest'albero tutto crepe, tutto gata-pon... è una quercia seghettata?
 
 E0612.0	Zio	Ah, che faticaccia. // Oggi lo zio ha fatto la guardia al campo di angurie tutto il giorno. // Sono lieto di annunciare che le perdite di oggi ammontano a zero.
 E0612.1	Zio	Oggi fare la guardia mi ha sfinito... // Ma figurati se in una giornata così si fanno vedere i ladri di angurie...
@@ -102,7 +102,7 @@ E0604.0	Zio	Grazie per la cena.
 E0604.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
 E0604.2	Boku	Zio, cosa mangiano gli scarabei rinoceronte?
 E0604.3	Zio	Mmm, vediamo. Direi che gli piace tutto quello che è dolce.
-E0604.4	Boku	Tutto quello che è dolce? Anche le caramelle?
+E0604.4	Boku	Le cose dolci? Gli piacciono anche i dolcetti?
 E0604.5	Zia	Ah ah ah, per quanto gli piacciano i dolci, // i bignè e le cialde per loro sarebbero sprecati, no? // Per esempio, un po' d'acqua e zucchero, o il succo che resta dopo aver mangiato l'anguria... // Li spalmavamo sulle querce seghettate e sugli spini di Giuda e andavamo a vedere al mattino o alla sera.
 E0604.6	Boku	Mmm, acqua e zucchero... // Senti, com'è fatta una quercia seghettata?
 E0604.7	Zio	È un albero grande e grosso, con dei crepacci sulla corteccia, // perciò secondo me lo riconosci appena lo vedi.

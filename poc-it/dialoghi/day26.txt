@@ -37,7 +37,7 @@ E2613.0	Zio	ZzZzz......
 
 E2630.0	Moe	Ehi, a proposito, sei mai entrato nel rifugio antiaereo sulla riva dello Stagno del Dio Drago? // È già mezzo crollato, quindi non entrarci. // È pericolosissimo.
 E2630.1	Moe	Onee-chan è una fifona. Io lì dentro non ci metto piede.
-E2630.2	Moe	Uffa, ieri sera stavo studiando per gli esami... // come dire, mi sono addormentata di brutto e ho conciato il libro da buttar via.
+E2630.2	Moe	Uffa, ieri sera stavo studiando per gli esami... // e, come dire, mi sono addormentata di brutto. Ho sgualcito tutto il libro.
 E2630.3	Boku	Come hai fatto?
 E2630.4	Moe	La bava.
 E2630.5	Moe	Se all'inizio del trimestre i voti sono buoni, // magari studio ancora un po', con calma.
@@ -85,5 +85,5 @@ E2640.3	Shirabe	Chissà se dal monte Teppen si vede il fumo del forno?
 E2641.0	Boku	Sempre e solo giornate di sole, eh?
 E2641.1	Shirabe	Già, che strano. Oggi doveva piovere.
 E2641.2	Shirabe	Forse non ci ha preso perché era un sandalo e non un geta?
-E2641.3	Shirabe	Con tutta quella pioggia oggi... spero che le formichine non siano annegate.
+E2641.3	Shirabe	E se oggi piove? Le formichine mica annegheranno?
 E2641.4	Shirabe	Quando nuota a stile libero, Shirabe non riesce a tirare il fiato...

@@ -1,6 +1,6 @@
 # Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
 E2160.0	Boku	Ma a leggere tutti quei libri non ti rovini gli occhi?
-E2160.1	Saori	Meglio che rovinarsi il cervello!
+E2160.1	Saori	Sempre meglio che essere scemi!
 
 E2101.0	Shirabe	Ehi, lo sai?
 E2101.1	Zia	Mh? Che c'è?
@@ -76,7 +76,7 @@ E2106.2	Zia	Mm-mm... sei più grande di quanto sembri.
 E2106.3	Boku	Ma sai, zia, // anche quando ho visto un bel tramonto dietro le montagne, // o quando ho preso una farfalla con dei disegni strani, // il cuore mi è battuto un po' forte, come dire... // Mi si è stretto qualcosa in fondo al petto...
 E2106.4	Boku	...Sto male?
 E2106.5	Zia	Ah ah ah... Boku, vedi...
-E2106.6	Zia	...Le persone sono così sbadate // che ogni tanto si dimenticano dov'è il loro cuore... // Così, quando vedi un bel tramonto dietro i monti lontani, // o prendi una farfalla di un colore stranissimo, // il cuore ti trema piano piano...
+E2106.6	Zia	...Noi esseri umani siamo così maldestri // che a volte non sappiamo più neanche dove abbiamo il cuore... // Così, quando vedi un bel tramonto dietro i monti lontani, // o prendi una farfalla di un colore stranissimo, // il cuore ti trema piano piano...
 E2106.7	Zia	e ti dice "Sono qui, dentro di te!"
 E2106.8	Boku	Allora è una cosa importantissima.
 E2106.9	Zia	Mm-mm... se lo perdessi potresti perfino morire.

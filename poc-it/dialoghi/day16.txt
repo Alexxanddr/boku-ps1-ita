@@ -13,7 +13,7 @@ E1612.1	Zio	Toh, la nostra Nora muggisce a quest'ora... // Che le prende?
 E1612.2	Boku	Nora è il nome della mucca?
 E1612.3	Zio	Proprio così.
 E1612.4	Boku	Perché Nora?
-E1612.5	Zio	Era una "nora", una randagia. Per questo la chiamiamo Nora. // Però è strano... Sarà passato un lupo?
+E1612.5	Zio	Era una randagia. "Nora" vuol dire proprio questo, e il nome le è rimasto. // Però è strano... Sarà passato un lupo?
 E1612.6	Zio	Un giorno ci siamo trovati Nora davanti al cancello. // Non abbiamo mai saputo di chi fosse, // e così è rimasta con noi.
 
 E1610.0	Zio	Boku, l'altalena speciale dello zio... // L'hai già provata?
@@ -31,7 +31,7 @@ E1630.5	Moe	Questo è un segreto.
 E1632.0	Boku	Come va oggi?
 E1632.1	Moe	Be', chi lo sa? Eh eh... // Però mi sembra che il suono venga fuori un po' meglio di prima. // Perché, sai...
 E1632.2	Boku	Perché?
-E1632.3	Moe	Perché l'aria intorno a me, anche solo un pochino... // Mi sembra che luccichi quando suono.
+E1632.3	Moe	Perché quando suono mi sembra... // che perfino l'aria intorno a me brilli un po'.
 E1632.4	Boku	Che vuol dire?
 E1632.5	Moe	Chissà... // Una specie di campagna di lusso, direi.
 E1632.6	Boku	Secondo me no.

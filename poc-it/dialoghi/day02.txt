@@ -4,10 +4,10 @@ E0202.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
 E0202.2	Zia	Senti, Boku, ti piacciono i fiori?
 E0202.3	[SEL]	Sì | No
 E0202.4	Zia	Mmm, capisco. Allora...
-E0202.5	Zio	Boku, ti nomino capitano addetto ad annaffiare le campanelle!
+E0202.5	Zio	Boku, ti nomino addetto ad annaffiare le campanelle!
 E0202.6	(voice only)
 E0202.7	Zia	Esci in giardino e gira a sinistra. Proprio accanto alla casa // c'è un graticcio con le campanelle. Annaffiale tutti i giorni. // Vedrai quanti bei fiori sbocceranno fra poco.
-E0202.8	Narratore	E così diventai capitano delle campanelle.
+E0202.8	Narratore	E così toccò a me badare alle campanelle.
 
 E0220.0	Zia	Che bel cielo sereno! // È proprio un piacere fare il bucato in piena estate, eh?
 E0220.1	Boku	Mmm.
@@ -18,14 +18,14 @@ E0220.5	Boku	Dici?
 E0220.6	Zia	Però devi proprio diventare... // un marito che sa dare una mano alla moglie.
 E0220.7	Zia	Eh eh... Che tristezza sarebbe passare tutta la vita senza capirlo.
 E0220.8	Zia	A proposito, mi pare che qui ci sia qualcuno... // che deve ancora fare quello che ha promesso stamattina...
-E0220.9	Zia	Ah, Boku... se fai il capitano delle campanelle tutti i giorni senza dimenticartene, // prima che finiscano le vacanze e torni a casa, la zia ti farà un regalo!
+E0220.9	Zia	Ah, Boku... se ti ricordi di annaffiare le campanelle tutti i giorni, // prima che finiscano le vacanze e torni a casa, la zia ti farà un regalo!
 
 E0210.0	Zio	Ciao.
 E0210.1	Zio	Boku! Questo è il laboratorio dello zio. // Che te ne pare? Un bel posticino, eh? // Si chiama Fornace di Tsukiyono, come il posto in cui siamo. // Qui impasto l'argilla e la lavoro al tornio.
 E0210.2	Zio	Quello grande, più avanti verso il torrente, è un forno a salita. // Per cuocere la ceramica dobbiamo tenere acceso il fuoco un giorno e una notte.
 E0210.3	Boku	Eh? Allora magari lo accendi mentre sono qui?
 E0210.4	Zio	Mmm, a dire il vero d'estate il forno fa un caldo tremendo e non ne ho molta voglia, // ma per fine agosto si sarà accumulata un bel po' di roba da cuocere. // Mi sa che allora dovrò accenderlo.
-E0210.5	Boku	Io ho quasi voglia di vederlo.
+E0210.5	Boku	Non vedo l'ora di vederlo!
 E0210.6	Zio	Anch'io non vedo l'ora, se non fosse per il caldo.
 E0210.7	Zio	Oh, sei ancora qui? // Accanto alla veranda c'è il cancello sul retro. // Da lì puoi attraversare il ponte e andare su per i monti. // I bambini dovrebbero andare a giocare all'aria aperta. // Di notte sui monti è pericoloso, perciò il cancello è aperto solo di giorno.
 

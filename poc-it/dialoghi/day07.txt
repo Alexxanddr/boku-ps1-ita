@@ -18,7 +18,7 @@ E0720.5	Zia	Certo. Tutte le donne lo sanno.
 
 E0740.0	Shirabe	Chissà che corona porta una formica regina.
 E0740.1	Boku	Lo sai cos'è la cacca d'usignolo?
-E0740.2	Shirabe	Certo che lo so. // Si dice di uno che va sempre in giro appiccicato a qualcun altro, no? // Shirabe sa tutto, dopotutto.
+E0740.2	Shirabe	Certo che lo so. // È come la cacca dei pesci rossi: si dice di chi sta sempre appiccicato a qualcuno, no? // Shirabe sa tutto, dopotutto.
 E0740.3	Shirabe	Chissà che vestito porta una formica regina.
 
 E0710.0	Boku	Senti, zio.
@@ -149,5 +149,5 @@ E0704.2	Zia	Ecco, Boku, questa è per te.
 E0704.3	Boku	Oh, è pronta la foto. Grazie, zia.
 
 E0741.0	Shirabe	Ma è un pesce enorme.
-E0741.1	Shirabe	...Oh, è solo la TV.
+E0741.1	Boku	...Oh, è solo la TV.
 E0741.2	Shirabe	Da grande vorrei abitare in una casa dove si possa tenere un pesce così nella vasca da bagno.

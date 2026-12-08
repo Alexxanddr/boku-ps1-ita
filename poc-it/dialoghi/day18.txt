@@ -53,8 +53,8 @@ E1830.6	Moe	Lasciami stare...
 E1831.0	Moe	Non ho più voglia di fare niente... // Chissà se a forza di non mangiare finirò per morire...
 E1831.1	Moe	Quanto sono stupida.
 
-E1840.0	Shirabe	Oggi mi sa che pioverà sangue. Una vera ame di sangue.
-E1840.1	Boku	Ame di sangue? Una caramella di sangue?
+E1840.0	Shirabe	Oggi mi sa che pioveranno gocce di sangue.
+E1840.1	Boku	Delle gocce? Come le caramelle al limone, ma al sangue?
 E1840.2	Shirabe	Sì, ho un brutto presentimento.
 E1840.3	Shirabe	A qualcuno capiterà una disgrazia grossa grossa!
 

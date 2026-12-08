@@ -53,7 +53,7 @@ E2432.11	Moe	Quando finisco la scuola, torno di sicuro.
 E2432.12	Boku	Di sicuro?
 E2432.13	Moe	Sì!
 E2432.14	(voice only)
-E2432.15	Moe	Stasera Onee-chan fa il venditore di tofu.
+E2432.15	Moe	Stasera Onee-chan fa la venditrice di tofu.
 E2432.16	Boku	Senti, ho trovato una cosa strana in fondo alla grotta.
 E2432.17	Moe	Eh? Che sarà? // Allora portamela domani pomeriggio in camera.
 E2432.18	Moe	Sai, dopo aver letto quella vecchia lettera... // e se i miei problemi fossero proprio piccini? // Ecco, mi è venuto da pensare così, e adesso mi gira tutto in testa...

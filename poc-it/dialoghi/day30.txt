@@ -57,7 +57,7 @@ E3034.2	Moe	Ma guarda te... fa stare tutti in pensiero. Che stupida.
 E3050.0	Narratore	Il giorno prima che tornassi a casa, alla base segreta sotto l'autostrada non c'era nessuno... // Naturalmente mi sentii solo, // ma i bambini sanno bene quanto possono essere crudeli gli altri bambini, // così mi convinsi che sono cose che capitano...
 E3050.1	Narratore	Eppure quel vento fresco che soffiava sullo stagno mi faceva sentire che della mia breve estate tra quelle colline // restava ormai ben poco... // Sono cose che capitano... così pensavo, eppure // chissà perché mi si stringeva il cuore...
 
-E3001.0	Zio	Fare colazione così, tutti insieme, Boku... // domani sarà l'ultima volta, eh?
+E3001.0	Zio	Fare colazione così, con te, Boku... // Domani sarà l'ultima volta, eh?
 E3001.1	Boku	Sì, è vero. // Non vedo l'ora di vedere il bebè...
 E3001.2	Zia	Quando torni a casa, salutami Yuzuki. // Pare che domani tuo papà arrivi in mattinata, // perciò, se hai ancora qualcosa da fare qui, // finisci tutto entro oggi.
 E3001.3	Boku	Sììì!
@@ -81,7 +81,7 @@ E3014.2	Boku	A pensarci... dopo colazione ho trovato un nastro rosso sulla veran
 E3014.3	Zio	Sarà di Shirabe?
 E3014.4	Boku	Mi sa di sì.
 E3014.5	Zio	......
-E3014.6	Zio	Non è il tipo da fare una sciocchezza, quindi di sicuro sta bene, però...
+E3014.6	Zio	Non è il tipo da fare sciocchezze. Penso che stia bene, però...
 
 E3033.0	Moe	Ma dove si sarà cacciata? // Ehi, hai visto Shirabe? Pare che se ne sia andata chissà dove. // È sempre la solita, fa stare tutti in pensiero!
 E3033.1	Moe	Appena la trovo le do uno schiaffone. Ma guarda...
@@ -96,9 +96,9 @@ E3042.2	Shirabe	Eh? Chi sarebbe sparito?
 E3042.3	Boku	Tu. Tap-pet-ta.
 E3042.4	Shirabe	Che vorresti dire?
 E3042.5	Boku	Comunque, perché non torni a casa?
-E3042.6	Shirabe	No! Ho una cosa da fare qui. // Piuttosto, hai visto il mio fiocco per terra vicino a casa? // L'ho perso stamattina... lo tengo fermo con un elastico.
+E3042.6	Shirabe	No! Ho una cosa da fare qui. // Piuttosto, hai visto il mio nastro per terra vicino a casa? // L'ho perso stamattina... Ho i capelli legati con un elastico.
 E3042.7	Boku	...Sono tutti preoccupati.
-E3042.8	Shirabe	Che insistenza... Pensaci tu! Sei il mio servo, il mio servo-Boku, no?
+E3042.8	Shirabe	Quanto insisti! Pensaci tu, sei il mio servo-Boku, no?
 E3042.9	Boku	...Che vorresti dire?
 E3042.10	Shirabe	Smettila di scocciarmi! Bleah!
 E3042.11	Boku	Bleah a te!

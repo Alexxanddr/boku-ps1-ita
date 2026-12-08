@@ -2,7 +2,7 @@ mzkan@0.name	Macaone muschiato
 mzkan@0.family	Famiglia dei papilionidi
 mzkan@0.size	Apertura: 100-120 mm
 mzkan@0.food	Ama il nettare di eleagni, cardi giapponesi e azalee
-mzkan@0.body	Soffre il freddo e ha una dieta limitata, perciò in alcune regioni è rara. Vola piano e rasoterra ai bordi delle strade e nei prati. Le ali del maschio hanno riflessi di seta. Una volta catturato, emana un profumo che gli è valso il nome. I bruchi si nutrono di aristolochia e tendono a divorarsi fra loro.
+mzkan@0.body	Soffre il freddo e ha una dieta limitata, perciò in alcune regioni è rara. Vola piano e rasoterra ai bordi delle strade e nei prati. Le ali del maschio hanno riflessi di seta. Se lo catturi, sparge squame profumate di muschio. È questo profumo che gli è valso il nome. I bruchi si nutrono di aristolochia e tendono a divorarsi fra loro.
 mzkan@1.name	Macaone Mikado
 mzkan@1.family	Famiglia dei papilionidi
 mzkan@1.size	Apertura: 70 mm
@@ -16,7 +16,7 @@ mzkan@2.body	Ha una dote insolita: quando spicca il volo, sfrega le ali e fa fru
 mzkan@3.name	Grande imperatore viola
 mzkan@3.family	Famiglia dei ninfalidi
 mzkan@3.size	Apertura: 100-120 mm
-mzkan@3.food	Cime dei boschi misti e linfa di querce seghettate e altre piante
+mzkan@3.food	Linfa delle querce dei boschi misti, come la konara e la quercia seghettata
 mzkan@3.body	È una splendida farfalla, simbolo del Giappone. Come dice il nome, il maschio ha il dorso delle ali di un viola bluastro brillante. Vola alto sopra gli alberi ed è difficile prenderlo al volo. Ama la linfa: una delle poche occasioni per catturarlo è quando si posa su un tronco per nutrirsi.
 mzkan@4.name	Licena di Loomis
 mzkan@4.family	Famiglia dei licenidi
@@ -37,7 +37,7 @@ mzkan@7.name	Libellula antica
 mzkan@7.family	Famiglia delle libellule antiche
 mzkan@7.size	Corpo circa 50 mm, ala posteriore circa 38 mm
 mzkan@7.food	Ama le sorgenti dei torrenti di montagna
-mzkan@7.body	A prima vista sembra un gonfo o una piccolo esnide, ma ha gli occhi molto distanti e le ali fatte come quelle delle damigelle. Se ne conoscono quasi 60 specie fossili con gli stessi caratteri. Di vive restano solo questa e la libellula antica dell'Himalaya. Un autentico fossile vivente, rarissimo.
+mzkan@7.body	A prima vista sembra un gonfo o un piccolo esnide, ma ha gli occhi molto distanti e le ali fatte come quelle delle damigelle. Se ne conoscono quasi 60 specie fossili con gli stessi caratteri. Di vive restano solo questa e la libellula antica dell'Himalaya. Un autentico fossile vivente, rarissimo.
 mzkan@8.name	Gonfo di montagna
 mzkan@8.family	Famiglia dei gonfidi
 mzkan@8.size	Corpo 50-55 mm, ala posteriore 31-33 mm

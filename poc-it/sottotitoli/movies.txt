@@ -1,8 +1,8 @@
 M27	619	660	Mi sa che è agli sgoccioli.
 M27	1050	1104	『Quel giorno faceva un caldo tremendo.』
 M27	1105	1213	『Faceva un caldo come se tutti i meccanismi | della vita sulla Terra si fossero ingarbugliati,
-M27	1214	1288	e un dio smarrito, chissà dove,
-M27	1289	1324	stesse sciogliendo tutto
+M27	1214	1288	e un dio esasperato, chissà dove, | incapace di venirne a capo,
+M27	1289	1324	sciogliesse tutto in quel caldo
 M27	1325	1402	e, con l'innocenza di un bambino, | disegnasse il mondo che sognava...
 M27	1403	1460	...era un caldo strano, che dava le vertigini.』
 M27	1461	1592	『Era il primo agosto dell'anno | in cui nacque mio fratello,

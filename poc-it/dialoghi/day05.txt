@@ -38,7 +38,7 @@ E0551.1	Boku	...Stavi mangiando l'anguria?
 E0551.2	Ragazzo	Sì, qui ce n'è a volontà.
 E0551.3	Boku	È buona?
 E0551.4	Ragazzo	Quelle di mio nonno a Okuzawa sono più buone. Questa, mah... così così. // Ne vuoi? Se vuoi, te ne porto un po'.
-E0551.5	Boku	Allora ne assaggio un po' uno di questi giorni.
+E0551.5	Boku	Allora l'assaggio un altro giorno.
 E0551.6	Ragazzo	Come ti chiami?
 E0551.7	Boku	...Mi chiamo Boku. // Sono qui solo per le vacanze estive, da mio zio giù di là.
 E0551.8	Ragazzo	Cosa! Ahi, questa è brutta... // Tuo zio sta in quella casa laggiù dove fanno la ceramica, vero?
@@ -78,7 +78,7 @@ E0541.0	Shirabe	Uh, ho di nuovo fame...
 E0541.1	Boku	Ehi, Tappetta...
 E0541.2	Shirabe	Ah! Ti avevo detto che è proibito!
 E0541.3	Boku	Ma quando vi mettete in fila per altezza a scuola, tu che numero sei partendo da davanti?
-E0541.4	Shirabe	...Be', con permesso. La prima.
+E0541.4	Shirabe	...Scusa tanto se sono la prima!
 E0541.5	Shirabe	Se mi chiami Tappetta, non ti perdono. // Un giorno Shirabe diventerà grande...
 E0541.6	Boku	Lo conosci Guts?
 E0541.7	Shirabe	Sì, conosco Gacchan. // È amico di Quattrocchi, quel fifone della classe di Shirabe, e del ciccione di una classe più avanti.

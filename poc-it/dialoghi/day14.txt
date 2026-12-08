@@ -20,8 +20,8 @@ E1406.7	Shirabe	Eh, cosa... Che c'è?
 E1406.8	Boku	Eh?
 E1406.9	Shirabe	Mmm? Che succede?
 E1406.10	Boku	...Niente.
-E1406.11	Boku	Uff... Mi ero appisolato.
-E1406.12	Shirabe	Uff... Mi ero appisolata.
+E1406.11	Boku	Uff... Mi sono appisolato.
+E1406.12	Shirabe	Uff... Mi sono appisolata.
 E1406.13	Boku	Eh? Non copiarmi!
 E1406.14	Shirabe	Oh, guarda, guarda! Il sole scende nel mare...
 

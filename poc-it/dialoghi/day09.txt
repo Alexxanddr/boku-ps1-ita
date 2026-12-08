@@ -27,7 +27,7 @@ E0940.0	Boku	Non hai tanti amici...
 E0940.1	Shirabe	Esatto. E con questo?
 E0940.2	Boku	Perché?
 E0940.3	Shirabe	Non lo so.
-E0940.4	Shirabe	Forse perché a mensa mi prendo i contorni e il caffè in polvere degli altri?
+E0940.4	Shirabe	Forse perché a mensa mi prendo il secondo e il caffè in polvere degli altri?
 
 E0941.0	Boku	A mensa, che cose vi danno da mettere nel latte?
 E0941.1	Shirabe	Mmm, c'è il caffè, c'è il cacao... // e la marmellata di fragole!

@@ -51,7 +51,7 @@ E1931.0	Moe	Onee-chan ha deciso. Scusa se ho fatto preoccupare anche te, Boku...
 E1931.1	Moe	Voglio approfittarne... e mettermi a dieta sul serio!
 
 E1940.0	Shirabe	Cosa vendono al negozio di caramelle dalle tue parti?
-E1940.1	Boku	Carte da menko, palline e botti a grilletto.
+E1940.1	Boku	Carte da menko, palline e petardini da lancio.
 E1940.2	Shirabe	Ah, tutto qui? Roba che non si mangia. // Io sono arrivata benissimo alla mia età senza avere niente di tutto questo...
 E1940.3	Boku	Accidenti, voi di campagna non sapete proprio com'è un negozio di caramelle.
 E1940.4	Shirabe	Proprio così.

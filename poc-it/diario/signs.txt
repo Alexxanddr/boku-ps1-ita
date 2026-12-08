@@ -7,4 +7,4 @@ tex@M_S01000.0	Insetti // Quaderno // scambi
 tex@M_I23000.danger	RISCHIO!
 tex@M_I23000.houses	Case vicine,
 tex@M_I23000.shoot	Si spara!
-tex@M_I23000.association	Ass. venatoria // provinciale
+tex@M_I23000.association	Ass. venatoria // prefetturale

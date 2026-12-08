@@ -357,7 +357,7 @@ E0830.2	Moe	Sì, certo. // Però fai piano quando studio.
 E0830.3	Boku	Ah, allora ti piace studiare, Moe.
 E0830.4	Moe	Ah ah ah... Mi piace solo studiare le cose che mi piacciono.
 E0830.5	Boku	E che cosa ti piace?
-E0830.6	Moe	Giapponese e disegno. Mi piace anche musica.
+E0830.6	Moe	Giapponese e disegno. Mi piace anche la musica.
 E0830.7	Boku	E che cosa non ti piace?
 E0830.8	Moe	...Inglese! // ...Insegna il vicepreside, ma con lui proprio non riesco a trovarmi. // Ci mette un'energia tale che a fine lezione siamo tutti sfiniti.
 E0830.9	Boku	Mmm, si impegna anche troppo, allora.
@@ -385,7 +385,7 @@ E0923.2	Boku	Zia, facevi delle foto?
 E0923.3	Zia	Sì, ti fotografavo mentre facevi volare l'aquilone.
 E0923.4	Boku	Ah, tutto qui.
 E0923.5	Zia	Allora, facciamo una foto per ricordo.
-E0923.6	Zia	Che cosa piace più di tutto allo zio?
+E0923.6	Zia	Sai che cosa piace allo zio?
 E0923.7	Boku	Eh?
 E0923.8	(voice only)
 E0923.9	Zia	Be', io torno a casa prima di te.
@@ -402,7 +402,7 @@ E0904.5	Zio	Mmm, ci vorrebbe una mosca da tenkara bella grossa.
 E0904.6	Boku	Cosa devo fare?
 E0904.7	Zio	Vediamo... // Va' a cercare su per i monti qualcosa che vada bene per fare la mosca. // Poi lo zio te ne prepara una bella grande a mano.
 E0904.8	Boku	Che cosa ci vuole per farla?
-E0904.9	Zio	Mmm... per esempio, il nostro cagnolino... // Qualche pelo di Ken-bo o una penna d'uccello un po' rigida...
+E0904.9	Zio	Mmm... per esempio, una penna d'uccello // un po' rigida, come il pelo del nostro Ken-bo...
 E0904.10	Boku	Ah, è facile.
 E0904.11	Zio	Dici? Allora buona fortuna...
 
@@ -442,7 +442,7 @@ E1205.0	Narratore	Chissà quanti anni aveva... // Quella quercia seghettata giga
 E1205.1	Narratore	In quel momento... // piccolo com'ero, desiderai conoscere il cuore grande di quella grande quercia...
 E1205.2	Narratore	e mi sollevai un poco in punta di piedi...
 
-E1214.0	Zio	Boku, la mosca grande è pronta.
+E1214.0	Zio	Boku, è pronta la mosca da pesca che ti avevo promesso. Bella grossa!
 E1214.1	Boku	Uau, grazie mille, zio!
 
 E1251.0	Guts	Boku-chan, a baseball che ruolo hai?
@@ -458,7 +458,7 @@ E1305.0	Narratore	Le campanelle erano appassite...
 E1306.0	(voice only)
 E1306.1	(voice only)
 
-E1451.0	Guts	Il mio primo ricordo è una cosa proprio strana. // Mi sa che era in TV o qualcosa del genere... // Un tipo un po' impacciato con un cascone // in un deserto tutto nero, piantato lì con una bandiera.
+E1451.0	Guts	Il mio primo ricordo è una cosa proprio strana. // Mi sa che era in TV o qualcosa del genere... // Un tipo un po' impacciato con un casco enorme // in un deserto tutto nero, piantato lì con una bandiera.
 E1451.1	Quattrocchi	Ma quello non era... // il comandante Armstrong dell'Apollo?
 
 E1452.0	Fat	Quanti album di figurine dei Rider hai?
@@ -566,7 +566,7 @@ E1805.1	Zia	Ah, hai ragione... Sarà finito il loro tempo. // Adesso mi sa che c
 E1861.0	Donna	Ehi, bel lavoro.
 E1861.1	Boku	Ma tu chi sei?
 E1861.2	Donna	Presentati prima tu, Ragazzo Numero Uno.
-E1861.3	Boku	Io sono Boku.
+E1861.3	Boku	Io sono io.
 E1861.4	Donna	Eh? "Io sono io"? Allora da oggi ti chiamo Boku.
 E1861.5	Boku	Appunto, è quello che ho detto.
 E1861.6	Donna	Che bambino strano.
@@ -816,7 +816,7 @@ E2303.3	Moe	...
 E2303.4	(unlabelled)	Comunque, ve la leggo.
 E2303.5	Shirabe	Che cos'è?
 E2303.6	Moe	Shirabe, zitta! // Sto per leggere...
-E2303.7	Moe	Primavera: lo scorrere del grande fiume, il profumo dei fiori rigogliosi... // Ora l'America, il paese dei sogni che ho conosciuto nei romanzi d'avventura di Mark Twain, e // il paese in cui sono nato... questa mia amata patria, il Giappone, sono in guerra. // Tom Sawyer. Huckleberry Finn. // Il vento e la luce del sole sui prati e sulle colline dove hanno giocato... // Avrei voluto sentirli un giorno sulla mia pelle... // Fino a oggi ho studiato la loro lingua in segreto, con tutto l'impegno di cui ero capace, ma... // a quanto pare, ormai anche questo sta per finire. // Ho dovuto nascondere qui anche il mio dizionario d'inglese. // Se questa guerra dovesse finire e io fossi ancora in vita, // questo mio proposito innocente, limpido come acqua di sorgente... // e questa gioia, come il vento del sud che annuncia la primavera... // vorrei trasmetterli a me stesso, negli anni a venire.    Primavera, Showa 17...
+E2303.7	Moe	Primavera: lo scorrere del grande fiume, il profumo dei fiori rigogliosi... // Ora l'America, il paese dei sogni che ho conosciuto nei romanzi d'avventura di Mark Twain, e // il mio paese natale... questa mia amata patria, il Giappone, si combattono. // Tom Sawyer. Huckleberry Finn. // Il vento e la luce del sole sui prati e sulle colline dove hanno giocato... // Avrei voluto sentirli un giorno sulla mia pelle... // Fino a oggi ho studiato la loro lingua in segreto, con tutto l'impegno di cui ero capace, ma... // a quanto pare, ormai anche questo sta per finire. // Ho dovuto nascondere qui anche il mio dizionario d'inglese. // Se questa guerra dovesse finire e io fossi ancora in vita, // questo mio proposito innocente, limpido come acqua di sorgente... // e questa gioia, come il vento del sud che annuncia la primavera... // vorrei ritrovarli dentro di me, negli anni a venire.    Primavera, Showa 17...
 E2303.8	Zio	E il nome?
 E2303.9	Moe	Non c'è scritto.
 E2303.10	Zio	Capisco...

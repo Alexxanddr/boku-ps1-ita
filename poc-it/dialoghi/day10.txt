@@ -13,9 +13,9 @@ E1012.3	Zio	Uff... Adesso ho ancora più sete.
 E1013.0	Zio	Kaoru, mi porti una birra?
 E1013.1	Zio	Kaoru, dai.
 E1013.2	Zia	Se te la porto, quanto mi dai?
-E1013.3	Zio	E allora è deciso. Adesso non me la vado a prendere neanche da solo, per principio.
-E1013.4	Zia	Per me non c'è problema.
-E1013.5	Zio	"Non c'è problema"... E io che ho sete?
+E1013.3	Zio	Adesso, per principio, a prendermela io non ci vado!
+E1013.4	Zia	Nessuno avrà problemi.
+E1013.5	Zio	"Nessuno"? E io, allora?
 
 E1031.0	Moe	Eh eh eh... In questo momento Onee-chan // è tutta presa a scrivere una cosa molto, molto importante.
 E1031.1	Moe	Domani... chissà se sarà sereno?

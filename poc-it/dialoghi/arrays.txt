@@ -32,16 +32,16 @@ exe@80036750.1	(unlabelled)	Poca fortuna!
 exe@80036750.2	(unlabelled)	Buona fortuna!
 exe@80036750.3	(unlabelled)	Gran fortuna!
 
-exe@8003D2E0.0	(unlabelled)	Macaone
-exe@8003D2E0.1	(unlabelled)	Macaone giallo
+exe@8003D2E0.0	(unlabelled)	Papilio xuthus
+exe@8003D2E0.1	(unlabelled)	Macaone
 exe@8003D2E0.2	(unlabelled)	Macaone codalunga
 exe@8003D2E0.3	(unlabelled)	Pavone cinese
 exe@8003D2E0.4	(unlabelled)	Macaone muschiato
 exe@8003D2E0.5	(unlabelled)	Codazzurra
 exe@8003D2E0.6	(unlabelled)	Macaone Mikado
-exe@8003D2E0.7	(unlabelled)	Cavolaia
+exe@8003D2E0.7	(unlabelled)	Rapaiola
 exe@8003D2E0.8	(unlabelled)	Colia gialla
-exe@8003D2E0.9	(unlabelled)	Vanessa atalanta
+exe@8003D2E0.9	(unlabelled)	Vanessa indica
 exe@8003D2E0.10	(unlabelled)	Vanessa C-bianca
 exe@8003D2E0.11	(unlabelled)	Ammiraglio blu
 exe@8003D2E0.12	(unlabelled)	Vanessa io
@@ -137,11 +137,11 @@ exe@8003D9BC.3	(unlabelled)	Vibrazione
 exe@8003D9BC.4	(unlabelled)	(Vibra)
 
 exe@8003DA00.0	(unlabelled)	Diario
-exe@8003DA00.1	(unlabelled)	Insetti e gabbia
+exe@8003DA00.1	(unlabelled)	Raccolta e gabbia
 exe@8003DA00.2	(unlabelled)	Aquiloni
 exe@8003DA00.3	(unlabelled)	Oggetti
 exe@8003DA00.4	(unlabelled)	Finale
-exe@8003DA00.5	(unlabelled)	Quiz: risposte esatte
+exe@8003DA00.5	(unlabelled)	Quiz a cena (%)
 
 exe@8003DA4C.0	(unlabelled)	Iwana
 exe@8003DA4C.1	(unlabelled)	Trota iridea
@@ -230,16 +230,16 @@ exe@80046614.16	(unlabelled)	Campanelle, giorno 7. Grandi ombrelli aperti verso 
 exe@80046614.17	(unlabelled)	Campanelle, giorno 8. Fanno due chiacchiere sottovoce!
 exe@80046614.18	(unlabelled)	Campanelle, giorno 9. Fate le brave e sbocciate in tante l'anno prossimo, eh?
 
-hhon@5328.0	(unlabelled)	Macaone. Vive in tutto il Giappone e lo vedo anche dalle mie parti. Dicono che soffra un po' il freddo.
-hhon@5328.1	(unlabelled)	Macaone giallo. Che bruco strano! Dicono che adooora carote e prezzemolo, proprio le cose che a me non piacciono.
+hhon@5328.0	(unlabelled)	Papilio xuthus. Vive in tutto il Giappone e lo vedo anche dalle mie parti. Dicono che soffra un po' il freddo.
+hhon@5328.1	(unlabelled)	Macaone. Che bruco strano! Dicono che adooora carote e prezzemolo, proprio le cose che a me non piacciono.
 hhon@5328.2	(unlabelled)	Macaone codalunga. Chissà perché quelli nati d'estate crescono più di quelli nati in primavera. Strano, eh, Codalunga?
 hhon@5328.3	(unlabelled)	Pavone cinese. In giapponese si chiama karasu-ageha, cioè macaone corvo. Con quelle ali verdi e blu! Poverino. Guardalo bene: com'è elegante!
 hhon@5328.4	(unlabelled)	Macaone muschiato. È un maschio, ma è più elegante della femmina e si mette pure il profumo. Mi impegnerò anch'io.
 hhon@5328.5	(unlabelled)	Codazzurra. Appena nato ha strisce gialloverdi. Poi diventano azzurre sotto i tuoi occhi... Il sole gli cambia tutto il vestito!
 hhon@5328.6	(unlabelled)	Macaone Mikado. Dicono che viva anche in India e nello Sri Lanka. Vorrei andarci. Ma dove sono quei paesi?
-hhon@5328.7	(unlabelled)	Cavolaia. Il bruco adora i cavoli! Mangia e mangia, e lo trovi dappertutto.
+hhon@5328.7	(unlabelled)	Rapaiola. Il bruco adora i cavoli! Mangia e mangia, e lo trovi dappertutto.
 hhon@5328.8	(unlabelled)	Colia gialla. Se lo guardi bene, quell'orlino rosa è carino. Sembra una femminuccia!
-hhon@5328.9	(unlabelled)	Vanessa atalanta. Sta ferma tutto il giorno e si muove la sera. Le piace fare tardi.
+hhon@5328.9	(unlabelled)	Vanessa indica. Sta ferma tutto il giorno e si muove la sera. Le piace fare tardi.
 hhon@5328.10	(unlabelled)	Vanessa C-bianca. Che ali tutte a gobbe! Le altre cho, le farfalle, non le hanno. Neanche un cho-ttino!
 hhon@5328.11	(unlabelled)	Ammiraglio blu. Le sue belle ali blu lapislazzulo hanno il colore del cielo di notte nella valle dello zio.
 hhon@5328.12	(unlabelled)	Vanessa io. Quattro occhi sulle ali e due veri fanno sei occhi. Mi si ingarbuglia la testa.

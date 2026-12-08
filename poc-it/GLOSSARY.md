@@ -20,5 +20,5 @@
 | fortune-telling Jizo | Jizo-sama che predice la fortuna | La statua dà un responso quando la si colpisce. |
 | purple suck-suck | succhiasucchia viola | Nome inventato da Shirabe per il fiore da cui succhia il nettare. |
 | Specs / Fat | Quattrocchi / Fat | Il soprannome di Fat resta in inglese per la battuta in `E0650`. |
-| sawtooth oak | quercia seghettata | L'albero dalla corteccia piena di crepe. Boku lo chiama anche «gata-pon». |
+| sawtooth oak | quercia seghettata | «Gata-pon» è il suono inventato da Boku per descriverne la corteccia piena di crepe. |
 | bug sumo / King | sumo degli insetti / Re | «Re» designa il campione di una specie. |
