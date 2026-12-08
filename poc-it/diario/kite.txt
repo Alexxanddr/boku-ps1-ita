@@ -1,0 +1,3 @@
+kite@hud.direction	Dir.
+kite@hud.speed	Vel.
+kite@hud.altitude	Quota

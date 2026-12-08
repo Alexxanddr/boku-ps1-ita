@@ -26,7 +26,7 @@ from boku.archive import Archive
 from boku.reinsert import ByteEdit
 from boku.textures import Inventory
 from boku.tim import luminance
-from boku.typeset import Face
+from boku.typeset import Face, pixel_face
 
 from boku.texture_closeups import emboldened  # isort: skip
 from boku.texture_text import (  # isort: skip
@@ -437,7 +437,10 @@ def rank_marks(archive: Archive, inv: Inventory, face: Face, text: dict[str, Ent
     canvases = {mark.texture: paint.Canvas(inv.get(mark.texture)) for mark in RANK_MARKS.values()}
     for name, mark in RANK_MARKS.items():
         what = f"the {name} rank mark"
-        rank_mark(canvases[mark.texture], mark, text[f"rank.{name}"], face, what)
+        entry = text[f"rank.{name}"]
+        _, _, width, _ = paint.extent(emboldened(face, entry, entry.text, False))
+        rank_face = pixel_face("bean") if width > 2 * mark.inside[2] else face
+        rank_mark(canvases[mark.texture], mark, entry, rank_face, what)
     return [edit for canvas in canvases.values() for edit in canvas.patches()]
 
 

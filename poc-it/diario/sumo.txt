@@ -1,0 +1,42 @@
+sumo@plate.stamina	Energia
+sumo@rank.weak	Debole
+sumo@rank.strong	Forte
+sumo@rank.king	Re
+sumo@move.heading	Tecnica
+sumo@move.0	Oshidashi
+sumo@move.1	Buchikamashi
+sumo@move.2	Tsuppari
+sumo@move.3	Utchari
+sumo@move.4	Gaburiyori
+sumo@move.5	Spirito combattivo
+sumo@move.6	Uwatenage
+sumo@move.7	Brainbuster
+sumo@move.8	Hikiotoshi
+sumo@move.9	Susoharai
+sumo@move.10	Sukuinage
+sumo@move.11	Tsuridashi
+sumo@move.12	Ashihiki
+sumo@move.13	Ribaltamento
+sumo@move.14	Abisetaoshi
+sumo@move.15	Tsukidashi
+sumo@move.16	Sabaori
+sumo@move.17	Harite
+sumo@move.18	Forbici di mantide
+sumo@move.19	Colpo di mantide
+sumo@move.20	Pareggio
+sumo@move.21	Vittoria per fatica
+sumo@move.gloss-0	Spinta frontale
+sumo@move.gloss-1	Carica di testa
+sumo@move.gloss-2	Spinte a palmo
+sumo@move.gloss-3	Perno all'indietro
+sumo@move.gloss-4	Spinta a scatti
+sumo@move.gloss-6	Lancio di braccio
+sumo@move.gloss-8	Tiro verso terra
+sumo@move.gloss-9	Spazzata da tergo
+sumo@move.gloss-10	Lancio senza obi
+sumo@move.gloss-11	Alzata frontale
+sumo@move.gloss-12	Presa alla gamba
+sumo@move.gloss-14	Caduta di schiena
+sumo@move.gloss-15	Spinta secca
+sumo@move.gloss-16	Caduta in avanti
+sumo@move.gloss-17	Schiaffo di palmo

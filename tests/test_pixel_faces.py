@@ -19,6 +19,15 @@ def test_the_two_ruled_faces_are_tracked():
     assert {"bean", "sprout"} <= set(FACES)
 
 
+def test_bean_draws_the_italian_accents_used_in_the_books():
+    face = pixel_face("bean")
+    for accented, plain in zip("àèéìòùÈ", "aeeiouE", strict=True):
+        glyph = face.glyph(accented)
+        assert glyph is not None
+        assert glyph != face.glyph(plain)
+        assert len(glyph.rows) == face.cell
+
+
 @pytest.mark.parametrize("slug", FACES)
 def test_a_face_draws_every_letter_and_digit_inside_its_cell(slug):
     face = pixel_face(slug)

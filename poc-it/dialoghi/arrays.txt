@@ -324,8 +324,8 @@ musi@2C.26	(unlabelled)	Abisetaoshi
 musi@2C.27	(unlabelled)	Tsukidashi
 musi@2C.28	(unlabelled)	Sabaori
 musi@2C.29	(unlabelled)	Harite
-musi@2C.30	(unlabelled)	Forbici della mantide
-musi@2C.31	(unlabelled)	Colpo della mantide
+musi@2C.30	(unlabelled)	Forbici di mantide
+musi@2C.31	(unlabelled)	Colpo di mantide
 
 musi@348.0	(unlabelled)	{G:47}: tocca l'insetto
 

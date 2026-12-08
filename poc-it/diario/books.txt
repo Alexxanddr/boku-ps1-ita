@@ -1,0 +1,69 @@
+mzkan@0.name	Macaone muschiato
+mzkan@0.family	Famiglia dei papilionidi
+mzkan@0.size	Apertura: 100-120 mm
+mzkan@0.food	Ama il nettare di eleagni, cardi giapponesi e azalee
+mzkan@0.body	Soffre il freddo e ha una dieta limitata, perciò in alcune regioni è rara. Vola piano e rasoterra ai bordi delle strade e nei prati. Le ali del maschio hanno riflessi di seta. Una volta catturato, emana un profumo che gli è valso il nome. I bruchi si nutrono di aristolochia e tendono a divorarsi fra loro.
+mzkan@1.name	Macaone Mikado
+mzkan@1.family	Famiglia dei papilionidi
+mzkan@1.size	Apertura: 70 mm
+mzkan@1.food	Ama il nettare del pitosforo giapponese e della vite selvatica
+mzkan@1.body	È comune nel Sud-est asiatico. In Giappone, al limite nord del suo areale, è rara e in molte zone è protetta come monumento naturale. Si può avvistare soprattutto nei dintorni del grande santuario di Ise. I bruchi si nutrono di ogatama, un albero spesso piantato nei recinti dei santuari.
+mzkan@2.name	Vanessa io
+mzkan@2.family	Famiglia dei ninfalidi
+mzkan@2.size	Apertura: 55-65 mm
+mzkan@2.food	Ama il nettare di scabiose montane e cardi, lo sterco e la frutta marcia
+mzkan@2.body	Ha una dote insolita: quando spicca il volo, sfrega le ali e fa frusciare l'aria. Deve il nome alle macchie a forma d'occhio, simili a quelle del pavone. Ama la montagna e il freddo. La si vede spesso in posti allo scoperto, come le strade e la sommità delle rocce.
+mzkan@3.name	Grande imperatore viola
+mzkan@3.family	Famiglia dei ninfalidi
+mzkan@3.size	Apertura: 100-120 mm
+mzkan@3.food	Cime dei boschi misti e linfa di querce seghettate e altre piante
+mzkan@3.body	È una splendida farfalla, simbolo del Giappone. Come dice il nome, il maschio ha il dorso delle ali di un viola bluastro brillante. Vola alto sopra gli alberi ed è difficile prenderlo al volo. Ama la linfa: una delle poche occasioni per catturarlo è quando si posa su un tronco per nutrirsi.
+mzkan@4.name	Licena di Loomis
+mzkan@4.family	Famiglia dei licenidi
+mzkan@4.size	Apertura: 30 mm
+mzkan@4.food	I bruchi si nutrono di quercia ichii, della famiglia delle fagacee
+mzkan@4.body	Le farfalle svernano e depongono le uova in primavera. La nuova generazione sfarfalla a inizio estate. Si posa volentieri sulle foglie e nelle giornate più calde va a bere ai ruscelli. Pesticidi e tifoni l'hanno resa rara. È protetta come monumento naturale sul monte Kasuga, nella prefettura di Nara.
+mzkan@5.name	Farfalla tengu
+mzkan@5.family	Famiglia delle farfalle tengu
+mzkan@5.size	Apertura: 40-50 mm
+mzkan@5.food	I bruchi si nutrono di bagolaro cinese e bagolaro di Ezo
+mzkan@5.body	Prende il nome dalla sporgenza sul capo, simile al naso di un tengu. Gli adulti si posano a terra, su strade e scarpate, ma anche su rametti sottili e foglie di miscanto. In piena estate vanno in riposo e svernano da adulti. Col fresco di primavera e autunno si vedono sui fiori a succhiare il nettare.
+mzkan@6.name	Esperide verde
+mzkan@6.family	Famiglia degli esperidi
+mzkan@6.size	Apertura: 50 mm
+mzkan@6.food	Ama fiori di ogni tipo e le zone vicine alle paludi
+mzkan@6.body	Le ali hanno un disegno inconfondibile: sono verde scuro a macchie arancioni. Quando il maschio trova un posto adatto, per esempio una radura, pare che passi a lungo sullo stesso percorso, girando in tondo. Approfittiamone per acchiapparlo!
+mzkan@7.name	Libellula antica
+mzkan@7.family	Famiglia delle libellule antiche
+mzkan@7.size	Corpo circa 50 mm, ala posteriore circa 38 mm
+mzkan@7.food	Ama le sorgenti dei torrenti di montagna
+mzkan@7.body	A prima vista sembra un gonfo o una piccolo esnide, ma ha gli occhi molto distanti e le ali fatte come quelle delle damigelle. Se ne conoscono quasi 60 specie fossili con gli stessi caratteri. Di vive restano solo questa e la libellula antica dell'Himalaya. Un autentico fossile vivente, rarissimo.
+mzkan@8.name	Gonfo di montagna
+mzkan@8.family	Famiglia dei gonfidi
+mzkan@8.size	Corpo 50-55 mm, ala posteriore 31-33 mm
+mzkan@8.food	Ama i crinali e le zone vicine alle vette
+mzkan@8.body	Ha strisce gialle e nere come l'Oniyanma, ma spicca per le lunghe zampe posteriori, armate di spine sottili come aghi. Nasce nel basso corso dei grandi fiumi o nelle pozze del greto. Appena emerge lascia l'acqua per i crinali e le vette. In autunno torna in pianura a deporre le uova e conclude la sua vita.
+tzkan@0.name	Aquilone quadrato
+tzkan@0.level	Principiante
+tzkan@0.body	La seconda traversa dall'alto è molto arcuata: per questo si chiama aquilone quadrato ad arco centrale. Sale facilmente con un venticello. Se oscilla mentre sale, metti una coda di carta a ciascuno dei due angoli laterali.
+tzkan@1.name	Aquilone Nina
+tzkan@1.level	Intermedio
+tzkan@1.body	Un piccolo aquilone per bambini, costruito sull'isola di Iki. Ha stecche sottilissime: fallo volare con poco vento. Quando sale, le lunghe code a strisce bianche e rosse ondeggiano nel vento e si vedono benissimo.
+tzkan@2.name	Aquilone a cicala
+tzkan@2.level	Intermedio
+tzkan@2.body	Ha stecche piuttosto spesse, perciò fallo volare con un bel vento. Accentua un po' la curvatura per dargli volume. D'estate, in cielo sembra una cicala vera. Per la coda usa un cordino sottile di 2-3 m.
+tzkan@3.name	Aquilone a uccello
+tzkan@3.level	Avanzato
+tzkan@3.body	Un aquilone tridimensionale a forma d'uccello dalle grandi ali. Il corpo arancione acceso risalta nel blu. Sale con eleganza, come se nuotasse nell'immensità del cielo.
+tzkan@4.name	Aquilone a carpa
+tzkan@4.level	Avanzato
+tzkan@4.body	Un aquilone tridimensionale a forma di carpa di stoffa, come quelle che nuotano allegre nel cielo. Il telaio è fatto di listelli a sezione quadrata. È più grande e pesante degli altri: serve molta forza per farlo salire, ma poi vola stabile.
+tzkan@5.name	Aquilone aereo
+tzkan@5.level	Esperto
+tzkan@5.body	Un piccolo aquilone tridimensionale dal volo molto stabile. Cerca di non fargli battere forte a terra quando atterra. Se recuperi bene il filo, puoi riprenderlo in mano mentre è ancora in volo.
+tzkan@6.name	Aquilone a treno
+tzkan@6.level	Esperto
+tzkan@6.body	Un aquilone fatto con sacchetti di plastica leggeri e colorati. Un treno può avere da 5 a un centinaio di aquiloni e regge da una brezza a un vento piuttosto forte. Bada che il filo non si spezzi o non ti scappi.
+tzkan@7.name	Aquilone di Boku
+tzkan@7.level	Livello ?
+tzkan@7.body	Un aquilone uguale in tutto e per tutto a un certo qualcuno, anche nelle dimensioni. Sotto le ginocchia non ha stecche, così in volo sembra camminare nel cielo. Prova a mandare il tuo sosia a farsi una passeggiata lassù.

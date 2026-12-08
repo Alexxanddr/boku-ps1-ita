@@ -612,7 +612,29 @@
   riapplicate al dump verificato, riproducono il BIN byte per byte.
   SHA-1 `1af668eae762d22c19ed2078344ce697a3f4a775`.
 
-## Prossimo lotto
+## 8 dicembre 2026 · Lotto 35, scritte nelle immagini completate
 
-Restano 114 scritte grafiche in `books.txt`, `sumo.txt` e `kite.txt`.
-A seguire, i sottotitoli di `translation/clips.txt` e `translation/movies.txt`.
+- Tradotte le 114 scritte rimanenti nei file `books.txt` (69),
+  `sumo.txt` (42) e `kite.txt` (3). Il confronto con la base conferma
+  tutti i 207 nuovi ID e il loro ordine per file, più i 93 ID del diario.
+  I 19 nomi delle mosse corrispondono a `musi@2C.13–31`.
+- Verificate le 16 famiglie di texture nella build. Controllate le
+  anteprime di tutte le 17 pagine dei libri e di `sumo@` e `kite@hud`
+  con le palette dei relativi sprite. Aggiunti e verificati sette
+  glifi accentati in Bean. In PCSX-ReARMed r26 con BIOS HLE, dal
+  salvataggio di prova `G01`, controllati `mzkan@0` e `tzkan@0`
+  aprendo i due libri con i modi 13 e 12. Il modo 6 ha mostrato tutti
+  e tre gli ID `kite@hud` con entrambe le varianti orarie.
+- La build ha impaginato 2983 righe senza rifiuti. Entrambe le patch
+  riproducono il BIN byte per byte dal dump verificato. SHA-1
+  `c1e9ac3e411637b660ebaf46f4b3a158b4b02346`.
+
+- Suite Python: 1811 passati, 256 saltati. Ruff è passato.
+  La prova del banner `sumo@move` in emulatore resta aperta. Il
+  percorso `E4025` e la prova diretta nel modo 7 si sono fermati
+  prima dell'incontro.
+
+## Prossima fase · Sottotitoli
+
+Restano i sottotitoli di `translation/clips.txt` (46 clip) e
+`translation/movies.txt` (43 segmenti).
