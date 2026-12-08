@@ -1,5 +1,11 @@
 # Istruzioni per lavorare su boku-ps1-ita
 
+## Comunicazioni senza spoiler
+
+Negli aggiornamenti, nelle risposte e nei messaggi di commit usa giorni,
+ID, conteggi ed esiti tecnici. Ometti azioni, scene, dialoghi ed eventi del
+gioco.
+
 ## Riprendere un lotto
 
 1. Quando l'utente scrive «prossimo lotto», leggi
