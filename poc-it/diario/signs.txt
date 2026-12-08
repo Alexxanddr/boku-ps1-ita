@@ -1,0 +1,10 @@
+tex@M_C15.0	Marea
+tex@M_C15.1	alta: no bagni
+tex@M_I14000.note	Addio. // Sei stato // un tipo // in gamba.
+tex@M_I14000.signature	Da Saori
+tex@M_I18.0	Non // entrare!
+tex@M_S01000.0	Insetti // Quaderno // scambi
+tex@M_I23000.danger	RISCHIO!
+tex@M_I23000.houses	Case vicine,
+tex@M_I23000.shoot	Si spara!
+tex@M_I23000.association	Ass. venatoria // provinciale

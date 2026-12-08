@@ -31,13 +31,21 @@ from boku.archive import ARCHIVE_NAME, Archive
 from boku.reinsert import ByteEdit
 from boku.textures import Inventory
 from boku.tim import luminance
-from boku.typeset import Face, face_named
+from boku.typeset import Face, face_named, pixel_face
 
 from boku.texture_text import (  # isort: skip
     Entry, TextureTextError, centred, filled_from_nearest, fits, found, ink_of, lines_of,
 )  # fmt: skip
 
 FAMILY = "btn@"
+
+COMPACT_BALLOONS = {
+    "btn@SUB.cage",
+    "btn@M_S01100.swap",
+    "btn@M_S01100.cage",
+    "btn@MZ02.cage",
+    "btn@MZ02.collecting_box",
+}
 
 INK_DARK = 75
 """Luminance under which a stone's pixel is the Japanese's ink: the bottom of the stone's
@@ -407,6 +415,8 @@ def plate(
     area = set(paint.points(room))
     lum = {p: luminance(_colour(canvas, button, p)) for p in area}
     ink = {p for p in area if lum[p] < INK_DARK}
+    if face.measure(entry.text) > room[2]:
+        face = pixel_face("bean")
     _repaint(canvas, room, entry, face, what, area, lum, ink, bold=False, parity=True)
 
 
@@ -629,14 +639,16 @@ def balloon(
     jx, jy, jw, jh = paint.extent(japanese)
     for x, y in set(paint.points((jx - 1, jy - 1, jw + 2, jh + 2))) & interior:
         canvas.pixels[y * canvas.width + x] = paper
-    block = lines_block(face, lines_of(entry), entry)
-    cx, cy = centred(block, (jx, jy, jw, jh))
-    halo = paint.grown(block, 1, 1, 1, 1)
-    for dx, dy in NUDGES:
-        at = {(x + cx + dx, y + cy + dy) for x, y in halo}
-        if at <= interior and all(canvas.at(p) == paper for p in at):
-            canvas.stamp((cx + dx, cy + dy), block, ink_index)
-            return
+    faces = (face, pixel_face("bean")) if entry.id in COMPACT_BALLOONS else (face,)
+    for face in faces:
+        block = lines_block(face, lines_of(entry), entry)
+        cx, cy = centred(block, (jx, jy, jw, jh))
+        halo = paint.grown(block, 1, 1, 1, 1)
+        for dx, dy in NUDGES:
+            at = {(x + cx + dx, y + cy + dy) for x, y in halo}
+            if at <= interior and all(canvas.at(p) == paper for p in at):
+                canvas.stamp((cx + dx, cy + dy), block, ink_index)
+                return
     _, _, bw, bh = paint.extent(block)
     raise TextureTextError(
         f"{entry.where}: {entry.text!r} is {bw}x{bh} px in the {face.name} face and "

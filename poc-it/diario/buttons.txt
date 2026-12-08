@@ -1,0 +1,52 @@
+btn@T_CONFIG.back	Esci
+btn@M_S01001.back	Esci
+btn@T_MEMORY.back	Esci
+btn@NIKKI_W.back	Esci
+btn@M_S01100.back	Esci
+btn@TK_WAL.back	Esci
+btn@TZICON.back	Esci
+btn@PK_WAL.back	Esci
+btn@MZ00.back	Esci
+btn@SAMP.back	Esci
+btn@MZKAN.back	Esci
+btn@FS_WAL.back	Esci
+btn@NIKKI_W.good_night	Notte!
+btn@SUB.belongings	Borsa
+btn@SUB.kite	Vola
+btn@SUB.tackle	Pesca
+btn@SUB.cage	Gabbia
+btn@SUB.empty_handed	Mani // libere
+btn@SUB.net	Retino
+btn@SUB.back	Esci
+btn@PK_WAL.belongings	Borsa
+btn@PK_WAL.prev_page	Prec.
+btn@PK_WAL.next_page	Succ.
+btn@TK_WAL.kite	Vola
+btn@TZICON.make_this_kite	Crea
+btn@M_S01100.release	Libera
+btn@M_S01100.swap	Scambi
+btn@M_S01100.cage	Gabbia
+btn@M_S01100.rank	Classe
+btn@M_S01100.me	Io
+btn@M_S01100.gong	Gong
+btn@M_S01100.place	Metti
+btn@M_S01100.trade_plate	Scambi
+btn@M_S01100.close	Chiudi
+btn@MZ02.cage	Gabbia
+btn@MZ02.release	Libera
+btn@MZ02.magnifier	Lente
+btn@MZ02.medicine	Medicina
+btn@MZ02.syringe	Siringa
+btn@MZ02.collecting_box	Scatola
+btn@MZ02.remove_specimen	Togli
+btn@MZ02.prev_page	Prec.
+btn@MZ02.next_page	Succ.
+btn@SAMP.species_list	Elenco // specie
+btn@SAMP.medicine	Medicina
+btn@SAMP.syringe	Siringa
+btn@PK_ITM.title	Scheda // ginnastica // alla radio
+btn@PK_ITM.footer	Buona estate!
+btn@FS_WAL.tackle	Pesca
+btn@MITIM.take_out	Togli
+btn@MITIM.back	Esci
+btn@MITIM.rare	Raro!

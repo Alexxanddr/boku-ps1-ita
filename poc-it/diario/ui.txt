@@ -1,0 +1,18 @@
+tex@T_TITLE.0	Nuova partita
+tex@T_TITLE.1	Continua
+tex@T_TITLE.2	Ricordi d'estate
+tex@T_TITLE.3	Opzioni
+tex@T_CONFIG.heading	Opzioni
+tex@T_CONFIG.voice_text	Voce + Testo
+tex@T_CONFIG.voice_text_note	Salto sì
+tex@T_CONFIG.voice_only	Solo voce
+tex@T_CONFIG.voice_only_note	Salto no
+tex@T_CONFIG.stereo	Stereo
+tex@T_CONFIG.mono	Mono
+tex@T_CONFIG.action	Azione
+tex@T_CONFIG.cancel	Annulla
+tex@T_CONFIG.run	Corri
+tex@T_CONFIG.sub_screen	Menu
+tex@T_MEMORY.heading	Ricordi // d'estate
+tex@OTI.production	Produzione e copyright
+tex@OTI.company	Sony Computer Entertainment Inc.

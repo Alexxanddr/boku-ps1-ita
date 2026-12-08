@@ -1,0 +1,13 @@
+rec@FS_WAL.fish	pz.
+rec@FS_WAL.size	Misure
+rec@FS_WAL.average	Media
+rec@FS_WAL.largest	Record
+rec@FS_WAL.bait	Esca (verme)
+rec@FS_WAL.bait_float	Esca e galleggiante
+rec@FS_WAL.tenkara_small	Tenkara (mosca P)
+rec@FS_WAL.tenkara_large	Tenkara (mosca G)
+rec@M_S01100.caught	Preso 8/
+rec@M_S01100.won	V
+rec@M_S01100.lost	S
+rec@M_S01100.value	Vale quanto
+rec@M_S01100.value_unit	cervi a sega

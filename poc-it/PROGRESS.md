@@ -599,7 +599,20 @@
   `95b0a66041a75fb6df770e9248a2b1ba0a5231ce`.
 - Suite Python: 1810 passati, 256 saltati. Ruff è passato.
 
-## Prossima fase · Scritte nelle immagini
+## 8 dicembre 2026 · Lotto 34, prime scritte nelle immagini
 
-Restano 207 stringhe grafiche in `translation/textures/`, oltre ai
-sottotitoli di `translation/clips.txt` e `translation/movies.txt`.
+- Tradotte 93 scritte grafiche nei file `ui.txt` (18), `buttons.txt` (52),
+  `records.txt` (13) e `signs.txt` (10). Conservati gli ID e l'ordine
+  dei file di riferimento.
+- Il controllo delle texture ha ricostruito 120 immagini, incluse le
+  93 pagine del diario del lotto 32. In PCSX-ReARMed r26 con BIOS HLE,
+  verificati a vista `tex@T_TITLE.0–3`, `tex@T_CONFIG.heading`,
+  i quattro ID `voice_*` e `btn@T_CONFIG.back`.
+- La build comprende 2983 righe di dialogo e sistema. PPF e xdelta,
+  riapplicate al dump verificato, riproducono il BIN byte per byte.
+  SHA-1 `1af668eae762d22c19ed2078344ce697a3f4a775`.
+
+## Prossimo lotto
+
+Restano 114 scritte grafiche in `books.txt`, `sumo.txt` e `kite.txt`.
+A seguire, i sottotitoli di `translation/clips.txt` e `translation/movies.txt`.
