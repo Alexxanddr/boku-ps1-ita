@@ -1,0 +1,358 @@
+# Testi di sistema. Adattamento da boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
+
+exe@80029920.0	Zio	Forza! Per oggi basta giocare! // È già prontaaa la cena!
+
+exe@80029AFC.0	(unlabelled)	"000 formiche morte."
+
+exe@80029B20.0	(unlabelled)	Tasti direzionali
+exe@80029B20.1	(unlabelled)	Su: avanti
+exe@80029B20.2	(unlabelled)	Sin./des.: gira
+exe@80029B20.3	(unlabelled)	Giù: girati
+exe@80029B20.4	(unlabelled)	: Parla, esamina
+exe@80029B20.5	(unlabelled)	Salta, OK
+exe@80029B20.6	(unlabelled)	Salta la voce
+exe@80029B20.7	(unlabelled)	: Corri
+exe@80029B20.8	(unlabelled)	: Apri il menu
+exe@80029B20.9	(unlabelled)	↓
+exe@80029B20.10	(unlabelled)	{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}
+exe@80029B20.11	(unlabelled)	Nel menu scegli: retino / gabbia /
+exe@80029B20.12	(unlabelled)	oggetti / pesca / aquiloni.
+exe@80029B20.13	(unlabelled)	○
+exe@80029B20.14	(unlabelled)	×
+exe@80029B20.15	(unlabelled)	{G:1482}{G:1483}{G:1484}
+exe@80029B20.16	(unlabelled)	{G:46}
+exe@80029B20.17	(unlabelled)	×
+exe@80029B20.18	(unlabelled)	{G:1485}{G:1486}{G:1487}
+exe@80029B20.19	(unlabelled)	L2
+exe@80029B20.20	(unlabelled)	L1
+exe@80029B20.21	(unlabelled)	{G:1474}{G:1475}
+
+exe@80036750.0	(unlabelled)	Iella nera!
+exe@80036750.1	(unlabelled)	Poca fortuna!
+exe@80036750.2	(unlabelled)	Buona fortuna!
+exe@80036750.3	(unlabelled)	Gran fortuna!
+
+exe@8003D2E0.0	(unlabelled)	Macaone
+exe@8003D2E0.1	(unlabelled)	Macaone giallo
+exe@8003D2E0.2	(unlabelled)	Macaone codalunga
+exe@8003D2E0.3	(unlabelled)	Pavone cinese
+exe@8003D2E0.4	(unlabelled)	Macaone muschiato
+exe@8003D2E0.5	(unlabelled)	Codazzurra
+exe@8003D2E0.6	(unlabelled)	Macaone Mikado
+exe@8003D2E0.7	(unlabelled)	Cavolaia
+exe@8003D2E0.8	(unlabelled)	Colia gialla
+exe@8003D2E0.9	(unlabelled)	Vanessa atalanta
+exe@8003D2E0.10	(unlabelled)	Vanessa C-bianca
+exe@8003D2E0.11	(unlabelled)	Ammiraglio blu
+exe@8003D2E0.12	(unlabelled)	Vanessa io
+exe@8003D2E0.13	(unlabelled)	Grande imperatore viola
+exe@8003D2E0.14	(unlabelled)	Limenite del pioppo
+exe@8003D2E0.15	(unlabelled)	Licena di Loomis
+exe@8003D2E0.16	(unlabelled)	Tecla verde
+exe@8003D2E0.17	(unlabelled)	Licena pallida
+exe@8003D2E0.18	(unlabelled)	Licena codacorta
+exe@8003D2E0.19	(unlabelled)	Tigre castana
+exe@8003D2E0.20	(unlabelled)	Satiride bruno
+exe@8003D2E0.21	(unlabelled)	Farfalla tengu
+exe@8003D2E0.22	(unlabelled)	Esperide verde
+exe@8003D2E0.23	(unlabelled)	Cervo volante Miyama
+exe@8003D2E0.24	(unlabelled)	Cervo volante gigante
+exe@8003D2E0.25	(unlabelled)	Cervo volante piatto
+exe@8003D2E0.26	(unlabelled)	Cervo volante minore
+exe@8003D2E0.27	(unlabelled)	Cervo volante a sega
+exe@8003D2E0.28	(unlabelled)	Cervo zamperosse
+exe@8003D2E0.29	(unlabelled)	Cervo volante oni
+exe@8003D2E0.30	(unlabelled)	Scarabeo rinoceronte
+exe@8003D2E0.31	(unlabelled)	Lucciola Heike
+exe@8003D2E0.32	(unlabelled)	Damigella di fiume
+exe@8003D2E0.33	(unlabelled)	Libellula antica
+exe@8003D2E0.34	(unlabelled)	Gonfo di montagna
+exe@8003D2E0.35	(unlabelled)	Oniyanma
+exe@8003D2E0.36	(unlabelled)	Imperatore argentato
+exe@8003D2E0.37	(unlabelled)	Libellula del sale
+exe@8003D2E0.38	(unlabelled)	Libellula rossa estiva
+exe@8003D2E0.39	(unlabelled)	Libellula sopracciglio
+exe@8003D2E0.40	(unlabelled)	Libellula farfalla
+exe@8003D2E0.41	(unlabelled)	Locusta sovrana
+exe@8003D2E0.42	(unlabelled)	Kutsuwamushi
+exe@8003D2E0.43	(unlabelled)	Kusakiri
+exe@8003D2E0.44	(unlabelled)	Umaoi
+exe@8003D2E0.45	(unlabelled)	Kirigirisu
+exe@8003D2E0.46	(unlabelled)	Grillo Enma
+exe@8003D2E0.47	(unlabelled)	Kusahibari
+exe@8003D2E0.48	(unlabelled)	Suzumushi
+exe@8003D2E0.49	(unlabelled)	Matsumushi
+exe@8003D2E0.50	(unlabelled)	Nii-nii-zemi
+exe@8003D2E0.51	(unlabelled)	Abura-zemi
+exe@8003D2E0.52	(unlabelled)	Ezo-zemi
+exe@8003D2E0.53	(unlabelled)	Higurashi
+exe@8003D2E0.54	(unlabelled)	Min-min-zemi
+exe@8003D2E0.55	(unlabelled)	Tsukutsuku-boshi
+exe@8003D2E0.56	(unlabelled)	Mantide
+
+exe@8003D2E0.23@exchange	(unlabelled)	Miyama
+exe@8003D2E0.24@exchange	(unlabelled)	Cervo gigante
+exe@8003D2E0.26@exchange	(unlabelled)	Cervo minore
+exe@8003D2E0.27@exchange	(unlabelled)	Cervo a sega
+exe@8003D2E0.28@exchange	(unlabelled)	Zamperosse
+exe@8003D2E0.30@exchange	(unlabelled)	Rinoceronte
+
+exe@8003D5F0.0	(unlabelled)	Controllo della MEMORY CARD...
+exe@8003D5F0.1	(unlabelled)	Nessuna MEMORY CARD inserita.
+exe@8003D5F0.2	(unlabelled)	Impossibile accedere alla MEMORY CARD.
+exe@8003D5F0.3	(unlabelled)	MEMORY CARD senza blocchi liberi.
+exe@8003D5F0.4	(unlabelled)	Nessun file per questo gioco.
+exe@8003D5F0.5	(unlabelled)	Nessun file di gioco completato.
+exe@8003D5F0.6	(unlabelled)	Quale file vuoi caricare?
+exe@8003D5F0.7	(unlabelled)	In quale file vuoi salvare?
+exe@8003D5F0.8	(unlabelled)	Vuoi giocare comunque?
+exe@8003D5F0.9	(unlabelled)	Va bene questo file?
+exe@8003D5F0.10	(unlabelled)	Sovrascrivere questo file?
+exe@8003D5F0.11	(unlabelled)	Caricamento dei dati...
+exe@8003D5F0.12	(unlabelled)	Salvataggio dei dati...
+exe@8003D5F0.13	(unlabelled)	(Non rimuovere la MEMORY CARD)
+exe@8003D5F0.14	(unlabelled)	Caricamento fallito.
+exe@8003D5F0.15	(unlabelled)	Salvataggio fallito.
+exe@8003D5F0.16	(unlabelled)	Formattazione fallita.
+exe@8003D5F0.17	(unlabelled)	La MEMORY CARD è stata rimossa.
+exe@8003D5F0.18	(unlabelled)	Caricamento completato.
+exe@8003D5F0.19	(unlabelled)	Salvataggio completato.
+exe@8003D5F0.20	(unlabelled)	Formattazione completata.
+exe@8003D5F0.21	(unlabelled)	Salvare i progressi fino a oggi
+exe@8003D5F0.22	(unlabelled)	sulla MEMORY CARD?
+exe@8003D5F0.23	(unlabelled)	(Occupa 1 blocco)
+exe@8003D5F0.24	(unlabelled)	La MEMORY CARD non è formattata.
+exe@8003D5F0.25	(unlabelled)	Vuoi continuare comunque?
+exe@8003D5F0.26	(unlabelled)	Vuoi formattarla?
+exe@8003D5F0.27	(unlabelled)	Formattazione...
+exe@8003D5F0.28	(unlabelled)	Formattazione e salvataggio completati.
+exe@8003D5F0.29	(unlabelled)	Nuovo file
+exe@8003D5F0.30	(unlabelled)	Questo file è danneggiato.
+exe@8003D5F0.31	(unlabelled)	Questi dati non sono aggiornati.
+
+exe@8003D9BC.0	(unlabelled)	Testo
+exe@8003D9BC.1	(unlabelled)	Audio
+exe@8003D9BC.2	(unlabelled)	Controller
+exe@8003D9BC.3	(unlabelled)	Vibrazione
+exe@8003D9BC.4	(unlabelled)	(Vibra)
+
+exe@8003DA00.0	(unlabelled)	Diario
+exe@8003DA00.1	(unlabelled)	Insetti e gabbia
+exe@8003DA00.2	(unlabelled)	Aquiloni
+exe@8003DA00.3	(unlabelled)	Oggetti
+exe@8003DA00.4	(unlabelled)	Finale
+exe@8003DA00.5	(unlabelled)	Quiz: risposte esatte
+
+exe@8003DA4C.0	(unlabelled)	Iwana
+exe@8003DA4C.1	(unlabelled)	Trota iridea
+exe@8003DA4C.2	(unlabelled)	Yamame
+
+exe@80046158	[SEL]	Liberarlo? | Sì | No
+
+exe@80046178	[SEL]	La gabbia è piena. | Lascialo andare | Mettilo in tasca
+
+exe@800461BC	[SEL]	Tienilo | Lascia stare
+
+exe@800461CC.0	(unlabelled)	Aquilone quadrato
+exe@800461CC.1	(unlabelled)	Aquilone Nina
+exe@800461CC.2	(unlabelled)	Aquilone a cicala
+exe@800461CC.3	(unlabelled)	Aquilone a uccello
+exe@800461CC.4	(unlabelled)	Aquilone a carpa
+exe@800461CC.5	(unlabelled)	Aquilone aereo
+exe@800461CC.6	(unlabelled)	Aquilone a treno
+exe@800461CC.7	(unlabelled)	Aquilone di Boku
+
+exe@80046214.0	(unlabelled)	Tessera ginnastica
+exe@80046214.1	(unlabelled)	Gallette ricordo
+exe@80046214.2	(unlabelled)	Accetta
+exe@80046214.3	(unlabelled)	Mazzo di petardi
+exe@80046214.4	(unlabelled)	Acqua e zucchero
+exe@80046214.5	(unlabelled)	Oggetto ignoto
+exe@80046214.6	(unlabelled)	Ana-ana-bobon
+exe@80046214.7	(unlabelled)	Nastro di Shirabe
+exe@80046214.8	(unlabelled)	Mazzo di girasoli
+exe@80046214.9	(unlabelled)	Pelo di Ken-bo
+exe@80046214.10	(unlabelled)	Muta di serpente
+exe@80046214.11	(unlabelled)	Fiore giallo
+exe@80046214.12	(unlabelled)	Mais
+exe@80046214.13	(unlabelled)	Foto
+exe@80046214.14	(unlabelled)	Osso di balena
+
+exe@800462C8.0	(unlabelled)	Peschi al mattino o alla sera? Usa l'esca.
+
+exe@800462E4.0	(unlabelled)	Se non si vede bene quando abboccano, metti un galleggiante.
+
+exe@80046314.0	(unlabelled)	Per pescare a mezzogiorno, usa la mosca.
+
+exe@80046334.0	(unlabelled)	Una mosca speciale col pelo di Ken-bo. Punta al pesce grosso!
+
+exe@80046364.0	(unlabelled)	Attrezzatura
+
+exe@8004636C.0	(unlabelled)	Pescato estivo
+
+exe@8004637C.0	(unlabelled)	Iwana
+
+exe@80046384.0	(unlabelled)	Trota iridea
+
+exe@80046390.0	(unlabelled)	Yamame
+
+exe@80046398.0	(unlabelled)	Ho badato alla casa per la visita al cimitero. Perciò me le hanno comprate.
+exe@80046398.1	(unlabelled)	È pericolosa. I bambini non la devono toccare.
+exe@80046398.2	(unlabelled)	Con questi le formichine sono spacciate! È un po' da cattivi?
+exe@80046398.3	(unlabelled)	Con questa arriveranno un sacco d'insetti. È la mia acqua e zucchero speciale.
+exe@80046398.4	(unlabelled)	L'ho trovato vicino al mare. Che forma strana. Chi l'ha perso?
+exe@80046398.5	(unlabelled)	Di chi è il tesoro? Gioca a nascondino in fondo alla grotta da tanto.
+exe@80046398.6	(unlabelled)	L'ha perso Shirabe. Un bel nastrino rosso.
+exe@80046398.7	(unlabelled)	Un regalo di Shirabe. Girasoli belli vispi, ancora freschi.
+exe@80046398.8	(unlabelled)	Scusa, Ken-bo. D'inverno forse sentirai freddo solo lì.
+exe@80046398.9	(unlabelled)	È la prima che vedo. Si vede ancora tutta la forma del serpente.
+exe@80046398.10	(unlabelled)	Mettiamo questi bei fiori sotto pressa. Si chiamano botton d'oro.
+exe@80046398.11	(unlabelled)	Tanti chicchi lucidi, tutti in fila come si deve.
+exe@80046398.12	(unlabelled)	Per decenni in balia delle onde... Una cosa misteriosa lasciata da una balena.
+
+exe@80046614.0	(unlabelled)	Nel bosco, un lampo all'improvviso... Che spavento.
+exe@80046614.1	(unlabelled)	Non mi spavento più. Una macchina così... Beee!
+exe@80046614.2	(unlabelled)	Ero sicuro di aver fatto una posa un po' più bella...
+exe@80046614.3	(unlabelled)	Naso da maialino!
+exe@80046614.4	(unlabelled)	Al momento giusto: in posa!
+exe@80046614.5	(unlabelled)	Io e Shirabe, tutti e due. La foto è della zia.
+exe@80046614.6	(unlabelled)	Facevo volare l'aquilone e la zia è venuta a farmi la foto.
+exe@80046614.7	(unlabelled)	Davanti ai girasoli: in posa!
+exe@80046614.8	(unlabelled)	Ecco finalmente Lupo-kun. Però c'è qualcosa di strano?
+exe@80046614.9	(unlabelled)	Ciao a tutti. Torno in città.
+exe@80046614.10	(unlabelled)	Campanelle, giorno 1. Sono spuntati i fiori rosa.
+exe@80046614.11	(unlabelled)	Campanelle, giorno 2. Stanno proprio bene al sole.
+exe@80046614.12	(unlabelled)	Campanelle, giorno 3. Due fratellini viola, uno grande e uno piccolo.
+exe@80046614.13	(unlabelled)	Campanelle, giorno 4. Sono ancora in fiore, tutte vispe.
+exe@80046614.14	(unlabelled)	Campanelle, giorno 5. Chissà qual è la più bella?
+exe@80046614.15	(unlabelled)	Campanelle, giorno 6. Cantano tutte insieme.
+exe@80046614.16	(unlabelled)	Campanelle, giorno 7. Grandi ombrelli aperti verso il cielo immenso.
+exe@80046614.17	(unlabelled)	Campanelle, giorno 8. Fanno due chiacchiere sottovoce!
+exe@80046614.18	(unlabelled)	Campanelle, giorno 9. Fate le brave e sbocciate in tante l'anno prossimo, eh?
+
+hhon@5328.0	(unlabelled)	Macaone. Vive in tutto il Giappone e lo vedo anche dalle mie parti. Dicono che soffra un po' il freddo.
+hhon@5328.1	(unlabelled)	Macaone giallo. Che bruco strano! Dicono che adooora carote e prezzemolo, proprio le cose che a me non piacciono.
+hhon@5328.2	(unlabelled)	Macaone codalunga. Chissà perché quelli nati d'estate crescono più di quelli nati in primavera. Strano, eh, Codalunga?
+hhon@5328.3	(unlabelled)	Pavone cinese. In giapponese si chiama karasu-ageha, cioè macaone corvo. Con quelle ali verdi e blu! Poverino. Guardalo bene: com'è elegante!
+hhon@5328.4	(unlabelled)	Macaone muschiato. È un maschio, ma è più elegante della femmina e si mette pure il profumo. Mi impegnerò anch'io.
+hhon@5328.5	(unlabelled)	Codazzurra. Appena nato ha strisce gialloverdi. Poi diventano azzurre sotto i tuoi occhi... Il sole gli cambia tutto il vestito!
+hhon@5328.6	(unlabelled)	Macaone Mikado. Dicono che viva anche in India e nello Sri Lanka. Vorrei andarci. Ma dove sono quei paesi?
+hhon@5328.7	(unlabelled)	Cavolaia. Il bruco adora i cavoli! Mangia e mangia, e lo trovi dappertutto.
+hhon@5328.8	(unlabelled)	Colia gialla. Se lo guardi bene, quell'orlino rosa è carino. Sembra una femminuccia!
+hhon@5328.9	(unlabelled)	Vanessa atalanta. Sta ferma tutto il giorno e si muove la sera. Le piace fare tardi.
+hhon@5328.10	(unlabelled)	Vanessa C-bianca. Che ali tutte a gobbe! Le altre cho, le farfalle, non le hanno. Neanche un cho-ttino!
+hhon@5328.11	(unlabelled)	Ammiraglio blu. Le sue belle ali blu lapislazzulo hanno il colore del cielo di notte nella valle dello zio.
+hhon@5328.12	(unlabelled)	Vanessa io. Quattro occhi sulle ali e due veri fanno sei occhi. Mi si ingarbuglia la testa.
+hhon@5328.13	(unlabelled)	Grande imperatore viola. Grande, colorato e proprio bello. Il re delle farfalle del Giappone!
+hhon@5328.14	(unlabelled)	Limenite del pioppo. Vive nei posti freschi, anche in alta montagna, e gli piace prendere il sole.
+hhon@5328.15	(unlabelled)	Licena di Loomis. Per colpa dei pesticidi, sempre meno, e presto neanche una? Non lo permetterò mai e poi mai!
+hhon@5328.16	(unlabelled)	Tecla verde. Dicono che abbia fino a cento parenti diversi in tutto il mondo. Questa è una di loro.
+hhon@5328.17	(unlabelled)	Licena pallida. Il suo marchio sono le macchie da leopardo sulle ali. Nelle isole del sud ce ne sono tante. È cresciuta mangiando foglie di acetosella.
+hhon@5328.18	(unlabelled)	Licena codacorta (tsubame-shijimi, licena rondine). Colore da rondine, coda biforcuta da rondine sulle ali, però non migra.
+hhon@5328.19	(unlabelled)	Tigre castana. Quando arriva la sua stagione, migra come un uccello. È un tipo un po' strano.
+hhon@5328.20	(unlabelled)	Satiride bruno. Dicono che preferisca le nuvole al sole. Anche a me non piace quando fa troppo caldo.
+hhon@5328.21	(unlabelled)	Farfalla tengu. Quel bernoccolo è come il naso di un tengu. E con quel vestito da foglia secca inganna i nemici. Un vero mantello invisibile!
+hhon@5328.22	(unlabelled)	Esperide verde. Belle ali, pancia grossa e occhioni. Mi piace quel luccichio da metallo!
+hhon@5328.23	(unlabelled)	Cervo volante Miyama ♂. La linfa di faggio e quercia seghettata è il suo piatto preferito! Ha la testa a punta tutta strana...
+hhon@5328.24	(unlabelled)	Cervo volante gigante ♂. Dici cervo volante e pensi a lui! Diventa grosso ed è fortissimo! Il Reee dei cervi volanti!
+hhon@5328.25	(unlabelled)	Cervo volante piatto. Si riconosce dal dentone più interno sulle corna. Nero lucido, che forza...
+hhon@5328.26	(unlabelled)	Cervo volante minore. È proprio piccolino, ma ogni tanto uno supera i 5 centimetri!
+hhon@5328.27	(unlabelled)	Cervo volante a sega ♂. Sembra proprio una sega! Le corna seghettate sono il suo marchio.
+hhon@5328.28	(unlabelled)	Cervo zamperosse. Adora la linfa del salice. Si posa sui rami e, se scuoti l'albero, cade.
+hhon@5328.29	(unlabelled)	Cervo volante oni. È piccolo e carino. Forse quelle corna corte somigliano a quelle di un oni?
+hhon@5328.30	(unlabelled)	Scarabeo rinoceronte ♂. Combatte con un corno solo e ha una forza incredibile. I cervi volanti gli fanno un baffo.
+hhon@5328.31	(unlabelled)	Lucciola Heike. Fa luce tutta la vita, già da uovo e poi da larva. Una luce strana, che a toccarla non scotta. La lucciola dell'estate.
+hhon@5328.32	(unlabelled)	Damigella di fiume. Vive lungo i fiumi di montagna. Ali di tutti i colori: arancioni, trasparenti, marroni.
+hhon@5328.33	(unlabelled)	Libellula antica. Dicono che ci sia da tanto, tanto tempo, fin dall'epoca dei fossili. Incredibile!
+hhon@5328.34	(unlabelled)	Gonfo di montagna. Nasce giù a valle, dove i fiumi grandi scorrono lenti. In estate sale fino in cima ai monti.
+hhon@5328.35	(unlabelled)	Oniyanma. La più grande libellula del Giappone. Fa paura, mangia perfino le api! Se ti morde, fa male.
+hhon@5328.36	(unlabelled)	Imperatore argentato. Tutto intorno allo stagno è territorio suo. Bella prepotente, per essere una libellula.
+hhon@5328.37	(unlabelled)	Libellula del sale. All'inizio ha il corpo color paglia. Crescendo si copre di polvere bianca, come una spolverata di sale.
+hhon@5328.38	(unlabelled)	Libellula rossa estiva. Quando è grande diventa tutta rossa dalla testa alla coda. La libellula del colore del tramonto.
+hhon@5328.39	(unlabelled)	Libellula sopracciglio. Sembra una libellula qualsiasi, ma da vicino ha proprio le sopracciglia. Che sorpresa!
+hhon@5328.40	(unlabelled)	Libellula farfalla (cho-tonbo). È una libellula. Perché cho, cioè farfalla? Nome strano per una libellula strana, e pure cho-mini, superpiccola.
+hhon@5328.41	(unlabelled)	Locusta sovrana. Salta decine di volte la sua altezza. Che forza! Ma in sciame fa danni e rovina i campi.
+hhon@5328.42	(unlabelled)	Kutsuwamushi. Nelle radure erbose del bosco, solo i maschi fanno gacha-gacha.
+hhon@5328.43	(unlabelled)	Kusakiri. Gli piacciono i prati umidi. Di notte canta un lungo jiiii senza fermarsi.
+hhon@5328.44	(unlabelled)	Umaoi. Il suo zuii-cho sembra il verso di chi incita il cavallo. Dicono che per questo lo chiamino Umaoi, cioè conducente di cavalli.
+hhon@5328.45	(unlabelled)	Kirigirisu. Gli piacciono cose come porri e cetrioli. Col caldo del giorno canta gii-chon.
+hhon@5328.46	(unlabelled)	Grillo Enma. Ha un nome che fa paura: Enma, il re dell'inferno. Però in autunno ha una voce fresca: koro-koro-rii-rii.
+hhon@5328.47	(unlabelled)	Kusahibari. D'estate di giorno, d'autunno di notte. Canta piano: firiririri.
+hhon@5328.48	(unlabelled)	Suzumushi. Prima si chiamava Matsumushi, adesso Suzumushi. Quale nome gli piacerà di più?
+hhon@5328.49	(unlabelled)	Matsumushi. Prima si chiamava Suzumushi, adesso Matsumushi. Che confusione fra quei due.
+hhon@5328.50	(unlabelled)	Nii-nii-zemi. I tronchi dei ciliegi sono i suoi preferiti. Ha un canto un po' strano: chiii-iii.
+hhon@5328.51	(unlabelled)	Abura-zemi. Canta a più non posso, col chiasso dell'olio, abura, che frigge. Caldo doppio, piena estate.
+hhon@5328.52	(unlabelled)	Ezo-zemi. Gli piacciono pini e cedri. Sta a testa in giù sul tronco e fa un giii basso.
+hhon@5328.53	(unlabelled)	Higurashi. Gli piacciono i boschetti in ombra. La sera fa kana-kana-kana, tutto triste.
+hhon@5328.54	(unlabelled)	Min-min-zemi. Min-min-min-min, canta e canta, ma vive solo due settimane. Min-min-min-min... Che tristezza.
+hhon@5328.55	(unlabelled)	Tsukutsuku-boshi. Nella seconda metà di agosto ne escono tante. Perciò è la cicala che annuncia l'autunno.
+hhon@5328.56	(unlabelled)	Cervo volante Miyama ♀. Anche le femmine si danno da fare. Depongono le uova, così l'anno prossimo ci saranno altri cervi volanti. Brave!
+hhon@5328.57	(unlabelled)	Cervo volante gigante ♀. Non ha le corna grosse, ma a grandezza del corpo non si fa battere dagli altri maschi!
+hhon@5328.58	(unlabelled)	Cervo volante a sega ♀. Anche se è piccola, si è data da fare per due o tre anni dentro un tronco marcio, da uovo a insetto adulto.
+hhon@5328.59	(unlabelled)	Scarabeo rinoceronte ♀. La femmina è piccola, senza corno, e quindi debole. A prima vista sembra uno scarabeo qualsiasi.
+hhon@5328.60	(unlabelled)	Vuoto
+
+hhon@6874	[SEL]	Cancellarlo? | Sì | No
+
+musi@2C.0	(unlabelled)	In attesa
+musi@2C.1	(unlabelled)	A riposo
+musi@2C.2	(unlabelled)	Avanza
+musi@2C.3	(unlabelled)	Arretra
+musi@2C.4	(unlabelled)	Presa
+musi@2C.5	(unlabelled)	Spingono entrambi
+musi@2C.6	(unlabelled)	P1 spinge
+musi@2C.7	(unlabelled)	P2 spinge
+musi@2C.8	(unlabelled)	Spinta MAX
+musi@2C.9	(unlabelled)	Di lato
+musi@2C.10	(unlabelled)	Tecnica
+musi@2C.11	(unlabelled)	Subisce danni
+musi@2C.12	(unlabelled)	Spinta subita MAX
+musi@2C.13	(unlabelled)	Buchikamashi
+musi@2C.14	(unlabelled)	Tsuppari
+musi@2C.15	(unlabelled)	Utchari
+musi@2C.16	(unlabelled)	Gaburiyori
+musi@2C.17	(unlabelled)	Spirito combattivo
+musi@2C.18	(unlabelled)	Uwatenage
+musi@2C.19	(unlabelled)	Brainbuster
+musi@2C.20	(unlabelled)	Hikiotoshi
+musi@2C.21	(unlabelled)	Susoharai
+musi@2C.22	(unlabelled)	Sukuinage
+musi@2C.23	(unlabelled)	Tsuridashi
+musi@2C.24	(unlabelled)	Ashihiki
+musi@2C.25	(unlabelled)	Ribaltamento
+musi@2C.26	(unlabelled)	Abisetaoshi
+musi@2C.27	(unlabelled)	Tsukidashi
+musi@2C.28	(unlabelled)	Sabaori
+musi@2C.29	(unlabelled)	Harite
+musi@2C.30	(unlabelled)	Forbici della mantide
+musi@2C.31	(unlabelled)	Colpo della mantide
+
+musi@348.0	(unlabelled)	{G:47}: tocca l'insetto
+
+musi@358.0	(unlabelled)	Debole
+musi@358.1	(unlabelled)	Forte
+musi@358.2	(unlabelled)	Re
+
+musi@4	[SEL]	Liberare l'insetto? | Sì | No
+
+tako@4	[SEL]	Smetti di volare | Cambia aquilone
+
+tako@440.0	(unlabelled)	È caduto!
+
+title@7A78.0	(unlabelled)	Sì | No
+
+zukan@32E8	[SEL]	Scrivere sul diario e andare a dormire? | Sì | No
+
+exe@code:80037544	(unlabelled)	Preso {month}/{day}
+
+exe@code:80037698	(unlabelled)	Data preparazione
+
+exe@code:800377F8	(unlabelled)	VS
+
+title@code:8007BB60	(unlabelled)	{day} agosto
+
+title@code:8007C8EC	(unlabelled)	) / )
+
+title@code:80080484	(unlabelled)	/31 / 0 / %
+
+title@sjis:188	(unlabelled)	Ricordi di Boku {slot} - {day} agosto

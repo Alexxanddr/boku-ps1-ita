@@ -580,7 +580,26 @@
   stato di prova con quattro pagine nello storico.
 - Suite Python: 1810 passati, 256 saltati. Ruff è passato.
 
-## Prossima fase · Testi di sistema
+## 8 dicembre 2026 · Lotto 33, testi di sistema completati
 
-Riparti da `translation/days/arrays.txt`. La base inglese contiene
-314 righe per menu, comandi e altri testi di sistema.
+- Completate tutte le 314 righe di `poc-it/dialoghi/arrays.txt`.
+  Verificati ID, ordine, glifi espliciti, segnaposto, opzioni e pause.
+  La build ha inserito 281 righe di sistema. Le 33 segnalazioni del lint
+  riguardano righe tradotte senza un percorso di visualizzazione nella
+  versione originale (`musi@2C.0–31` ed `exe@code:80037698`). Zero errori.
+- Verificati nel BIN i tre glifi numerici di `exe@80029AFC.0` e i segmenti
+  Shift-JIS a slot e giorno dinamici di `title@sjis:188`. Il formato
+  `{month}/{day}` di `exe@code:80037544` segue l'ordine del renderer.
+  Dopo la rilocazione rimangono 142 byte nello spazio riservato agli array.
+- In PCSX-ReARMed r26 con BIOS HLE, verificati il flusso di caricamento,
+  la data del salvataggio, i comandi, i testi della borsa, il quaderno
+  degli insetti e il relativo elenco, e la conferma del diario.
+- La build ha impaginato 2983 righe senza rifiuti. PPF e xdelta riproducono
+  il BIN byte per byte dal dump verificato. SHA-1
+  `95b0a66041a75fb6df770e9248a2b1ba0a5231ce`.
+- Suite Python: 1810 passati, 256 saltati. Ruff è passato.
+
+## Prossima fase · Scritte nelle immagini
+
+Restano 207 stringhe grafiche in `translation/textures/`, oltre ai
+sottotitoli di `translation/clips.txt` e `translation/movies.txt`.
