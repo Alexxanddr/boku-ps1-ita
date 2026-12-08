@@ -1,7 +1,4 @@
-"""The two front documents as GitHub renders them (PLAN `DOC-02`): every relative link and
-image of `README.md` and `TECHNICAL.md` names a tracked file, every `#anchor` a heading of its
-own document, the README's screenshots are exactly the files `./make.sh screenshots` writes, and
-what the README says has been released agrees with its table of versions."""
+"""Check relative links, anchors and the Italian and English screenshot galleries."""
 
 from __future__ import annotations
 
@@ -21,6 +18,7 @@ RELEASES = "../../releases"
 """The repository's Releases page, from a file GitHub shows at `<repo>/blob/<branch>/`: the
 one link that leaves the tree, so that the README names no owner or host."""
 SHOTS_DIR = "docs/screenshots"
+ITALIAN_SHOTS_DIR = f"{SHOTS_DIR}/italiano"
 PICTURES = (".png", ".jpg", ".jpeg", ".gif", ".webp", ".bmp", ".tim")
 PICTURE_HOMES = (SHOTS_DIR + "/",)
 """Where a picture may be tracked (CLAUDE.md § "This repo is public"). An English redraw of a
@@ -60,17 +58,25 @@ def test_every_relative_link_names_a_tracked_file_or_a_heading(name):
     assert not broken, f"{name}.md: {broken}"
 
 
-def test_the_readme_shows_the_screenshots_the_verb_writes_and_no_others():
+def test_the_technical_gallery_shows_the_english_screenshots_the_verb_writes():
     written = [f"{SHOTS_DIR}/{shot}.png" for shot in libretro_tool("screenshots").SHOTS]
-    shown = [attribute(tag, "src") for tag in IMAGE.findall(document("README"))]
-    assert shown == written, "the README's images are not ./make.sh screenshots' files, in order"
-    tracked = sorted(path for path in tracked_files() if path.startswith(SHOTS_DIR + "/"))
+    shown = [attribute(tag, "src") for tag in IMAGE.findall(document("TECHNICAL"))]
+    assert shown == written
+    tracked = sorted(path for path in tracked_files() if path.rsplit("/", 1)[0] == SHOTS_DIR)
     assert tracked == sorted(written), f"{SHOTS_DIR}/ does not hold exactly what the verb writes"
 
 
-def test_every_screenshot_has_alt_text_and_is_the_cores_frame_scaled_whole():
+def test_the_readme_shows_all_the_italian_screenshots():
+    tracked = sorted(path for path in tracked_files() if path.startswith(ITALIAN_SHOTS_DIR + "/"))
+    shown = sorted(attribute(tag, "src") for tag in IMAGE.findall(document("README")))
+    assert shown
+    assert shown == tracked
+
+
+@pytest.mark.parametrize("name", ("README", "TECHNICAL"))
+def test_every_screenshot_has_alt_text_and_is_the_cores_frame_scaled_whole(name):
     scale = libretro_tool("screenshots").SCALE
-    for tag in IMAGE.findall(document("README")):
+    for tag in IMAGE.findall(document(name)):
         src = attribute(tag, "src")
         assert len(attribute(tag, "alt")) > 40, f"{src}: no alt text that describes the screen"
         shot = read_png((REPO_ROOT / src).read_bytes())
@@ -89,7 +95,7 @@ def test_every_screenshot_has_alt_text_and_is_the_cores_frame_scaled_whole():
         ), f"{src}: not scaled by whole pixels (columns)"
 
 
-def test_the_only_pictures_tracked_are_the_readmes_screenshots():
+def test_the_only_pictures_tracked_are_in_the_screenshots_directory():
     pictures = [path for path in tracked_files() if path.lower().endswith(PICTURES)]
     stray = [path for path in pictures if not path.startswith(PICTURE_HOMES)]
     assert not stray, f"pictures tracked outside {PICTURE_HOMES} (CLAUDE.md): {stray}"

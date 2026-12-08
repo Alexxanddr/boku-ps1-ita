@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The README's screenshots, shot on Beetle PSX from the built image (PLAN `DOC-02`).
+"""The English reference screenshots, shot on Beetle PSX from the built image (PLAN `DOC-02`).
 
     ./make.sh screenshots                 # build/days -> docs/screenshots/*.png
     ./make.sh screenshots --only diary --out work/screenshots
@@ -10,8 +10,8 @@ conversation -- the two encyclopedias and the picture diary, each entered with
 `field.mode_set`. Each is the core's own frame, every pixel `SCALE` x `SCALE`.
 
 Run it after what the screens show changes, and commit what it writes: the same build gives
-the same bytes. `tests/test_docs.py` keeps `SHOTS`, the tracked files and the README's images
-in step, and CLAUDE.md § "This repo is public" says why these pictures are tracked at all.
+the same bytes. `tests/test_docs.py` keeps `SHOTS`, the tracked files and the TECHNICAL.md
+gallery in step.
 
 Needs Beetle's core and BIOS (emulator_paths.py) and a `./make.sh build-days` build: what is
 shot is that build, whatever `translation/` says by now. Exit 0; 2 without the build; 11 if a
@@ -57,7 +57,7 @@ MOVIE, MOVIE_FRAME = "M27", 1160
 """The opening, at an STR frame of the narrator's second sentence."""
 CONVERSATION_AT = 5850
 SHOTS = ("title", "movie", "conversation", "insect-book", "kite-book", "diary")
-"""The files written, `<name>.png`, in the order the README shows them."""
+"""The files written, `<name>.png`, in the order TECHNICAL.md shows them."""
 BOOKS = {"insect-book": INSECT_MODE, "kite-book": KITE_MODE}
 
 

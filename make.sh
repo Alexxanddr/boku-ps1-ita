@@ -147,7 +147,7 @@ usage: ./make.sh <verb> [arguments]
   movie-review [MOVIE...]       every cue at its first, middle and last frame on Beetle, and an
                                 MP4 with the narration, from build/days -> work/movie-review/
                                 index.html (tools/libretro/movie_review.py --help)
-  screenshots [arguments]       the README's screenshots, one screen of each kind the patch
+  screenshots [arguments]       English reference screenshots, one screen of each kind the patch
                                 translates, from build/days on Beetle -> docs/screenshots/
                                 (tools/libretro/screenshots.py --help)
   epilogue-review [N...]        the five epilogues on Beetle from build/days: when each

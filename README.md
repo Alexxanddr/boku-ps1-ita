@@ -3,7 +3,6 @@
 Traduzione italiana di *Boku no Natsuyasumi* per il disco giapponese PlayStation
 SCPS-10088. La versione 1.0.0 include dialoghi, testi di sistema, diario
 illustrato, scritte grafiche e sottotitoli per i filmati e i clip vocali.
-Le voci originali rimangono in giapponese.
 
 ## Come giocare in italiano
 
@@ -50,16 +49,34 @@ chdman extractcd -i "gioco.chd" -o "gioco.cue" -ob "gioco.bin"
   sia accanto all'IMG con il nome esatto del punto 2. Se il gioco parte in
   giapponese, controlla di avere aperto il CUE della patch.
 
-| File | SHA-1 atteso |
+## Come riconoscere la versione
+
+Confronta lo SHA-1 del tuo BIN o IMG originale con la prima colonna degli
+hash. Dopo aver applicato la patch, confronta l’IMG con la seconda.
+
+| versione | SHA-1 del dump originale | SHA-1 dell'immagine patchata |
+| --- | --- | --- |
+| v1.0.0 | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` | `7a6e8ad333716b87e3a50d236647dfe536be044d` |
+
+## Schermate della versione italiana
+
+| Menu del titolo | Opzioni |
 | --- | --- |
-| BIN o IMG originale | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` |
-| IMG patchato con la versione 1.0.0 | `7a6e8ad333716b87e3a50d236647dfe536be044d` |
+| <img src="docs/screenshots/italiano/titolo.png" width="320" alt="Menu del titolo in italiano, con Nuova partita, Continua, Ricordi d’estate e Opzioni."> | <img src="docs/screenshots/italiano/opzioni.png" width="320" alt="Menu delle opzioni in italiano, con le impostazioni per testo, audio e vibrazione."> |
+| **Sottotitoli dell’apertura** | **Enciclopedia degli insetti** |
+| <img src="docs/screenshots/italiano/sottotitoli.png" width="320" alt="Fotogramma dell’apertura con un sottotitolo italiano nella parte bassa dello schermo."> | <img src="docs/screenshots/italiano/enciclopedia.png" width="320" alt="Pagina dell’enciclopedia con l’illustrazione di una farfalla e la descrizione in italiano."> |
 
 ## Dove è stata provata
 
 Le build italiane sono state provate con Beetle PSX e PCSX-ReARMed. Sulla
 build 1.0.0 sono stati ricontrollati campioni dei sottotitoli in PCSX-ReARMed
 r26. Il [file di avanzamento](italiano/PROGRESS.md) elenca le verifiche per lotto.
+
+## A chi si rivolge
+
+La patch è per chi vuole giocare all’originale PS1 con il testo in italiano.
+Le voci rimangono in giapponese. L’adattamento conserva pause, opzioni e
+diramazioni, con l’impaginazione adattata al testo italiano.
 
 ## Come nasce la traduzione
 
@@ -88,14 +105,3 @@ Strumenti, script e patch assembly sono sotto licenza [MIT](LICENSE).
 L'adattamento italiano dei testi è sotto licenza [CC BY-SA 4.0](LICENSE-translation).
 Accompagna le patch con gli hash, le istruzioni, l'attribuzione e la licenza dei
 testi. *Boku no Natsuyasumi* è © Sony Interactive Entertainment.
-
-<details>
-<summary>Schermate della traduzione inglese di riferimento</summary>
-
-| | |
-|---|---|
-| <img src="docs/screenshots/title.png" width="320" alt="Schermata del titolo con il logo giapponese sul cielo estivo e il menu della patch inglese in basso."><br>Il menu del titolo. | <img src="docs/screenshots/movie.png" width="320" alt="Fotogramma dell'introduzione con rampicanti verdi in controluce e due righe di sottotitoli inglesi."><br>L'introduzione. |
-| <img src="docs/screenshots/conversation.png" width="320" alt="La famiglia di Boku arriva a casa dello zio, con la prima battuta del padre nella fascia dei dialoghi."><br>Il dialogo d'arrivo. | <img src="docs/screenshots/insect-book.png" width="320" alt="Enciclopedia degli insetti aperta su una farfalla, con foto, apertura alare e descrizione in inglese."><br>L'enciclopedia degli insetti. |
-| <img src="docs/screenshots/kite-book.png" width="320" alt="Enciclopedia degli aquiloni aperta alla scheda dell'aquilone quadrato, con istruzioni in inglese."><br>L'enciclopedia degli aquiloni. | <img src="docs/screenshots/diary.png" width="320" alt="Diario illustrato del primo agosto con i disegni di Boku e il testo della traduzione inglese."><br>Il diario illustrato. |
-
-</details>
