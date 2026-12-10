@@ -267,7 +267,7 @@ CAGE_DATE_Y equ (CAGE_SIZE_Y + CAGE_SIZE_Y - CAGE_NAME_Y)
 ; dead retail code, not a site with a stock claim to check, and restating it would put the
 ; executable's bytes in the repo.
 WALKER_ISLAND     equ DEBUG_FONT_SPLIT
-WALKER_ISLAND_END equ DEBUG_FONT_ISLAND_END
+WALKER_ISLAND_END equ 0x80022430   ; remaining dbg_font_init bytes are used by field_stick.asm
 
 .if ORIGINAL == 0
 .org WALKER_ISLAND

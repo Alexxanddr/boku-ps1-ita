@@ -30,6 +30,22 @@ la sezione di conversione qui sotto.
 Il pacchetto contiene anche una patch `.ppf` per chi ha già uno strumento PPF.
 Scegli un solo formato. Entrambi producono la stessa immagine.
 
+### Comandi con lo stick sinistro
+
+Il supporto analogico è incluso nelle build dai sorgenti aggiornati. Il
+pacchetto 1.0.0 indicato sopra usa i comandi originali. Per ottenere una build
+con lo stick sinistro, segui la [guida a build e test](italiano/VERIFICA.md).
+
+Con un DualShock in modalità analogica, muovi lo stick sinistro per camminare
+nella direzione desiderata e tieni premuto **✕** per correre mentre sterzi.
+Quando cambia l’inquadratura, tenere lo stick inclinato mantiene la direzione
+di marcia. Riporta lo stick al centro per orientarti rispetto alla nuova
+inquadratura. Il D-pad e i comandi originali restano disponibili.
+
+Dopo aver aggiornato l’immagine, avviala da zero e riprendi dal menu **Continua**
+usando la Memory Card. Gli stati rapidi di build precedenti possono ripristinare
+anche il vecchio codice dei comandi.
+
 ### Se il tuo file è in formato CHD
 
 Usa [`chdman`, incluso in MAME](https://docs.mamedev.org/tools/chdman.html#extractcd).

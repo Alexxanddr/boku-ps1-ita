@@ -93,6 +93,7 @@ VOICE_SHOW_ISLAND_END equ 0x80037524
 .include "voice.asm"
 .include "walkers.asm"
 .include "movie.asm"
+.include "field_stick.asm"
 
 ; ---- the heap's first byte ---------------------------------------------------------------
 ; 0x80068AF0 is the bump pointer itself (`main` zeroes from its initial value up). Starting it
