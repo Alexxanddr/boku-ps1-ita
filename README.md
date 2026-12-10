@@ -1,7 +1,7 @@
 # Boku no Natsuyasumi · Patch italiana
 
 Traduzione italiana di *Boku no Natsuyasumi* per il disco giapponese PlayStation
-SCPS-10088. La versione 1.0.0 include dialoghi, testi di sistema, diario
+SCPS-10088. La patch include dialoghi, testi di sistema, diario
 illustrato, scritte grafiche e sottotitoli per i filmati e i clip vocali.
 
 ## Come giocare in italiano
@@ -11,9 +11,9 @@ giapponese **SCPS-10088**, con una traccia `MODE2/2352`. Se hai una coppia
 BIN/CUE, il BIN è il file a cui applicare la patch. Per un file `.chd`, vedi
 la sezione di conversione qui sotto.
 
-1. Scarica ed estrai tutto il [pacchetto della patch italiana 1.0.0](https://github.com/Alexxanddr/boku-ps1-ita/releases/download/v1.0.0/boku-ps1-ita-v1.0.0.zip).
+1. Scarica ed estrai tutto il [pacchetto della patch italiana 1.1.0](https://github.com/Alexxanddr/boku-ps1-ita/releases/download/v1.1.0/boku-ps1-ita-v1.1.0.zip).
 2. Metti **una copia** del tuo BIN o IMG nella cartella estratta e chiamala
-   `Boku no Natsuyasumi (Japan) [T-It boku-ps1 v1.0.0].img`.
+   `Boku no Natsuyasumi (Japan) [T-It boku-ps1 v1.1.0].img`.
    Conserva il file originale in un'altra cartella. Se le estensioni sono
    nascoste, rendile visibili per evitare un doppio suffisso come `.img.bin`.
 3. Scarica e apri [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
@@ -32,9 +32,7 @@ Scegli un solo formato. Entrambi producono la stessa immagine.
 
 ### Comandi con lo stick sinistro
 
-Il supporto analogico è incluso nelle build dai sorgenti aggiornati. Il
-pacchetto 1.0.0 indicato sopra usa i comandi originali. Per ottenere una build
-con lo stick sinistro, segui la [guida a build e test](italiano/VERIFICA.md).
+Il supporto analogico è incluso a partire dalla patch italiana 1.1.0.
 
 Con un DualShock in modalità analogica, muovi lo stick sinistro per camminare
 nella direzione desiderata e tieni premuto **✕** per correre mentre sterzi.
@@ -72,6 +70,7 @@ hash. Dopo aver applicato la patch, confronta l’IMG con la seconda.
 
 | versione | SHA-1 del dump originale | SHA-1 dell'immagine patchata |
 | --- | --- | --- |
+| v1.1.0 | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` | `25a5cbe5baccd27a24b2c8ce7789c6f692fec389` |
 | v1.0.0 | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` | `7a6e8ad333716b87e3a50d236647dfe536be044d` |
 
 ## Schermate della versione italiana
@@ -86,7 +85,9 @@ hash. Dopo aver applicato la patch, confronta l’IMG con la seconda.
 
 Le build italiane sono state provate con Beetle PSX e PCSX-ReARMed. Sulla
 build 1.0.0 sono stati ricontrollati campioni dei sottotitoli in PCSX-ReARMed
-r26. Il [file di avanzamento](italiano/PROGRESS.md) elenca le verifiche per lotto.
+r26. I comandi analogici della 1.1.0 sono stati provati con DuckStation e
+PCSX-ReARMed. Il [file di avanzamento](italiano/PROGRESS.md) elenca le verifiche
+per lotto.
 
 ## A chi si rivolge
 
