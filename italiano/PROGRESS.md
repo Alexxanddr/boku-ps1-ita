@@ -2,7 +2,7 @@
 
 > Registro tecnico in ordine cronologico, con possibili anticipazioni. Per sapere
 > cosa contiene lo ZIP consulta le [novità](../CHANGELOG.md). Per le prove più
-> recenti vedi la [revisione linguistica](REVISIONE.md) e le [scritte di avvio](#scritte-di-avvio).
+> recenti vedi il [collaudo della 1.1.1](#collaudo-della-111) e la [revisione linguistica](REVISIONE.md).
 
 ## 3 dicembre 2026 · PoC del giorno 1
 
@@ -809,3 +809,26 @@ ora 3.408 testi, di cui 303 nelle texture.
 - Applicate separatamente le patch locali PPF e xdelta al dump originale.
   Entrambe hanno riprodotto byte per byte l'immagine collaudata con SHA-1
   `655a2ea296b0c9f6fc49e91efd244935a983e95d`.
+
+## Collaudo della 1.1.1
+
+26 dicembre 2026 · [Release](https://github.com/Alexxanddr/boku-ps1-ita/releases/tag/v1.1.1)
+
+- Compilazione pulita da `52d0426`. Le patch XDelta e PPF estratte dallo ZIP
+  e applicate separatamente al disco originale riproducono byte per byte
+  l’immagine con SHA-1 `655a2ea296b0c9f6fc49e91efd244935a983e95d`.
+- PCSX-ReARMed via libretro, BIOS HLE. Per ciascun formato, 11.400 fotogrammi
+  dall’avvio alle opzioni coincidono con il riferimento delle scritte di avvio.
+  Verificati anche i comandi del DualShock in modalità analogica e la croce
+  direzionale.
+- Avvio da zero e caricamento dello stesso salvataggio del giorno 22 dalla
+  Memory Card su 1.1.0 e sulle due immagini 1.1.1. Coincidono giorno, ora,
+  mappa, posizione e fotogramma dopo il caricamento.
+- Prove mirate con salvataggi e condizioni di gioco controllate. Confrontate
+  241 catture con quelle della [revisione integrale](REVISIONE.md), senza
+  differenze di pixel. Coperti tutti i 43 intervalli dei filmati, le 46 clip
+  vocali e campioni di dialoghi, scelte, diario e interfaccia. Il collaudo
+  non comprende una partita continua di 31 giorni.
+- Suite Python con armips e scheda del giorno 22. Superati 1.913 test,
+  saltati 190 per risorse assenti o prove opzionali. Il controllo dei testi
+  conferma zero errori e i 33 avvisi noti per voci irraggiungibili.

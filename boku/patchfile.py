@@ -498,29 +498,27 @@ def _italian_readme(manifest: dict) -> str:
         )
 
     if xdelta:
-        how = f"""APPLICA LA PATCH CON DELTA PATCHER
+        how = f"""INSTALLAZIONE
 
-  Scarica Delta Patcher per Windows, macOS o Linux da
-  https://github.com/marco-calautti/DeltaPatcher/releases
+  Delta Patcher — https://github.com/marco-calautti/DeltaPatcher/releases
 
-  1. Apri Delta Patcher. In "Original file" scegli la copia del BIN o IMG.
-     In "XDelta patch" scegli questo file estratto dallo ZIP.
+  1. Estrai lo ZIP. In "Original file" seleziona una copia del BIN o IMG
+     originale. In "XDelta patch" seleziona il file seguente.
 
      {xdelta["file"]}
 
-  2. Attiva "Backup original file" e lascia attiva "Checksum validation".
-     Premi "Apply patch" e attendi la conferma.
+  2. Attiva "Backup original file" e "Checksum validation", quindi
+     premi "Apply patch".
 
-  3. Nella cartella della copia cerca il nuovo file con PATCHED nel nome,
-     per esempio giocoPATCHED.bin. Mostra le estensioni dei file e rinomina
-     solo il nuovo file usando il nome completo qui sotto.
+  3. Rinomina il file con PATCHED nel nome usando il nome completo
+     qui sotto, estensione compresa.
 
      {result["name"]}
 """
         if ppf:
             how += """
-  Il file .ppf è un'alternativa per chi usa già un programma PPF. Le due
-  patch danno lo stesso risultato. Applicane una sola.
+  La patch PPF è alternativa a XDelta. Applica un solo formato e lascia
+  il file .ppf fuori dalla cartella dell'immagine già tradotta.
 """
     else:
         how = f"""APPLICA LA PATCH PPF
@@ -541,6 +539,7 @@ def _italian_readme(manifest: dict) -> str:
         game=manifest["game"],
         tool=manifest["tool"],
         source_name=original["name"],
+        original_sha1=original["sha1"],
         image_name=result["name"],
         cue_name=cue_name,
         how=how,

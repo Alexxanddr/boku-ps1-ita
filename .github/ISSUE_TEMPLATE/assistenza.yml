@@ -4,29 +4,28 @@ body:
   - type: markdown
     attributes:
       value: |
-        Consulta le [domande frequenti](https://github.com/Alexxanddr/boku-ps1-ita#domande-frequenti) e usa un titolo senza spoiler.
+        Consulta la [guida all’installazione](https://github.com/Alexxanddr/boku-ps1-ita#come-giocare-in-italiano) e usa un titolo senza spoiler.
         La segnalazione è pubblica. Ometti dati personali e non allegare il gioco, il BIOS o salvataggi.
   - type: input
     id: versione
     attributes:
-      label: Quale versione stai usando?
-      description: Puoi indicare il nome dello ZIP o scrivere che non lo sai.
-      placeholder: boku-ps1-ita-v1.1.0-guida.zip
+      label: Versione della patch o nome dello ZIP
+      placeholder: boku-ps1-ita-v1.1.1.zip
   - type: textarea
     id: ambiente
     attributes:
-      label: Con quali programmi e file?
-      description: Se li conosci, indica sistema operativo, emulatore, programma per applicare la patch, versioni e formato del disco.
+      label: Sistema, emulatore e formato del disco
+      description: Includi le versioni dei programmi, se disponibili.
       placeholder: Windows 11, DuckStation, Delta Patcher, BIN e CUE
   - type: textarea
     id: problema
     attributes:
-      label: Che cosa è successo?
-      description: Indica i passaggi seguiti, dove ti sei fermato e il risultato che ti aspettavi. Per la guida basta il titolo del passaggio e il tuo dubbio.
+      label: Descrizione del problema
+      description: Indica i passaggi per riprodurlo e il risultato atteso. Per la documentazione cita la sezione interessata.
     validations:
       required: true
   - type: textarea
     id: errore
     attributes:
-      label: Vedi un messaggio di errore?
-      description: Se presente, copia il messaggio dopo aver rimosso nomi utente e percorsi privati. Puoi aggiungere lo SHA-1 del BIN o IMG.
+      label: Messaggio di errore e SHA-1 del BIN o IMG
+      description: Rimuovi nomi utente e percorsi privati dai log.

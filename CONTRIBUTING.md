@@ -1,90 +1,44 @@
-# Come contribuire alla versione italiana
+# Contribuire alla traduzione italiana
 
-Puoi aiutare anche senza conoscere Git o Python. Se un passaggio della
-[guida](README.md) ti ha messo in difficoltà, indica dove ti sei fermato
-e che cosa ti aspettavi di vedere.
+## Segnalazioni
 
-## Segnalare un problema o proporre una correzione
+Controlla le [segnalazioni aperte](https://github.com/Alexxanddr/boku-ps1-ita/issues)
+e le [ultime modifiche](CHANGELOG.md). Per una nuova segnalazione usa il
+[modulo dedicato](https://github.com/Alexxanddr/boku-ps1-ita/issues/new/choose).
 
-1. Controlla le [domande frequenti](README.md#domande-frequenti), le
-   [novità](CHANGELOG.md) e le [segnalazioni già aperte](https://github.com/Alexxanddr/boku-ps1-ita/issues).
-   Se trovi lo stesso problema, aggiungi le tue informazioni alla discussione.
-2. Altrimenti, accedi a GitHub e [scegli il modulo più adatto](https://github.com/Alexxanddr/boku-ps1-ita/issues/new/choose).
-   Apri una segnalazione per ciascun problema. Puoi scrivere in italiano.
-3. Usa un titolo breve senza anticipazioni, per esempio «1.1.0 · Il CUE non
-   trova l’immagine» o «Giorno 12 · Testo fuori dal riquadro». Se un dettaglio
-   della storia è indispensabile, segnalalo e racchiudilo in una sezione espandibile.
+- **Testi e impaginazione** — Indica versione, giorno e schermata. Se disponibili,
+  aggiungi l’ID della riga, un breve estratto e la correzione proposta.
+- **Problemi tecnici** — Indica versione, sistema operativo, emulatore, formato
+  del disco, passaggi per riprodurre il problema e messaggio d’errore. Per gli
+  errori di applicazione è utile lo [SHA-1 dell’immagine](README.md#come-riconoscere-la-versione).
 
-| Cosa hai notato | Informazioni utili |
+Evita anticipazioni nei titoli. Usa una sezione espandibile per i dettagli
+di trama e rimuovi i dati personali dai log. Non allegare immagini del disco,
+BIOS, dati estratti o salvataggi.
+
+## Sorgenti e riferimenti
+
+| Ambito | File |
 | --- | --- |
-| Problema tecnico | Versione della patch, sistema operativo, emulatore e versione, formato del disco, passaggi e messaggio di errore |
-| Testo o impaginazione | Versione, giorno, schermata o ID se lo conosci, breve estratto e correzione proposta |
-| Guida poco chiara | Pagina o file, titolo del passaggio e punto in cui ti sei fermato |
+| Dialoghi e testi di sistema | [italiano/dialoghi](italiano/dialoghi/) |
+| Diario e interfaccia | [italiano/diario](italiano/diario/) |
+| Sottotitoli | [Filmati](italiano/sottotitoli/movies.txt) e [clip vocali](italiano/sottotitoli/clips.txt) |
+| Terminologia e revisione | [Glossario](italiano/GLOSSARY.md), [revisione linguistica](italiano/REVISIONE.md) e [collaudi](italiano/PROGRESS.md) |
+| Guida nello ZIP | [Modello](boku/guida-italiano.txt) e [generatore](boku/patchfile.py) |
 
-Se conosci lo [SHA-1 del BIN o IMG](README.md#come-riconoscere-la-versione), puoi
-incollarlo nella segnalazione. **Lascia sul tuo computer gioco, BIOS, dati estratti,
-salvataggi e stati rapidi.** Rimuovi nomi personali e percorsi privati dai messaggi
-di errore prima di pubblicarli.
+Per le modifiche ai testi, conserva ID, tabulazioni, marcatori, pause ` // `
+e ordine delle opzioni. Verifica le altre occorrenze quando cambi un termine.
+La cartella `translation/` contiene i testi del progetto inglese.
 
-## Dove intervenire
+## Pull request
 
-I materiali di lavoro possono contenere anticipazioni.
+Lavora su un ramo del tuo fork. Come destinazione scegli **`Alexxanddr/boku-ps1-ita`,
+ramo `master`**. GitHub può proporre il progetto inglese da cui deriva questo fork.
 
-| Obiettivo | File di partenza |
-| --- | --- |
-| Migliorare le istruzioni | [README del progetto](README.md), [guida nello ZIP](boku/guida-italiano.txt) e [generatore](boku/patchfile.py) |
-| Correggere una battuta o un menu | [Dialoghi e testi di sistema](italiano/dialoghi/) |
-| Correggere un testo grafico | [Diario e interfaccia](italiano/diario/) |
-| Correggere i sottotitoli | [Filmati](italiano/sottotitoli/movies.txt) e [clip vocali](italiano/sottotitoli/clips.txt) |
-| Verificare una scelta o una prova precedente | [Glossario](italiano/GLOSSARY.md) e [registro delle verifiche](italiano/PROGRESS.md) |
+Descrivi la modifica e le prove eseguite, indicando eventuali ID e segnalazioni
+collegate. Per modifiche a testi o codice segui la [guida alla compilazione e ai test](italiano/VERIFICA.md).
+Per la documentazione controlla collegamenti, anteprima e, se pertinente,
+il `README.txt` generato.
 
-Per i testi, leggi le righe vicine e conserva gli identificatori, le tabulazioni,
-i marcatori, le pause ` // ` e l’ordine delle opzioni. Se proponi un cambio di
-terminologia, spiega il motivo e controlla le altre occorrenze. I testi di
-`translation/` e i documenti tecnici in inglese appartengono al progetto di partenza.
-
-## Inviare una modifica su GitHub
-
-Per una piccola correzione puoi aprire il file su GitHub e scegliere l’icona
-della matita. GitHub può chiederti di creare un *fork*, una copia del progetto
-nel tuo account. Salva la modifica su un ramo dedicato e proponila con una
-*pull request*, cioè una richiesta di integrare le tue modifiche.
-
-Per lavorare in locale, crea prima il fork. Nei comandi seguenti sostituisci
-`TUO-UTENTE` con il tuo nome utente GitHub e scegli un nome per il ramo.
-
-```bash
-git clone https://github.com/TUO-UTENTE/boku-ps1-ita.git
-cd boku-ps1-ita
-git switch -c correzione-guida
-```
-
-Prima di inviare la modifica, controlla il risultato.
-
-- **Documentazione** — Rileggi l’anteprima su GitHub e prova i collegamenti.
-  Se cambi la guida dello ZIP, verifica anche il `README.txt` generato.
-- **Testi o codice** — Segui la [guida alla compilazione e alle prove](italiano/VERIFICA.md).
-  Controlla i riquadri, le opzioni e le pause interessate. Indica quali prove
-  hai eseguito e quali restano da fare.
-
-Per esempio, per una correzione al solo README puoi usare questi comandi.
-
-```bash
-git status --short
-git add README.md
-git diff --cached --check
-git diff --cached
-git commit -m "Chiarisci come riconoscere il file CUE"
-git push -u origin correzione-guida
-```
-
-Nella pagina del fork scegli **Compare & pull request**. Il progetto italiano
-deriva da quello inglese, quindi controlla con attenzione la destinazione.
-
-- **Base repository** — `Alexxanddr/boku-ps1-ita`
-- **Base** — `master`
-- **Compare** — il ramo appena pubblicato sul tuo fork
-
-Descrivi il problema, la soluzione e le verifiche. Collega l’eventuale segnalazione
-e usa titoli e messaggi di commit senza spoiler. Includi solo i file pertinenti.
-Le [licenze del progetto](README.md#licenze) distinguono codice e testi italiani.
+Limita il commit ai sorgenti interessati. Per codice e testi si applicano le
+[rispettive licenze](README.md#licenze).

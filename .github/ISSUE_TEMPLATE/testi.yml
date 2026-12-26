@@ -4,27 +4,25 @@ body:
   - type: markdown
     attributes:
       value: |
-        Usa un titolo senza spoiler, per esempio «Giorno 12 · Testo fuori dal riquadro».
-        Per proteggere chi sta giocando, inserisci eventuali anticipazioni nella sezione espandibile in fondo.
-        Evita allegati con dati del disco, BIOS o salvataggi.
+        Evita spoiler nel titolo. Usa la sezione espandibile per i dettagli di trama.
+        Non allegare dati del disco, BIOS o salvataggi.
   - type: input
     id: versione
     attributes:
       label: Versione della patch
       description: Se la conosci, indica la versione dello ZIP o il commit usato per compilare.
-      placeholder: 1.1.0
+      placeholder: 1.1.1
   - type: input
     id: posizione
     attributes:
-      label: Dove hai visto il testo?
-      description: Indica il giorno, il menu o la schermata. L’identificatore della riga è facoltativo.
+      label: Giorno, menu o schermata
+      description: Indica l’ID della riga se disponibile.
     validations:
       required: true
   - type: textarea
     id: problema
     attributes:
-      label: Che cosa hai notato?
-      description: Descrivi il problema e, se vuoi, proponi una correzione.
+      label: Problema e possibile correzione
     validations:
       required: true
   - type: textarea

@@ -1,8 +1,8 @@
 # Compilare e verificare la versione italiana
 
-**Vuoi solo giocare?** Segui la [guida alla versione stabile](../README.md#come-giocare-in-italiano).
-Qui puoi creare una nuova immagine di gioco dai sorgenti, provare le
-[modifiche in sviluppo](../CHANGELOG.md) o [proporre una correzione](../CONTRIBUTING.md).
+Questa guida riguarda la compilazione da sorgente e il collaudo delle patch.
+Per installare la [versione pubblicata](../README.md#come-giocare-in-italiano)
+è sufficiente il pacchetto della release.
 
 ## Preparare l’ambiente
 
@@ -154,7 +154,7 @@ git diff --check
 git diff --cached --check
 ```
 
-Per eseguire l’intera suite e vedere i motivi dei test saltati usa
+Il comando seguente esegue l’intera suite e indica il motivo di ogni test saltato.
 
 ```bash
 uv run --python 3.12 pytest -q -rs
