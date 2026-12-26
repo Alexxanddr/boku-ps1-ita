@@ -1,3 +1,6 @@
+tex@BOOT.presents	presenta
+tex@BOOT.production	Una // produzione // Contrail
+tex@BOOT.start	PREMI START
 tex@T_TITLE.0	Nuova partita
 tex@T_TITLE.1	Continua
 tex@T_TITLE.2	Ricordi d'estate

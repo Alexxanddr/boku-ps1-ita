@@ -875,7 +875,15 @@ def closeup_board(archive: Archive, inv: Inventory, face: Face, entries: Sequenc
     return texture_closeups.board(archive, inv, face, entries)
 
 
+def boot_labels(archive: Archive, inv: Inventory, face: Face, entries: Sequence[Entry]):
+    """Publisher and studio captions and the blinking START prompt."""
+    from boku import texture_boot
+
+    return texture_boot.labels(inv, entries)
+
+
 FAMILIES: Mapping[str, Family] = {
+    "tex@BOOT": boot_labels,
     "tex@T_TITLE": title_menu,
     "tex@T_CONFIG": config_screen,
     "tex@T_MEMORY": memory_album,

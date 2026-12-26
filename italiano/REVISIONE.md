@@ -8,6 +8,11 @@ di testo. Le 99 righe senza testo sono state controllate nell'inventario.
 Le 16 righe di dialogo che aggiungono un sottotitolo a una voce originale
 sono comprese nelle 3.405.
 
+I conteggi si riferiscono alla revisione conclusa con `1277a74`. Il
+[collaudo delle scritte di avvio](PROGRESS.md#scritte-di-avvio) documenta
+i tre ID aggiunti in seguito per tradurre le scritte già in inglese sul
+disco giapponese.
+
 ## Criteri e copertura
 
 Per ogni file della tabella, entrambe le letture comprendono **tutti gli ID**

@@ -53,6 +53,24 @@ La sequenza di tasti è calibrata sul BIOS giapponese `scph5500.bin`.
 Con un BIOS HLE il momento in cui premere i tasti può cambiare.
 Annota nel file di avanzamento quali scene e risposte hai effettivamente visto.
 
+### Scritte di avvio
+
+I tre ID `tex@BOOT.*` in [ui.txt](diario/ui.txt) usano le lettere delle
+texture `T_BUMPER` e `T_TITLE`. La [procedura di composizione](../boku/texture_boot.py)
+ricava i gruppi di lettere dal disco. Per cambiare le parole può essere
+necessario aggiungere nuovi gruppi. La build rifiuta quelli sconosciuti.
+
+```bash
+"$BOKU_PYTHON" -m boku textures check italiano/diario
+uv run --python 3.12 pytest -q tests/test_texture_boot.py
+```
+
+Avvia la nuova immagine da zero. Controlla entrambe le diciture sotto i
+loghi, incluse le dissolvenze. Lascia scorrere il titolo fino alla sequenza
+di attesa e verifica che «PREMI START» resti centrato e lampeggi in entrambe
+le schermate. Premi START durante l’attesa per tornare al titolo, poi ancora
+per aprire il menu. Controlla le quattro voci, il cursore e le opzioni.
+
 ## Generare e riapplicare le patch
 
 ```bash

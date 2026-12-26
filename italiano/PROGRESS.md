@@ -776,3 +776,32 @@ Catture locali in `work/rilettura/emu/`.
   per ciascuno. `XCH.00–40` con verifica della comparsa e scomparsa
   dei testi. Tutte le 31 pagine di `XCH.41–45`, con confronto delle
   durate e dei cambi pagina.
+
+## Scritte di avvio
+
+26 dicembre 2026 · Base `1277a74`. Tradotti `tex@BOOT.presents`,
+`tex@BOOT.production` e `tex@BOOT.start` in [ui.txt](diario/ui.txt).
+Le tre scritte erano in inglese già sul disco giapponese. Si aggiungono
+ai 3.405 testi della revisione integrale. L'inventario italiano comprende
+ora 3.408 testi, di cui 303 nelle texture.
+
+- Ricomposte le lettere sulle texture originali `T_BUMPER` e `T_TITLE`.
+  Rispetto alla build precedente cambiano solo i 4.100 byte di dati
+  previsti per le tre scritte, distribuiti su 23 settori. Loghi, palette,
+  copyright, codice e tempi delle animazioni restano invariati.
+- [Verifica dell'avvio](VERIFICA.md#scritte-di-avvio) in PCSX-ReARMed
+  con BIOS HLE. Confrontati 11.400 fotogrammi per build, dall'avvio
+  alle opzioni. Fuori dalle aree delle scritte i fotogrammi coincidono.
+  Verificate le due dissolvenze per 182 fotogrammi ciascuna e il
+  lampeggio sul titolo e durante l'attesa. Provati anche il ritorno
+  al titolo con START, la seconda pressione, il cursore e le opzioni.
+- Ricostruite 149 immagini in 17 famiglie. La build ha accettato tutte
+  le 2.983 righe di dialoghi e sistema. Il lint ha segnalato zero errori
+  e i 33 avvisi già presenti per voci irraggiungibili.
+- Suite Python con armips e scheda di prova del giorno 22. Superati
+  1.908 test, saltati 190 per build di riferimento assenti, prove
+  opzionali in altri emulatori o mancanza di un salvataggio completato.
+  Superati anche i 242 test mirati, Ruff e `git diff --check`.
+- Applicate separatamente le patch locali PPF e xdelta al dump originale.
+  Entrambe hanno riprodotto byte per byte l'immagine collaudata con SHA-1
+  `655a2ea296b0c9f6fc49e91efd244935a983e95d`.
