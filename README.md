@@ -103,7 +103,6 @@ e il [registro delle verifiche](italiano/PROGRESS.md) possono contenere anticipa
 
 ## Progetti collegati e crediti
 
-- Adattamento italiano a cura di [Alessandro Sottile](https://github.com/Alexxanddr).
 - Traduzione inglese e strumenti originali di Jay McCarthy.
   Il fork deriva da [jeapostrophe/boku-ps1, commit `95a0634`](https://github.com/jeapostrophe/boku-ps1/commit/95a0634a4b0cf0d84adfeacbc20d9dbdc4301e46).
 - [Documentazione tecnica originale](TECHNICAL.md) e [progetti collegati](research/related-projects.md).
