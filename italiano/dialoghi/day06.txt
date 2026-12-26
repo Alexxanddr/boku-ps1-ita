@@ -5,7 +5,7 @@ E0605.2	Shirabe	È ora di colazione.
 E0605.3	Boku	Mmm... Eh? E la ginnastica?
 E0605.4	Shirabe	Dormiglione!
 
-E0620.0	Zia	Boku, ieri sera non sarai mica evaso mentre lo zio era via.
+E0620.0	Zia	Allora, Boku, ieri sera lo zio era via e tu non ne hai approfittato per evadere, eh?
 E0620.1	Zia	Stamattina hai dormito parecchio, eh?
 E0620.2	Boku	Sì.
 E0620.3	Zia	Boku, non è che nascondi qualcosa alla zia?
@@ -38,7 +38,7 @@ E0614.0	Zio	Oggi faccio la guardia qui, così i ladri di angurie non si fanno ve
 E0614.1	Zio	Ah, con un caldo così ci vorrebbe proprio una fetta d'anguria fredda.
 
 E0650.0	Quattrocchi	Eccolo, eccolo...
-E0650.1	Fat	Sento la puzza marcia della città.
+E0650.1	Fat	Sento puzza di città. Che tanfo di marcio!
 E0650.2	Guts	Ehi, Germoglio, hai fatto una bella colazione?
 E0650.3	(voice only)
 E0650.4	Guts	Ve lo presento. Lui è Boku-chan.
@@ -87,7 +87,7 @@ E0653.2	Quattrocchi	Meno male... Sai, qui faccio un po' fatica, perché agli alt
 E0653.3	Guts, Fat	Detta così sembriamo scemi!
 
 E0607.0	Boku	Uaaah...
-E0607.1	Narratore	Si stava così tranquilli sulla collina che il panorama invitava meno a un bel respiro // che a un gran sbadiglio.
+E0607.1	Narratore	Dall'alto della collina, il paesaggio era così tranquillo che, più che a un respiro profondo, // invitava a un lungo sbadiglio.
 E0607.2	Boku	Uaaah...
 
 E0608.0	Boku	Quest'albero tutto crepe, tutto gata-pon... è una quercia seghettata?
@@ -105,7 +105,7 @@ E0604.3	Zio	Mmm, vediamo. Direi che gli piace tutto quello che è dolce.
 E0604.4	Boku	Le cose dolci? Gli piacciono anche i dolcetti?
 E0604.5	Zia	Ah ah ah, per quanto gli piacciano i dolci, // i bignè e le cialde per loro sarebbero sprecati, no? // Per esempio, un po' d'acqua e zucchero, o il succo che resta dopo aver mangiato l'anguria... // Li spalmavamo sulle querce seghettate e sugli spini di Giuda e andavamo a vedere al mattino o alla sera.
 E0604.6	Boku	Mmm, acqua e zucchero... // Senti, com'è fatta una quercia seghettata?
-E0604.7	Zio	È un albero grande e grosso, con dei crepacci sulla corteccia, // perciò secondo me lo riconosci appena lo vedi.
+E0604.7	Zio	È un albero grande, col tronco grosso e la corteccia piena di crepe profonde. // Secondo me lo riconosci appena lo vedi.
 E0604.8	Boku	Ah, capito.
 
 E0641.0	Shirabe	Ho guardato le formichine tutto il giorno e ho capito una cosa...

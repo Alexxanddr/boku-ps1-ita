@@ -1,12 +1,12 @@
 # Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
 E2006.0	Moe	Ho deciso! // Non farò né le superiori né l'università. Voglio vivere qui per tutta la vita...
 E2006.1	Zia	Puoi sempre tornare a Tsukiyono dopo le superiori, no? // Anche a Sagi-no-sato c'è un sacco di lavoro.
-E2006.2	Moe	È che... non ci credo più, davvero! // Non ho più fiducia in me, né voglia, né speranze. Niente... // ...Papà, dicevi sempre che si può vivere come ci dice il cuore, // che se lo si vuole con tutte le forze si può diventare chi si vuole... // Che chi continua a fallire si piace così, // e chi continua a tormentarsi lo fa perché gli piace... // Quindi se vivi credendo nella tua forza, diventi forte davvero, // e qualunque cosa desideri, un giorno puoi farla avverare.
+E2006.2	Moe	È che... a dirla tutta, non ho più fiducia in me stessa! // Né fiducia, né voglia di fare, né speranze. Più niente... // ...Papà, dicevi sempre che si può vivere come ci dice il cuore, // che se lo desideri con tutte le forze puoi diventare chi vuoi... // Che chi continua a sbagliare si piace così, // e chi continua a tormentarsi lo fa perché gli piace... // Che se credi di essere forte, lo diventi davvero, // e qualunque cosa desideri, un giorno puoi farla avverare.
 E2006.3	Zio	Ma non penserai mica che papà ti abbia raccontato bugie, vero, Moe?
-E2006.4	Moe	Certo che no! // Solo che... un sogno che hai inseguito tanto può andare in pezzi con una facilità incredibile. L'ho scoperto io... // E quando va in pezzi, è tutto troppo triste... // Sai una cosa?! Mi basta respirare per sentirmi giù, mi fanno male le articolazioni e...
+E2006.4	Moe	Certo che no! // Solo che... non credevo che un sogno inseguito così a lungo potesse andare in pezzi tanto facilmente... // E quando va in pezzi, ti prende una tristezza che... // Lo sai?! Mi basta respirare per sentirmi giù, mi fanno male le articolazioni e...
 E2006.5	Zia	Con i voti che hai, entrare alle superiori // non mi sembra un sogno così difficile, no?
 E2006.6	Zio	Eh? Su questo avrei da ridire.
-E2006.7	Moe	Perché ormai nel mondo dei grandi come te, papà, // i problemi che mi faccio io li avete già risolti da un pezzo, vero?
+E2006.7	Moe	Papà, tanto per voi grandi tutte le cose che mi tormentano // sono problemi che avete già risolto da un pezzo, vero?
 E2006.8	Zio	Sono gli esami d'ammissione che non vuoi fare?
 E2006.9	Moe	......
 E2006.10	Zio	Non vuoi... dirmi perché?
@@ -17,7 +17,7 @@ E2006.13	Moe	Ma tu e la mamma non siete giusti!
 E2060.0	Boku	Allora ti piace dipingere, signorina.
 E2060.1	Saori	......Sì, mi piace.
 E2060.2	Boku	Perché?
-E2060.3	Saori	Eh? Così mi prendi alla sprovvista, però... // Mmm... dipingere è esercitare l'occhio a vedere le cose. // E così impari anche a conoscere te stessa... // E poi, se guardi a lungo qualcosa con attenzione, il cervello è contento, sai.
+E2060.3	Saori	Eh? Così mi prendi alla sprovvista, però... // Mmm... dipingere è un modo per imparare a guardare le cose. // E ti aiuta anche a conoscerti meglio... // E poi, se guardi a lungo qualcosa con attenzione, il cervello è contento, sai.
 E2060.4	Boku	Davvero?
 E2060.5	Saori	Tsk. I bambini si bevono tutto.
 E2060.6	Saori	Ah... mi sono dimenticata di comprare i colori che stanno finendo.
@@ -31,7 +31,7 @@ E2012.0	Zio	Uff......
 E2012.1	Boku	Che c'è?
 E2012.2	Zio	Alla tua età // papà e mamma ti sembrano ancora perfetti, vero?
 E2012.3	Boku	Non ho mica capito.
-E2012.4	Zio	I genitori dello zio... // Almeno fino a dopo i trent'anni, // lo zio non riusciva a scorgere in loro un difetto umano o una grossa bugia... // In un certo senso erano quasi perfetti... // Adesso tocca allo zio fare il genitore, // ed ecco che sua figlia di quindici anni gli sfonda la prima linea...
+E2012.4	Zio	Lo zio, nei suoi genitori... // almeno finché non ha passato i trent'anni, // non è mai riuscito a trovare un difetto, a scoprire una grossa bugia... // In un certo senso erano quasi perfetti... // E ora che tocca allo zio fare il genitore, // sua figlia, a soli quindici anni, gli ha già sfondato le difese...
 E2012.5	Boku	...Hai perso?
 E2012.6	Zio	Può darsi... // Ma forse i genitori sono sempre stati così.
 E2012.7	Zio	Oggi anche la brezza in veranda sembra soffiare senza convinzione...

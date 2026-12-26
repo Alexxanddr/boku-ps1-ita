@@ -43,13 +43,13 @@ E2851.2	Guts	Io... no, lascia stare.
 E2851.3	Boku	Dai, che c'è?
 E2851.4	Guts	Lascia stare, ho detto.
 
-E2852.0	Fat	Ehi, Boku, prima di tornare in città mi fai conoscere Moe, vero?
+E2852.0	Fat	Ehi, Boku-chan, prima di tornare in città mi fai conoscere Moe-san, vero?
 E2852.1	Boku	No.
 
 E2853.0	Quattrocchi	Boku, è già nato il bambino a casa tua?
 E2853.1	Quattrocchi	Allora va bene domani. Il mio libro di astrologia dice che domani le stelle sono nella posizione migliore.
 
-E2805.0	Zia	Mi sa proprio che hai la febbre. Senti, Boku, ti senti male?
+E2805.0	Zia	Mi sa proprio che hai la febbre. Stai male, Boku?
 E2805.1	Boku	Sì... un po'... mi sento tutto hohe-hohe.
 E2805.2	Zia	Due hohe, eh? Fammi un po' vedere...
 E2805.3	Zia	Ti è salita parecchio la febbre. Scusa, dovevo accorgermene prima... // Comunque hai già preso la medicina per oggi, perciò ora subito a nanna.
@@ -61,7 +61,7 @@ E2805.8	Boku	Potrei... prendere il posto di quel bambino?
 E2805.9	Zia	...Eh? Eheh... // Onii-chan è Onii-chan e Boku è Boku. // Ma la zia vuole tanto bene anche a te, Boku.
 E2805.10	Boku	Anch'io ti voglio bene, zia.
 E2805.11	Zia	Eheh... grazie. Allora, buonanotte.
-E2805.12	Narratore	In quel momento, chissà perché, mi venne una voglia irresistibile... // di raggomitolarmi come un gatto innamorato di un angolino di sole in primavera... // e di farmi stringere piano fra le braccia della zia...
+E2805.12	Narratore	In quel momento, chissà perché, mi venne una voglia irresistibile... // di raggomitolarmi come un gatto innamorato di un angolino di sole in primavera... // e di lasciarmi stringere dolcemente fra le braccia di mia zia...
 E2805.13	Boku	Zia.
 E2805.14	Zia	Mmm? Che c'è?
 E2805.15	Boku	...Buonanotte.

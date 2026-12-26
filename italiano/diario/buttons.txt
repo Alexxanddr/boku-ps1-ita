@@ -44,7 +44,7 @@ btn@MZ02.next_page	Succ.
 btn@SAMP.species_list	Elenco // specie
 btn@SAMP.medicine	Medicina
 btn@SAMP.syringe	Siringa
-btn@PK_ITM.title	Scheda // ginnastica // alla radio
+btn@PK_ITM.title	Tessera // ginnastica // alla radio
 btn@PK_ITM.footer	Buona estate!
 btn@FS_WAL.tackle	Pesca
 btn@MITIM.take_out	Togli

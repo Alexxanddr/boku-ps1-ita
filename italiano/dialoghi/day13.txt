@@ -6,11 +6,11 @@ E1302.3	[SEL]	Sì | No
 E1302.4	Zio	Allora, se vuoi prendere insetti ancora più rari, // sullo scaffale in soggiorno c'è la guida agli insetti. Leggila bene, // scopri dove vivono e appostati lì.
 E1302.5	Boku	Sì, ho capito. La guida agli insetti in soggiorno.
 
-E1320.0	Zia	Boku, a te non dà fastidio nessun insetto?
-E1320.1	Boku	No! // A parte ragni e scarafaggi, per il resto non ho problemi.
+E1320.0	Zia	Boku, a te non fa senso proprio nessun insetto?
+E1320.1	Boku	Già! // A parte i ragni e gli scarafaggi, gli altri non mi fanno niente.
 E1320.2	Zia	Capisco. Allora sei come la zia.
-E1320.3	Boku	Sì! E con tutti gli altri insetti... // non mi fa mai senso staccargli braccia e gambe, o smontarli.
-E1320.4	Zia	...Ah, in quel senso.
+E1320.3	Boku	Sì! Con tutti gli altri insetti... // non mi ha mai fatto senso staccargli le braccia e le gambe o smontarli.
+E1320.4	Zia	...Ah, è questo che non ti fa senso.
 E1320.5	Zia	I maschi smontano proprio tutto, eh? Insetti, bambole, qualunque cosa.
 
 E1312.0	Zio	Boku, come va la pesca ultimamente?
@@ -21,7 +21,7 @@ E1312.3	Zio	Però nei fiumi qui attorno non vengono quasi mai pescatori, // cos�
 E1331.0	Moe	Eh...? Oggi è venerdì 13...
 E1331.1	Moe	Uffa, sono finiti i saldi da Yahaba-ya.
 
-E1340.0	Boku	Da quando è diventato famoso Uri Geller, // non c'erano un sacco di cucchiai-forchetta coi segni di chi li aveva piegati a forza?
+E1340.0	Boku	Ti ricordi quando andava di moda Uri Geller? // Non c'erano un sacco di cucchiai-forchetta tutti piegati a forza?
 E1340.1	Shirabe	Da noi a scuola anche i maestri si allenavano a usare i poteri della mente.
 E1340.2	Shirabe	Comunque, come mai se a casa mangi il riso col cucchiaio ti sgridano, // e a scuola invece si può?
 
@@ -30,7 +30,7 @@ E1341.1	Shirabe	Però siamo in Giappone, quindi non vale.
 
 E1304.0	Zio	Grazie per la cena.
 E1304.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
-E1304.2	Zio	Anche oggi c'erano delle belle nuvole, proprio di quelle forme estive.
+E1304.2	Zio	Anche oggi che belle nuvole! Proprio quelle che si vedono d'estate.
 E1304.3	Shirabe	...Sai, ho sentito dire una cosa, per caso... // Ma le nuvole a sardine... hanno la forma delle sardine?
 E1304.4	Zio	Eh? ...Be', vedi...
 E1304.5	Shirabe	Allora ci sono anche le nuvole a ciambella e quelle a gelato?

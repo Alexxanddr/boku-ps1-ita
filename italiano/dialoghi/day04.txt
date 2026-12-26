@@ -26,7 +26,7 @@ E0471.0	Shirabe	Ken-bo!
 E0471.1	(voice only)
 E0471.2	Shirabe	Alla fine sei venuto... Sono proprio una rubacuori.
 E0471.3	Shirabe	Allora, vieni dietro a Shirabe. Su, svelto svelto! // Io vado avanti fino al ponte.
-E0471.4	Narratore	Quel giorno incontrai una creatura terribilmente esigente... // Non ne avevo mai incontrata una così.
+E0471.4	Narratore	Una creatura tanto esigente... // non l'avevo mai incontrata in vita mia.
 E0471.5	(voice only)
 
 E0442.0	Shirabe	Qui era tutto rotto e il nostro papà l'ha aggiustato. Pam, pam!
@@ -36,7 +36,7 @@ E0442.3	Boku	Mmm, capito. Senti, "yuki" vuol dire neve?
 E0442.4	Shirabe	Sì, la neve che cade dal cielo.
 E0442.5	Boku	Ah, allora qui nevica.
 E0442.6	Shirabe	Da te non nevica mai?
-E0442.7	Boku	No, solo ogni tanto.
+E0442.7	Boku	Quasi mai.
 E0442.8	Shirabe	Eh eh, poverino. // ...Però in realtà qui nascono un sacco di lucciole, una dopo l'altra, pop pop pop. // Dicono che lo chiamino Yukino per quello.
 E0442.9	Boku	Eh...? Perché?
 E0442.10	Shirabe	Eh?
@@ -48,7 +48,7 @@ E0442.15	Shirabe	È un segreto assoluto!
 
 E0443.0	Shirabe	Vedi questo Jizo-sama qui?
 E0443.1	(voice only)
-E0443.2	Shirabe	Oh? // Insieme a te mi è uscita la sorte peggiore. // Questo è un Jizo-sama che predice la fortuna. // Vuoi provare anche tu? Ti do un permesso speciale.
+E0443.2	Shirabe	Oh? // Quando ci sei tu, che iella nera! // Questo è un Jizo-sama che predice la fortuna. // Vuoi provare anche tu? Ti do un permesso speciale.
 E0443.3	Boku	Io... // Non posso mica dare un colpo a Jizo-sama.
 E0443.4	Shirabe	Allora preferisci che lo dia io a te?
 E0443.5	Boku	Uffa, dai...
@@ -56,7 +56,7 @@ E0443.6	Boku	Mi dispiace, Jizo-sama.
 E0443.7	(voice only)
 E0443.8	Shirabe	Ah ah ah, che pena. // Bene, io vado avanti.
 
-E0444.0	Shirabe	Sei lentiiiissimo. // Far aspettare una signora... Non hai proprio speranza.
+E0444.0	Shirabe	Sei lentiiiissimo. // Far aspettare una signora... Sei proprio un caso disperato.
 E0444.1	Boku	Scusa...
 E0444.2	Shirabe	Shirabe è così gentile che per questa volta farà un'eccezione e ti perdonerà.
 E0444.3	Shirabe	Lo vedi questo fiore?
@@ -104,7 +104,7 @@ E0405.3	Boku	Hic!
 E0405.4	Narratore	Sono spacciato! Proprio mentre lo pensavo...
 E0405.5	(voice only)
 E0405.6	Ragazzo	Tsk! Sarà un cane selvatico sceso dai monti...
-E0405.7	Narratore	Quell'ululato veniva da lontano, dal cuore delle montagne. // In mezzo a quelle colline chiassose d'estate, suonava così solo e triste...
+E0405.7	Narratore	Quell'ululato veniva da lontano, dal cuore delle montagne. // Risuonava solitario e triste, così fuori posto nel frastuono estivo delle colline...
 
 E0404.0	Zio	Grazie per la cena.
 E0404.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.

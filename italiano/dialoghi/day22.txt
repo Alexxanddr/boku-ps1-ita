@@ -22,7 +22,7 @@ E2212.1	Zio	Diciassette anni fa. // A dire il vero, doveva essere il giorno prim
 E2212.2	Zio	Accidenti... sono già passati diciassette anni...
 
 E2210.0	Zio	Boku, chissà che ragazza sposerai un giorno?
-E2210.1	[SEL]	Una gran bellezza | Una ricca ereditiera | Una donna più grande
+E2210.1	[SEL]	Una bellezza mozzafiato | Una ricca ereditiera | Una donna più grande
 E2210.2	Zio	Secondo me non sai cosa vogliono dire quelle parole... ma in una persona conta il carattere!
 E2210.3	Zio	Immagino che sia meglio avere soldi che non averne... // Lo zio non è mai stato ricco, quindi non saprei proprio.
 E2210.4	Zio	A dire il vero, la zia ha un anno più dello zio. // Era un matrimonio combinato, eppure fino alla firma credevo che fosse più giovane.
@@ -52,7 +52,7 @@ E2203.19	Moe	Ehi, quando glielo diamo il regalo?
 E2203.20	Zio	Bene, prima due parole di papà...
 E2203.21	Shirabe, Moe, Boku, Zia	Buon appetiiito!
 
-E2205.0	Boku	Ah, è patcin-uorc.
+E2205.0	Boku	Ah, è patchin-work.
 E2205.1	Moe	Proprio così.
 E2205.2	Shirabe	Li regaliamo a papà e mamma per il loro anniversario.
 E2205.3	Shirabe	Per la mamma una presina e per papà un papillon!
@@ -62,7 +62,7 @@ E2205.5	Moe	Pa-pil-lon. Una cravatta a farfalla!
 E2231.0	Moe	Senti, credi che anch'io troverò un tesoro da tenere per tutta la vita?
 E2231.1	Boku	......?
 E2231.2	(unlabelled)	Senti, Onee-chan, qual è la cosa più importante di tutta la tua vita finora?
-E2231.3	Moe	Chissà... // Be', i miei, mia sorella, gli amici più cari e tutti quelli a cui voglio bene... // Sono tutti importantissimi, ma a parte loro... // ci sono giusto i bei ricordi di quando ero piccola... // non mi viene in mente altro a cui tenga tanto.
+E2231.3	Moe	Chissà... // Be', mamma e papà, mio fratello e mia sorella, gli amici più cari, le persone che mi sono vicine... // A loro tengo tantissimo, ma a parte loro... // mi vengono in mente solo i bei ricordi di quando ero piccola... // Non saprei dire cos'altro è così importante per me.
 E2231.4	Boku	Mmm, allora il tuo tesoro sono i ricordi.
 E2231.5	Moe	Sì, e poi forse anche quel carillon.
 E2231.6	Moe	Fa un suono così carino, quel carillon.

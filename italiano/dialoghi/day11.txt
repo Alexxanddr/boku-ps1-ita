@@ -10,7 +10,7 @@ E1172.0	Moe	Ah, sta arrivando un altro domani...
 
 E1101.0	Zio	Boku, domani viene un monaco a casa dello zio, // e finché è qui tu rimani a casa. Non andare in giro a giocare.
 E1101.1	Boku	Eh? Perché viene un monaco?
-E1101.2	Zio	Vedi, domani... // è l'anniversario della morte di un ragazzo // che un tempo faceva parte della famiglia dello zio.
+E1101.2	Zio	Domani, vedi... // Una volta c'era un bambino, qui a casa dello zio. // Domani è l'anniversario della sua morte.
 E1101.3	Zia	Anche a casa tua, Boku, // a volte viene un monaco per l'anniversario della morte del nonno, vero?
 E1101.4	Boku	...Sì.
 E1101.5	Zio	Allora, buon appetiiito!

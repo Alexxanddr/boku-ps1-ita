@@ -1,10 +1,10 @@
 # Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
 E2160.0	Boku	Ma a leggere tutti quei libri non ti rovini gli occhi?
-E2160.1	Saori	Sempre meglio che essere scemi!
+E2160.1	Saori	Meglio rovinarsi gli occhi che il cervello!
 
 E2101.0	Shirabe	Ehi, lo sai?
 E2101.1	Zia	Mh? Che c'è?
-E2101.2	Shirabe	Ieri non facevi che pensare alla Signorina del Bagno nella vasca, vero? // ...Spione!
+E2101.2	Shirabe	Ieri non facevi che pensare alla Signorina del Bagno nella vasca, vero? // ...Porcellone!
 E2101.3	Boku	Eh? Non è vero.
 E2101.4	Zia	Shirabe, da cosa l'hai capito?
 E2101.5	Shirabe	Intuito femminile!
@@ -34,7 +34,7 @@ E2105.10	Moe	Mmm, no, niente.
 
 E2109.0	Moe	Scusa, Boku. Dopo quello spavento nel bagno, però, // mi si è un po' diradata la nebbia nel cuore e mi sento più leggera.
 E2109.1	Boku	......
-E2109.2	Moe	Ma studiare, essere giovani e tutto il resto... // Le cose faticose, quelle proprio non ho voglia di farle...
+E2109.2	Moe	Però di studiare, di godermi la gioventù... // di fare tutte quelle cose faticose non ho ancora nessuna voglia...
 E2109.3	Moe	Ah, non ho voglia di fare proprio nieeente.
 
 E2113.0	Zio	Boku, tutto bene?
@@ -51,7 +51,7 @@ E2130.0	Moe	Nella mia vita passata ero di sicuro una lumaca senza guscio. // O m
 E2130.1	Moe	Ma che cosa mi manca, in questo momento?
 E2130.2	Boku	...Il nutrimento.
 
-E2140.0	Shirabe	Spione!
+E2140.0	Shirabe	Porcellone!
 E2140.1	Boku	Gne gne! Tua mamma ha l'ombelico in fuori!
 E2140.2	Shirabe	Ah! Lo dico alla mamma!
 E2140.3	Boku	Ah! Non farlo! La zia fa paura quando si arrabbia...
@@ -72,14 +72,14 @@ E2104.7	(voice only)
 
 E2106.0	Zia	Boku, a fare il bagno con Moe ti batteva forte il cuore, vero?
 E2106.1	Boku	......
-E2106.2	Zia	Mm-mm... sei più grande di quanto sembri.
+E2106.2	Zia	Eh eh... sei più grande di quanto pensassi.
 E2106.3	Boku	Ma sai, zia, // anche quando ho visto un bel tramonto dietro le montagne, // o quando ho preso una farfalla con dei disegni strani, // il cuore mi è battuto un po' forte, come dire... // Mi si è stretto qualcosa in fondo al petto...
 E2106.4	Boku	...Sto male?
 E2106.5	Zia	Ah ah ah... Boku, vedi...
 E2106.6	Zia	...Noi esseri umani siamo così maldestri // che a volte non sappiamo più neanche dove abbiamo il cuore... // Così, quando vedi un bel tramonto dietro i monti lontani, // o prendi una farfalla di un colore stranissimo, // il cuore ti trema piano piano...
 E2106.7	Zia	e ti dice "Sono qui, dentro di te!"
 E2106.8	Boku	Allora è una cosa importantissima.
-E2106.9	Zia	Mm-mm... se lo perdessi potresti perfino morire.
+E2106.9	Zia	Eh eh eh... Se lo perdessi potresti perfino morire.
 
 E2108.0	Moe	Senti...
 E2108.1	Boku	Cosa?

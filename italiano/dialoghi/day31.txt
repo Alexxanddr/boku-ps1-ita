@@ -1,6 +1,6 @@
 # Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
 
-E3101.0	Zio	Forse perché ieri mi sono addormentato in soggiorno, ma oggi mi fanno male tutte le ossa...
+E3101.0	Zio	Oggi mi fanno male tutte le ossa... Sarà perché ieri mi sono addormentato in soggiorno.
 E3101.1	Moe	Parli come un vecchietto.
 E3101.2	Zio	Ehi, a forza di dirlo poi succede davvero.
 E3101.3	Zia	Ti senti bene?

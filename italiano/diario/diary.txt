@@ -7,17 +7,17 @@ nikki@NIKKI_030	Agli scarabei rinoceronte piacciono i dolci. Eh, sono come noi. 
 nikki@NIKKI_031	Nel sumo degli insetti è questione di vita o di morte. Vince chi tiene duro. Hakkeyoi, nokotta! Clac clac, clac clac clac.
 nikki@NIKKI_034	Pum! Che bei fuochi lontani. Crac... Un sacco di fuochi sono sbocciati nel cielo di notte, tutto tranquillo.
 nikki@NIKKI_038	Lo yukata sa di cassettone. Mi fa pensare a casa della nonna. Chissà come sta la sua micia grassa a tre colori.
-nikki@NIKKI_039	Il chiarore delle stelline. Anche un bambino delle elementari si rattrista, a modo suo... Resto a guardare quella luce che dura così poco.
+nikki@NIKKI_039	La luce delle stelline. Anche un bambino delle elementari, a modo suo, diventa un po' triste... Sto lì a guardarle e durano così poco.
 nikki@NIKKI_017	Pluf, pluf. Il sole si è tuffato in mare. Si è trasformato in sette colori. È un segreto.
 nikki@NIKKI_018	Ho guardato il cielo e ho inventato dei nomi per le nuvole di ultimo modello. Ogni tanto mi veniva fame e ogni tanto volevo vedere la mamma.
 nikki@NIKKI_020	Oggi ho badato alla casa. Da solo, tutto solo. Da solo, tutto solo. Mica mi sentivo solo.
 nikki@NIKKI_023	L'altalena fa fiuu, fiuu. Che spasso! Faccio il giro intero e sono Tarzan! Un urlo selvaggio!
 nikki@NIKKI_044	La prima mantide che ho visto era l'arma segreta di Guts.
-nikki@NIKKI_045	Nel bosco qualcosa ha fatto flash! E a me è saltato il cuore, ecco.
+nikki@NIKKI_045	Nel bosco qualcosa ha fatto un lampo! E a me il cuore ha fatto un salto, ecco.
 nikki@NIKKI_046	Una tenda rosso acceso sulla riva dello stagno. Chi l'ha messa lì? È una tenda color autunno.
-nikki@NIKKI_047	Moe-neechan ha letto la lettera. È tutta giù. Che le prende? Il cuore delle ragazze è complicato.
-nikki@NIKKI_022	Nel bosco c'era una cosa strana che mi ha ululato contro. Insomma, che paura. Sono scappato più forte che potevo.
-nikki@NIKKI_049	Tum! Tum tum! Una signorina nuova. È così bella che me ne vanterò con papà. Ma con la mamma è un segreto.
+nikki@NIKKI_047	Moe-neechan ha letto la lettera. È tutta giù di morale. Che le prende? Il cuore delle ragazze è complicato.
+nikki@NIKKI_022	Nel bosco c'era una cosa strana che mi ha ululato contro. Che paura! Sono scappato a gambe levate.
+nikki@NIKKI_049	Tum! Tum tum! Ho conosciuto una signorina. È così bella che me ne vanterò con papà. Ma alla mamma non lo dico.
 nikki@NIKKI_051	Non mi crede proprio nessuno. Farò il cattivo, ma solo un pochino. Un pochino.
 nikki@NIKKI_052	Lo zio, la zia e Moe-neechan fanno una riunione. È per via dell'adolescianza, sapete.
 nikki@NIKKI_050	Moe-neechan è ancora giù. Chi ci capisce qualcosa nel cuore delle ragazze?
@@ -26,15 +26,15 @@ nikki@NIKKI_057	Buon anniversario, zio e zia. Sarete felici per sempre, sempre s
 nikki@NIKKI_053	Nel bosco ho rivisto quella cosa strana strana. Va matta per i dolci.
 nikki@NIKKI_054	La macchina della Ragazza Lupo. Ci attiro quel fantasma e gli faccio una foto. Che bella idea!
 nikki@NIKKI_056	Che emozione, che emozione. Ma se è un alieno, sai che paura quando si vendica. Che paura.
-nikki@NIKKI_058	I serpenti li odio. Però l'anguilla mi piace, e lì si complica.
-nikki@NIKKI_060	Il libro segreto della grotta. Il tesoro di un bambino ai tempi della guerra. Chi l'avrebbe detto? Un dizionario d'inglese.
+nikki@NIKKI_058	Io odio i serpenti. Però mi piace l'anguilla. Che complicazione!
+nikki@NIKKI_060	Il libro segreto che ho trovato nella grotta. Il tesoro di un bambino ai tempi della guerra. Chi l'avrebbe detto? Un dizionario d'inglese.
 nikki@NIKKI_065	Oggi mi sono fidanzato con la Ragazza Lupo. Chissà se riuscirò a mantenerla come si deve.
 nikki@NIKKI_059	La grande operazione è riuscita? È fallita? Nella foto c'era un lupo giapponese.
 nikki@NIKKI_061	A Moe-neechan è tornata l'allegria. Giochi con me anche quando vai alle superiori, vero? Promesso?
 nikki@NIKKI_063	In cima in cima al monte Teppen l'aria è buonissima, ma proprio buona! E si vede lontano lontano, bum!
 nikki@NIKKI_064	Pioggia a catinelle. Mi sono riparato. Quando è finita, un ponte d'arcobaleno tutto luccicante. L'aria era limpida e si vedeva bene fino al bosco lontano.
 nikki@NIKKI_066	Dentro un albero grande grande scorre tanta, tanta acqua. La sento scorrere piano piano.
-nikki@NIKKI_067	Addio, signorina a cui volevo bene. Ti piaceva più il lupo giapponese di me, vero?
+nikki@NIKKI_067	Addio, signorina del mio cuore. Ti piaceva più il lupo giapponese di me, vero?
 nikki@NIKKI_069	Cof, cof. Ho preso un raffreddore d'estate. La zia ha appoggiato la fronte alla mia e il cuore mi ha fatto tum tum... Mi piacerebbe essere un bambino di questa casa.
 nikki@NIKKI_070	È nato il mio fratellino. Sono contento. Però le vacanze estive sono quasi finite. Sono contento. Sono triste.
 nikki@NIKKI_071	Shirabe era sparita per cercare i girasoli. Erano un regalo per me. Shirabe, grazie, grazie.
@@ -49,7 +49,7 @@ nikki@NIKKI_012	Sulla collina degli aquiloni, una stella cadente di giorno. Era 
 nikki@NIKKI_013	La mosca speciale che mi ha dato lo zio. Con questa, il grosso yamame dello Stagno dello Zio è mio. Tutto quanto, tutto mio.
 nikki@NIKKI_016	La mia campanella è sbocciata. Che bella! Però a mezzogiorno appassisce. Le manca il nutrimento?
 nikki@NIKKI_021	Quella cosa misteriosa era un osso dell'orecchio di una balena! Dai, raccontami storie del mare lontano lontano.
-nikki@NIKKI_024	Il mio primo lavoro è occuparmi delle campanelle. Spero che sboccino tanti, tanti bei fiori.
+nikki@NIKKI_024	Il mio primo incarico! Sono il responsabile delle campanelle. Spero che sboccino tanti, tanti bei fiori.
 nikki@NIKKI_025	Ho scoperto in segreto una base segreta! C'era pure un'anguria mangiata a metà. Chiii sarà il colpevole?
 nikki@NIKKI_026	Uff, puff, che fatica lavorare! Ho aiutato lo zio nel campo. Come sono bravo!
 nikki@NIKKI_027	Crac crac, il ghiaccio tritato. Se ci versi un sacco di sciroppo di fragola e di melone, ti viene la lingua del colore di un alieno.
@@ -59,7 +59,7 @@ nikki@NIKKI_033	Una trappola per scarabei rinoceronte! Un sacco d'acqua zucchera
 nikki@NIKKI_035	Tutti, tutti, ciao. Tutti, tutti, fate del vostro meglio. Tutti, tutti, vi voglio bene.
 nikki@NIKKI_036	Buio, buio, in fondo al pozzo. Paura, paura, verrà fuori un fantasma. Verranno fuori tante, tante cose spaventose.
 nikki@NIKKI_037	Nello stagno brillava uno yamame grosso e tutto viscido. Scommetto che mi guardava.
-nikki@NIKKI_040	Uno scarabeo rinoceronte che non rispetta le regole. È enorme e pesante, chi lo tiene a bada? Fa certe mosse che si fanno notare!
+nikki@NIKKI_040	Uno scarabeo rinoceronte che non rispetta le regole. È enorme e pesante, chi lo tiene a bada? E che mosse spettacolari!
 nikki@NIKKI_041	Finalmente il ponte di tronchi è finito. È cominciato un grande balzo per l'umanità.
 nikki@NIKKI_042	La campanella è appassita. Chissà se aveva fame.
 nikki@NIKKI_048	Addio, campanella. Sboccia da qualche parte anche l'anno prossimo, va bene? Di sicuro. Promesso.

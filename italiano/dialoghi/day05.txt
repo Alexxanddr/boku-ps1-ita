@@ -8,7 +8,7 @@ E0502.5	Zio	Ah, c'è un tipo di lucciola che da larva vive nel fiume. // Mangia 
 E0502.6	Boku	Sì, ho capito, zio.
 E0502.7	Narratore	Era la mia unica occasione per andare al Ruscello delle Lucciole di notte.
 
-E0520.0	Zia	Boku! Facciamo il gioco di indovinare la cena? // Se ti va, vieni a trovare la zia in cucina verso fine pomeriggio.
+E0520.0	Zia	Boku! Giochiamo a indovinare cosa c'è per cena? // Se ti va, passa dalla zia in cucina nel tardo pomeriggio.
 E0520.1	Zia	Ogni giorno la zia non vede l'ora di cucinare per tutti...
 E0520.2	Zia	Boku, ormai la mamma ti mancherà. // Ti è venuta nostalgia di casa?
 E0520.3	Boku	Cos'è la nostalgia?
@@ -22,7 +22,7 @@ E0520.10	Zia	...Capisco. Be', allora impegnati.
 E0520.11	Zia	Sai, la zia... // appena arrivata a Tokyo, da ragazza, ha subito avuto nostalgia di casa.
 
 E0510.0	Boku	Oh, zio, lì davanti hai un aeroplanino!
-E0510.1	Zio	Sì! // Qui in casa c'era chi, da piccolo, andava matto per gli aerei. // Perciò la zia si è messa d'impegno e l'ha montato.
+E0510.1	Zio	Sì! // Qui in casa c'era chi già a pochi anni aveva la passione per gli aerei. // Perciò la zia si è messa d'impegno e l'ha montato.
 E0510.2	Boku	Tu non li sai fare, zio?
 E0510.3	Zio	Ah ah ah, lo zio li sa fare e gli piace anche, // ma di queste cose di solito si occupa la zia.
 E0510.4	Boku	Zio, tu le hai mai viste, le lucciole?
@@ -40,12 +40,12 @@ E0551.3	Boku	È buona?
 E0551.4	Ragazzo	Quelle di mio nonno a Okuzawa sono più buone. Questa, mah... così così. // Ne vuoi? Se vuoi, te ne porto un po'.
 E0551.5	Boku	Allora l'assaggio un altro giorno.
 E0551.6	Ragazzo	Come ti chiami?
-E0551.7	Boku	...Mi chiamo Boku. // Sono qui solo per le vacanze estive, da mio zio giù di là.
+E0551.7	Boku	...Mi chiamo Boku. // Sto da mio zio, qui sotto, solo per le vacanze estive.
 E0551.8	Ragazzo	Cosa! Ahi, questa è brutta... // Tuo zio sta in quella casa laggiù dove fanno la ceramica, vero?
 E0551.9	Boku	Sì...
 E0551.10	Boku	Anche quest'anguria viene da lì, sai.
 E0551.11	Ragazzo	Capisco...
-E0551.12	Ragazzo	Non fare la spia. // Capito? È un patto tra uomini. Se lo rompi, cento colpetti sul polso. // Promesso, stragiurato!
+E0551.12	Ragazzo	Non fare la spia. // Capito? È un patto tra uomini. Se lo rompi, cento colpetti sul polso. // Non dirlo a nessuno, proprio a nessuno!
 E0551.13	Boku	Sì, lo so.
 E0551.14	Ragazzo	Bene, a posto!
 E0551.15	Ragazzo	Mi chiamo Guts.
@@ -67,8 +67,8 @@ E0512.1	Zia	Non ci provare! Se dici queste cose e Boku impara a fare il pelandro
 E0512.2	Zio	Da quanti giorni è che non esco da questa valle...
 
 E0504.0	(voice only)
-E0504.1	Zia	In macchina c'era la tuta larga di Moe, // così papà ha detto che se la metteva se faceva fresco.
-E0504.2	Moe	È larga perché papà ci si è infilato a forza.
+E0504.1	Zia	In macchina c'era quella tuta tutta larga di Moe. // Papà ha detto che se fa freddo se la mette.
+E0504.2	Moe	Guarda che è diventata larga perché papà ci si è infilato a forza!
 E0504.3	Shirabe	Papà potrebbe mettersi anche quella di Shirabe?
 E0504.4	Zia	Bene, allora...
 E0504.5	Shirabe, Moe, Boku, Zia	Grazie per la cena.
@@ -77,8 +77,8 @@ E0504.6	Zia	Forse la mamma riuscirebbe a mettersela. // Però le farebbe da pant
 E0541.0	Shirabe	Uh, ho di nuovo fame...
 E0541.1	Boku	Ehi, Tappetta...
 E0541.2	Shirabe	Ah! Ti avevo detto che è proibito!
-E0541.3	Boku	Ma quando vi mettete in fila per altezza a scuola, tu che numero sei partendo da davanti?
+E0541.3	Boku	E allora, a scuola, quando vi mettete in fila per altezza, tu che posto hai?
 E0541.4	Shirabe	...Scusa tanto se sono la prima!
 E0541.5	Shirabe	Se mi chiami Tappetta, non ti perdono. // Un giorno Shirabe diventerà grande...
 E0541.6	Boku	Lo conosci Guts?
-E0541.7	Shirabe	Sì, conosco Gacchan. // È amico di Quattrocchi, quel fifone della classe di Shirabe, e del ciccione di una classe più avanti.
+E0541.7	Shirabe	Sì, conosco Gacchan. // È amico di Quattrocchi, quel fifone della classe di Shirabe, e di quel ciccione delle classi più grandi.

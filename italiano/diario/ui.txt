@@ -6,7 +6,7 @@ tex@T_CONFIG.heading	Opzioni
 tex@T_CONFIG.voice_text	Voce + Testo
 tex@T_CONFIG.voice_text_note	Puoi saltare
 tex@T_CONFIG.voice_only	Solo voce
-tex@T_CONFIG.voice_only_note	Salto vietato
+tex@T_CONFIG.voice_only_note	Non puoi saltare
 tex@T_CONFIG.stereo	Stereo
 tex@T_CONFIG.mono	Mono
 tex@T_CONFIG.action	Azione

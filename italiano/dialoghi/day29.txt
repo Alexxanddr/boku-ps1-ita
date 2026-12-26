@@ -3,7 +3,7 @@
 E2901.0	Zia	Boku, mi sembri già in forma!
 E2901.1	Boku	Sì, adesso sto bene.
 E2901.2	Zia	Davvero? Che bello!
-E2901.3	Zio	Quand'ero bambino... // era tutto più semplice. Ti prendevi un raffreddore e poi guarivi. Bei tempi.
+E2901.3	Zio	Da bambini... // si prendeva il raffreddore e poi si guariva. Com'era tutto semplice!
 E2901.4	Zia	Le cose semplici sono sempre le migliori.
 E2901.5	Boku	Lo dite come se io fossi...
 E2901.6	Shirabe	Ma i maschi sono semplici!
@@ -49,7 +49,7 @@ E2922.0	Zia	Aaah, magari ne sforno un altro anch'io...
 
 E2930.0	Moe	A proposito, Boku, oggi è la data prevista per il parto della tua mamma.
 E2930.1	Boku	Eh? Che vuol dire data prevista?
-E2930.2	Moe	Mmm, è il giorno in cui dovrebbe nascere il bambino!
+E2930.2	Moe	Mmm, è il giorno in cui il bambino ha in programma di nascere!
 E2930.3	Boku	Onee-chan, ho trovato una cosa strana nella grotta.
 E2930.4	Moe	Oh, una cosa strana? Buon per te. // Potrebbe diventare il tuo tesoro per tutta la vita, Boku. // Custodiscilo con tanta, tanta cura.
 E2930.5	Boku	Quindi uno ha già degli impegni prima ancora di nascere.
@@ -64,7 +64,7 @@ E2940.2	Shirabe	Eh? Non lo sai?
 E2940.3	Shirabe	Uffa, con te non c'è speranza! Tanto vale che te ne torni subito a casa tua...
 E2940.4	Shirabe	Allora, Jumbo-san è un pesce... // Abita poco oltre il succhiasucchia viola ed è un grande amico di Shirabe.
 E2940.5	Shirabe	Se lo sarà mangiato qualcuno? Ma perché... // perché spariscono tutti, proprio tutti, senza che te ne accorga?
-E2940.6	Shirabe	Prima di tornare a casa, ci sei andato a salutare Jumbo-san come si deve?
+E2940.6	Shirabe	Ehi, sei già andato a salutare Jumbo-san come si deve, prima di tornartene a casa?
 E2940.7	Boku	E chi è?
 E2940.8	Shirabe	Eh? Non lo sai? È un pesce grosso... // Sei stato qui un mese intero e non sai nemmeno questo? // Uffa, con te non c'è speranza! E allora vattene a casa tua! // Abita poco oltre il succhiasucchia viola... // È grosso grosso, ma proprio grosso!
 E2940.9	Shirabe	Ma perché... perché spariscono tutti, proprio tutti, senza che te ne accorga?
@@ -106,5 +106,5 @@ E2941.0	Shirabe	Adesso che sei un fratello maggiore, non montarti la testa.
 E2941.1	Boku	Beee!
 E2941.2	Shirabe	Anche Shirabe vuole un fratellino. Chissà se qualcuno me ne dà uno?
 E2941.3	Boku	Perché non ne fai uno tu?
-E2941.4	Shirabe	Neanche per sogno! Voglio godermi ancora un bel po' la vita da single!
+E2941.4	Shirabe	Neanche per sogno! Voglio godermi ancora un bel po' la vita da signorina!
 E2941.5	Shirabe	Quando avrò un fratellino, ne farò il mio scagnozzo!

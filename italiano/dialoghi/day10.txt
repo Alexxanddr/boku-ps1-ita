@@ -1,7 +1,7 @@
 # Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
 E1021.0	Zia	Oh... Sta finendo il mirin. // Be', magari domani.
 
-E1020.0	Zia	Moe ha detto: "Per Boku il divieto è tolto!", sai. // Eh eh... Chissà cosa le sarà preso. // Se sei curioso, perché non vai a vedere in camera sua?
+E1020.0	Zia	Sai che ha detto Moe? "Boku ha il via libera!" // Eh eh... Chissà cosa le sarà preso. // Se sei curioso, perché non vai a vedere in camera sua?
 E1020.1	Zia	Salsa di soia... zenzero... zucchero... // ...E il pesce come lo faccio?
 E1020.2	Zia	Anche oggi tira un bel venticello.
 
@@ -14,8 +14,8 @@ E1013.0	Zio	Kaoru, mi porti una birra?
 E1013.1	Zio	Kaoru, dai.
 E1013.2	Zia	Se te la porto, quanto mi dai?
 E1013.3	Zio	Adesso, per principio, a prendermela io non ci vado!
-E1013.4	Zia	Nessuno avrà problemi.
-E1013.5	Zio	"Nessuno"? E io, allora?
+E1013.4	Zia	Non è un problema per nessuno.
+E1013.5	Zio	Come sarebbe, per nessuno? E io, allora?
 
 E1031.0	Moe	Eh eh eh... In questo momento Onee-chan // è tutta presa a scrivere una cosa molto, molto importante.
 E1031.1	Moe	Domani... chissà se sarà sereno?

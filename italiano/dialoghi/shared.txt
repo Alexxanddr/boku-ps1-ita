@@ -46,7 +46,7 @@ E8051.0	(unlabelled)	Da destra: farina, zucchero, sale.
 E0835.0	(voice only)
 E0835.1	(unlabelled)	È chiuso a chiave.
 
-E8014.0	(unlabelled)	C'è uno zainetto rosso di scuola tutto coperto di adesivi.
+E8014.0	(unlabelled)	C'è uno zainetto di scuola rosso, tutto coperto di adesivi.
 
 E4014.0	(voice only)
 
@@ -102,22 +102,22 @@ E4027.0	[SEL]	Cosa vuoi guardare? | Kit per raccogliere insetti | Diario illustr
 
 E4033.0	Boku	Chissà se c'è qualcosa.
 E4033.1	Boku	Non c'è niente.
-E4033.2	[SEL]	Spalma acqua e zucchero | Dai un calcio all'albero
+E4033.2	[SEL]	Spalma l'acqua zuccherata | Dai un calcio all'albero
 E4033.3	Boku	Evviva!
 
 E4034.0	Boku	Chissà se c'è qualcosa.
 E4034.1	Boku	Non c'è niente.
-E4034.2	[SEL]	Spalma acqua e zucchero | Dai un calcio all'albero
+E4034.2	[SEL]	Spalma l'acqua zuccherata | Dai un calcio all'albero
 E4034.3	Boku	Evviva!
 
 E4035.0	Boku	Chissà se c'è qualcosa.
 E4035.1	Boku	Non c'è niente.
-E4035.2	[SEL]	Spalma acqua e zucchero | Dai un calcio all'albero
+E4035.2	[SEL]	Spalma l'acqua zuccherata | Dai un calcio all'albero
 E4035.3	Boku	Evviva!
 
 E4036.0	Boku	Chissà se c'è qualcosa.
 E4036.1	Boku	Non c'è niente.
-E4036.2	[SEL]	Spalma acqua e zucchero | Dai un calcio all'albero
+E4036.2	[SEL]	Spalma l'acqua zuccherata | Dai un calcio all'albero
 E4036.3	Boku	Evviva!
 
 E4038.0	Boku	......
@@ -154,12 +154,12 @@ E6000.0	Boku	Congratulazioni, signorina strana.
 E6000.1	Saori	......
 E6000.2	Boku	Non sei contenta?
 E6000.3	Saori	Non so... sai com'è.
-E6000.4	Boku	Chissà perché?
+E6000.4	Boku	Quale sarà mai il motivo?
 E6000.5	Saori	Proprio non ci riesco.
 E6000.6	Boku	Però adesso diventerai famosa in un attimo, no?
 E6000.7	Saori	Ah ah... Scemo. Hai mai sentito parlare dell'ibis crestato? // Finalmente ho trovato un posto dove vivono i lupi e non posso dirlo a nessuno.
 E6000.8	Boku	...Eh?
-E6000.9	Saori	Però perché mai si sarà avvicinato per dell'acqua e zucchero? // C'è chi ha scritto che gli piace il sale...
+E6000.9	Saori	Ma perché mai si sarà avvicinato per un po' d'acqua zuccherata? // C'è chi ha scritto che ai lupi piace il sale...
 E6000.10	Saori	Hai fatto qualcosa vicino alla macchina fotografica?
 E6000.11	Boku	......
 
@@ -191,7 +191,7 @@ E6004.19	Saori	Proprio quelli che di fronte alla natura non hanno paura di nient
 E6004.20	Boku	Adesso parli di paesi stranieri?
 E6004.21	Boku	Hic!
 E6004.22	Saori	No.
-E6004.23	Saori	Parlo di qui intorno.
+E6004.23	Saori	Parlo di qui, proprio qui.
 E6004.24	Boku	...Le tette?
 E6004.25	Boku	Hic!
 E6004.26	Saori	...Non proprio. // Ah, già... Ho dato un bacio a un bambino delle elementari, ora mi toccherà sposarlo.
@@ -255,7 +255,7 @@ E8020.0	(unlabelled)	Un secchio grande con su scritto "Smalto segreto"...
 
 E8021.0	(unlabelled)	Ci sono due panini ammuffiti della mensa.
 
-E8022.0	(unlabelled)	Ho trovato una carta Rider dell'Uomo Ragno! Ma è fradicia e cade a pezzi.
+E8022.0	(unlabelled)	Ho trovato una figurina dei Rider con l'Uomo Ragno! Ma è fradicia e cade a pezzi.
 
 E8023.0	(unlabelled)	Qui c'è un sandalo solo.
 
@@ -309,17 +309,17 @@ E4028.3	(voice only)
 E4028.4	Zia	Peccato, hai sbagliato.
 E4028.5	Zia	Ta-daa! Sbagliato! // Ricordati che in frigo ci sono anche gli ingredienti per la colazione.
 E4028.6	Zia	Mi sa che hai sbagliato. // Le vacanze estive stanno per finire, Boku. Vedi di indovinare, eh?
-E4028.7	Zia	Stasera per cena c'era... // Hamburger, verdure stufate e gamberetti di fiume fritti, alla maniera della zia.
-E4028.8	Zia	Stasera per cena c'era... // Tonkatsu, tofu all'uovo, vongole al vapore di sakè e fave appena raccolte.
-E4028.9	Zia	Stasera per cena c'era... // Involtini primavera, happosai, zuppa e insalata di tofu. Ho provato a fare tutto alla cinese.
-E4028.10	Zia	Stasera per cena c'era... // Sashimi, alghe hijiki stufate e tempura. Per un menu tutto giapponese.
-E4028.11	Zia	Stasera per cena c'era... // Branzino alla mugnaia, pollo bang bang, fagottini di tofu e tofu freddo. Tuutti i piatti preferiti della zia.
-E4028.12	Zia	Stasera per cena c'era... // Omurice, formaggio al cartoccio, tofu fritto in umido con verdure e altro. Ho provato a mescolare un po'.
-E4028.13	Zia	Stasera per cena c'era... // Riso saltato, zuppa cinese, maiale in agrodolce, shumai e altro. Tutto secondo i gusti di Shirabe.
-E4028.14	Zia	Stasera per cena c'era... // Involtini di verza, melanzane alla griglia e una frittata, il tutto secondo i gusti di Moe.
-E4028.15	Zia	Stasera per cena c'era... // Riso al curry, sugarello in carpione, insalata, edamame e via dicendo. Ci ho messo un bell'impegno!
-E4028.16	Zia	Stasera per cena c'era... // Spaghetti, melanzane fredde, tofu fritto alla griglia, zuppa e insalata. All'italiana, per modo di dire.
-E4028.17	Zia	Stasera per cena c'era... // Il menu Torre, con i nigiri più pregiati. Me lo sono fatto portare da Osho Sushi, a Sagi-no-sato.
+E4028.7	Zia	Stasera abbiamo mangiato... // Hamburger, verdure stufate e gamberetti di fiume fritti, alla maniera della zia.
+E4028.8	Zia	Stasera abbiamo mangiato... // Tonkatsu, tofu all'uovo, vongole al vapore di sakè e fave appena raccolte.
+E4028.9	Zia	Stasera abbiamo mangiato... // Involtini primavera, happosai, zuppa e insalata di tofu. Ho provato a fare tutto alla cinese.
+E4028.10	Zia	Stasera abbiamo mangiato... // Sashimi, alghe hijiki stufate e tempura. Per un menu tutto giapponese.
+E4028.11	Zia	Stasera abbiamo mangiato... // Branzino alla mugnaia, pollo bang bang, fagottini di tofu e tofu freddo. Tuutti i piatti preferiti della zia.
+E4028.12	Zia	Stasera abbiamo mangiato... // Omurice, formaggio al cartoccio, tofu fritto in umido con verdure... Ho messo insieme un po' di tutto.
+E4028.13	Zia	Stasera abbiamo mangiato... // Riso saltato, zuppa cinese, maiale in agrodolce, shumai e altro. Tutto secondo i gusti di Shirabe.
+E4028.14	Zia	Stasera abbiamo mangiato... // Involtini di verza, melanzane alla griglia e una frittata, il tutto secondo i gusti di Moe.
+E4028.15	Zia	Stasera abbiamo mangiato... // Riso al curry, sugarello in carpione, insalata, edamame e via dicendo. Ci ho messo un bell'impegno!
+E4028.16	Zia	Stasera abbiamo mangiato... // Spaghetti, melanzane fredde, tofu fritto alla griglia, zuppa e insalata. All'italiana, per modo di dire.
+E4028.17	Zia	Stasera abbiamo mangiato... // Il menu Torre, con i nigiri più pregiati. Me lo sono fatto portare da Osho Sushi, a Sagi-no-sato.
 
 E0020.0	[SEL]	Vuoi fare il bagno? | Sì | No
 E0020.1	(voice only)
@@ -351,15 +351,15 @@ E0807.3	Boku	Oh issa!
 E0807.4	(voice only)
 E0807.5	Boku	Evviva!
 
-E0830.0	Moe	Eheh, alla fine Boku ci ha invaso...
+E0830.0	Moe	Eh eh, alla fine Boku è riuscito a intrufolarsi...
 E0830.1	Boku	Moe-neechan... // posso venire a giocare qui quando voglio?
 E0830.2	Moe	Sì, certo. // Però fai piano quando studio.
-E0830.3	Boku	Ah, allora ti piace studiare, Moe.
+E0830.3	Boku	Ah, allora ti piace studiare, Onee-chan.
 E0830.4	Moe	Ah ah ah... Mi piace solo studiare le cose che mi piacciono.
 E0830.5	Boku	E che cosa ti piace?
 E0830.6	Moe	Giapponese e disegno. Mi piace anche la musica.
 E0830.7	Boku	E che cosa non ti piace?
-E0830.8	Moe	...Inglese! // ...Insegna il vicepreside, ma con lui proprio non riesco a trovarmi. // Ci mette un'energia tale che a fine lezione siamo tutti sfiniti.
+E0830.8	Moe	...Inglese! // ...Ce lo insegna il vicepreside, ma con lui proprio non mi trovo. // Ci mette un'energia tale che a fine lezione siamo tutti sfiniti.
 E0830.9	Boku	Mmm, si impegna anche troppo, allora.
 
 E0833.0	(unlabelled)	Qui ci sono un sacco di brutte copie di una lettera.
@@ -385,7 +385,7 @@ E0923.2	Boku	Zia, facevi delle foto?
 E0923.3	Zia	Sì, ti fotografavo mentre facevi volare l'aquilone.
 E0923.4	Boku	Ah, tutto qui.
 E0923.5	Zia	Allora, facciamo una foto per ricordo.
-E0923.6	Zia	Sai che cosa piace allo zio?
+E0923.6	Zia	Qual è la cosa che piace di più allo zio?
 E0923.7	Boku	Eh?
 E0923.8	(voice only)
 E0923.9	Zia	Be', io torno a casa prima di te.
@@ -402,7 +402,7 @@ E0904.5	Zio	Mmm, ci vorrebbe una mosca da tenkara bella grossa.
 E0904.6	Boku	Cosa devo fare?
 E0904.7	Zio	Vediamo... // Va' a cercare su per i monti qualcosa che vada bene per fare la mosca. // Poi lo zio te ne prepara una bella grande a mano.
 E0904.8	Boku	Che cosa ci vuole per farla?
-E0904.9	Zio	Mmm... per esempio, una penna d'uccello // un po' rigida, come il pelo del nostro Ken-bo...
+E0904.9	Zio	Mmm... hai presente il nostro cane, // Ken-bo? Per esempio, una penna d'uccello un po' rigida come il suo pelo...
 E0904.10	Boku	Ah, è facile.
 E0904.11	Zio	Dici? Allora buona fortuna...
 
@@ -470,7 +470,7 @@ E1453.0	Quattrocchi	Ieri ho toccato un serpente per la prima volta in vita mia.
 E1453.1	Boku	Eh? I s-serpenti...
 E1453.2	Quattrocchi	Gacchan e Fat li toccano senza problemi. Ero l'unico a cui... faceva troppa paura toccarli.
 
-E1506.0	Boku	Chissà cos'è?
+E1506.0	Boku	Che cosa sarà mai?
 
 E4058.0	Boku	Oh, oh, oh......
 E4058.1	(voice only)
@@ -525,15 +525,15 @@ E1653.0	Quattrocchi	Certi programmi in TV hanno titoli strani, no? Voglio dire..
 
 E1604.0	Zio	Grazie per la cena.
 E1604.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
-E1604.2	Zia	Ecco, Boku, questo è per te.
-E1604.3	Boku	Ah, la foto è pronta. Grazie, zia.
+E1604.2	Zia	Ecco, Boku, questa è per te.
+E1604.3	Boku	Oh, è pronta la foto. Grazie, zia.
 
 E1707.0	Narratore	Sul cartello... // "Per la vostra sicurezza, iniziate la salita entro le 11 del mattino." // ...c'era scritto proprio così.
 
 E1761.0	(voice only)
 E1761.1	Narratore	All'improvviso era comparso uno strano marchingegno...
 
-E1762.0	Boku	Chissà cos'è?
+E1762.0	Boku	Che cosa sarà mai?
 
 E1763.0	Narratore	Lì c'era un pollo morto, appeso.
 
@@ -566,11 +566,11 @@ E1805.1	Zia	Ah, hai ragione... Sarà finito il loro tempo. // Adesso mi sa che c
 E1861.0	Donna	Ehi, bel lavoro.
 E1861.1	Boku	Ma tu chi sei?
 E1861.2	Donna	Presentati prima tu, Ragazzo Numero Uno.
-E1861.3	Boku	Io sono io.
-E1861.4	Donna	Eh? "Io sono io"? Allora da oggi ti chiamo Boku.
-E1861.5	Boku	Appunto, è quello che ho detto.
+E1861.3	Boku	Io sono Boku.
+E1861.4	Donna	Eh? "Io sono io"? E va bene, da oggi ti chiamo Boku.
+E1861.5	Boku	È quello che ti ho detto!
 E1861.6	Donna	Che bambino strano.
-E1861.7	Boku	Da che pulpito.
+E1861.7	Boku	Senti chi parla!
 E1861.8	Donna	Vedi, questo apparecchio ha un sensore qui...
 E1861.9	Boku	Non ti ho ancora chiesto niente!
 E1861.10	Donna	Ma stavi per farlo, no?
@@ -585,7 +585,7 @@ E1861.18	Boku	Eh?
 E1861.19	Donna	Al lupo giapponese... Be', tanto non saprai neanche cos'è.
 E1861.20	Boku	Sei tu la Ragazza Lupo?
 E1861.21	Donna	Eh?
-E1861.22	Boku	E ti chiamano anche la Signora del Bagno...
+E1861.22	Boku	E ti chiamano anche la Signorina del Bagno...
 E1861.23	Donna	Gah ah ah... Ma tu chi diavolo sei?
 E1861.24	Boku	Un essere umano.
 E1861.25	Donna	Uffa, queste battute da mocciosi mi spiazzano.
@@ -599,8 +599,8 @@ E1861.32	(voice only)	Presentati prima tu, Ragazzo Numero Uno.
 E1861.33	Saori	Ecco, così.
 E1861.34	Saori	Domani vieni alla mia tenda. // Ho un sacco di libri interessanti.
 
-E1850.0	Quattrocchi	Ehi, dicono che il campione di yo-yo sia arrivato fin qui, al paese vicino!
-E1850.1	Fat	Il campione? Ah, parli di me.
+E1850.0	Quattrocchi	Ehi, dicono che il campione di yo-yo sia arrivato fino al paese qui accanto!
+E1850.1	Fat	Il campione? Ah, parli del sottoscritto.
 
 E1909.0	(voice only)
 
@@ -617,7 +617,7 @@ E1960.9	Saori	Boku! Ti piace qui?
 E1960.10	Boku	Sì.
 E1960.11	Saori	Allora torna a trovarmi.
 
-E1961.0	Narratore	Nella tenda c'erano moltissimi libri e fotografie, // e quadri di fiori, erbe e alberi dai tratti delicati...
+E1961.0	Narratore	Nella tenda c'erano moltissimi libri e fotografie, // e dipinti di fiori delicati, erbe e alberi...
 
 E1962.0	Boku	Che storie raccontano i libri nella tenda?
 E1962.1	Saori	Mmm, libri di scienze naturali, dotti, difficili e inquietanti... // Libri di ideologia, tutti amore, pace e vita su Marte... // E poi libri sul mio caro Lupo-kun, e via dicendo...
@@ -644,7 +644,7 @@ E1952.0	Fat	Sai quei gelati che sotto il coperchio ti dicono se hai vinto? // Un
 
 E1953.0	Quattrocchi	Le cronache di Narnia... Che storia hai letto per prima?
 
-E2005.0	Boku	Mi è caduta l'acqua e zucchero.
+E2005.0	Boku	Mi è caduta l'acqua zuccherata.
 E2005.1	Boku	Ti piacciono le cose dolci?
 E2005.2	(voice only)
 
@@ -673,7 +673,7 @@ E6001.6	Boku	Da oggi è un pochino autunno.
 E6001.7	Saori	Eh?
 E6001.8	Saori	Cosa te lo fa pensare?
 E6001.9	Boku	Le libellule... Ce ne sono un sacco che volano.
-E6001.10	Saori	Ah, quando sono diventate così tante...
+E6001.10	Saori	Toh, quand'è che sono diventate così tante?
 E6001.11	Saori	Da piccola abitavo nel paese ai piedi di questa montagna. // Anche quel giorno c'erano un sacco di libellule in volo, proprio come oggi...
 E6001.12	Saori	Quando ero ancora più piccola di te, Boku... // Venni da queste parti a fare una camminata con la mia famiglia... // Quel giorno mi persi senza accorgermene... // Si fece sera e mi prese la paura... // Mi sedetti a piangere su un grosso sasso in riva al fiume... // E poi, quella voce...
 E6001.13	Boku	Che voce era?
@@ -682,7 +682,7 @@ E6001.15	Saori	Mi spaventai e corsi a gambe levate giù per il sentiero, nella l
 E6001.16	Boku	Allora quella voce ti ha salvata?
 E6001.17	Saori	Sì, alla fine me la sono spiegata così.
 E6001.18	Boku	Chi è che ululava?
-E6001.19	Saori	Un lupo giapponese... // La voce di un lupo giapponese, che doveva essere estinto da tanto, tanto tempo...
+E6001.19	Saori	Un lupo giapponese... // La voce del lupo giapponese, che si credeva estinto da tanto, tanto tempo...
 
 E2206.0	Boku	Aaah, un serpente!
 E2206.1	Boku	No, no, ho detto di no!
@@ -696,18 +696,18 @@ E2206.7	Zio	Ah ah ah, un maschietto non deve avere paura per così poco.
 E2207.0	Narratore	A terra c'era la pelle di un serpente, tanto secca da fare quasi tristezza.
 E2207.1	(unlabelled)	Hai trovato la muta del serpente.
 
-E2261.0	Narratore	L'acqua e zucchero era sparita.
+E2261.0	Narratore	L'acqua zuccherata era sparita.
 
 E6100.0	Boku	Congratulazioni, signorina strana.
 E6100.1	Saori	......
 E6100.2	Boku	Non sei contenta?
 E6100.3	Saori	Non so... sai com'è.
-E6100.4	Boku	Chissà perché?
+E6100.4	Boku	Quale sarà mai il motivo?
 E6100.5	Saori	Proprio non ci riesco.
 E6100.6	Boku	Però adesso diventerai famosa in un attimo, no?
 E6100.7	Saori	Ah ah... Scemo. Hai mai sentito parlare dell'ibis crestato? // Finalmente ho trovato un posto dove vivono i lupi e non posso dirlo a nessuno.
 E6100.8	Boku	...Eh?
-E6100.9	Saori	Però perché mai si sarà avvicinato per dell'acqua e zucchero? // C'è chi ha scritto che gli piace il sale...
+E6100.9	Saori	Ma perché mai si sarà avvicinato per un po' d'acqua zuccherata? // C'è chi ha scritto che ai lupi piace il sale...
 E6100.10	Saori	Hai fatto qualcosa vicino alla macchina fotografica?
 
 E6101.0	Boku	Eccomi.
@@ -720,7 +720,7 @@ E6101.6	Boku	Da oggi è un pochino autunno.
 E6101.7	Saori	Eh?
 E6101.8	Saori	Cosa te lo fa pensare?
 E6101.9	Boku	Le libellule... Ce ne sono un sacco che volano.
-E6101.10	Saori	Ah, quando sono diventate così tante...
+E6101.10	Saori	Toh, quand'è che sono diventate così tante?
 E6101.11	Saori	Da piccola abitavo nel paese ai piedi di questa montagna. // Anche quel giorno c'erano un sacco di libellule in volo, proprio come oggi...
 E6101.12	Saori	Quando ero ancora più piccola di te, Boku... // Venni da queste parti a fare una camminata con la mia famiglia... // Quel giorno mi persi senza accorgermene... // Si fece sera e mi prese la paura... // Mi sedetti a piangere su un grosso sasso in riva al fiume... // E poi, quella voce...
 E6101.13	Boku	Che voce era?
@@ -729,7 +729,7 @@ E6101.15	Saori	Mi spaventai e corsi a gambe levate giù per il sentiero, nella l
 E6101.16	Boku	Allora quella voce ti ha salvata?
 E6101.17	Saori	Sì, alla fine me la sono spiegata così.
 E6101.18	Boku	Chi è che ululava?
-E6101.19	Saori	Un lupo giapponese... // La voce di un lupo giapponese, che doveva essere estinto da tanto, tanto tempo...
+E6101.19	Saori	Un lupo giapponese... // La voce del lupo giapponese, che si credeva estinto da tanto, tanto tempo...
 
 E6102.0	Boku	Senti, non è venuta fuori una foto strana?
 E6102.1	Saori	Quant'è grande il cielo...
@@ -759,7 +759,7 @@ E6104.19	Saori	Proprio quelli che di fronte alla natura non hanno paura di nient
 E6104.20	Boku	Adesso parli di paesi stranieri?
 E6104.21	Boku	Hic!
 E6104.22	Saori	No.
-E6104.23	Saori	Parlo di qui intorno.
+E6104.23	Saori	Parlo di qui, proprio qui.
 E6104.24	Boku	...Le tette?
 E6104.25	Boku	Hic!
 E6104.26	Saori	...Non proprio. // Ah, già... Ho dato un bacio a un bambino delle elementari, ora mi toccherà sposarlo.
@@ -816,7 +816,7 @@ E2303.3	Moe	...
 E2303.4	(unlabelled)	Comunque, ve la leggo.
 E2303.5	Shirabe	Che cos'è?
 E2303.6	Moe	Shirabe, zitta! // Sto per leggere...
-E2303.7	Moe	Primavera: lo scorrere del grande fiume, il profumo dei fiori rigogliosi... // Ora l'America, il paese dei sogni che ho conosciuto nei romanzi d'avventura di Mark Twain, e // il mio paese natale... questa mia amata patria, il Giappone, si combattono. // Tom Sawyer. Huckleberry Finn. // Il vento e la luce del sole sui prati e sulle colline dove hanno giocato... // Avrei voluto sentirli un giorno sulla mia pelle... // Fino a oggi ho studiato la loro lingua in segreto, con tutto l'impegno di cui ero capace, ma... // a quanto pare, ormai anche questo sta per finire. // Ho dovuto nascondere qui anche il mio dizionario d'inglese. // Se questa guerra dovesse finire e io fossi ancora in vita, // questo mio proposito innocente, limpido come acqua di sorgente... // e questa gioia, come il vento del sud che annuncia la primavera... // vorrei ritrovarli dentro di me, negli anni a venire.    Primavera, Showa 17...
+E2303.7	Moe	Primavera. Lo scorrere del grande fiume, il profumo dei fiori ormai tutti sbocciati... // Oggi l'America, la terra dei sogni che ho conosciuto nei romanzi d'avventura di Mark Twain, // è in guerra con la terra che mi ha dato i natali... la mia amata patria, il Giappone. // Tom Sawyer. Huckleberry Finn. // Il vento e la luce del sole sui prati e sulle colline dove hanno giocato... // Avrei voluto sentirli un giorno sulla mia pelle... // Fino a oggi ho studiato la loro lingua in segreto, con tutto l'impegno di cui ero capace, ma... // a quanto pare, ormai anche questo sta per finire. // Ho dovuto nascondere qui anche il mio dizionario d'inglese. // Se alla fine di questa guerra sarò ancora in vita, // questo mio proposito innocente, limpido come acqua di sorgente... // e questo slancio, simile al vento del sud che annuncia la primavera... // vorrei trasmetterli alla persona che sarò un giorno.    Primavera, Showa 17...
 E2303.8	Zio	E il nome?
 E2303.9	Moe	Non c'è scritto.
 E2303.10	Zio	Capisco...
@@ -827,8 +827,8 @@ E2305.1	Narratore	Forse era qualcosa a cui qualcuno teneva... // Con questo pens
 
 E2304.0	Zio	Grazie per la cena.
 E2304.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
-E2304.2	Zia	Ecco, Boku, questo è per te.
-E2304.3	Boku	Ah, la foto è pronta. Grazie, zia.
+E2304.2	Zia	Ecco, Boku, questa è per te.
+E2304.3	Boku	Oh, è pronta la foto. Grazie, zia.
 
 E2405.0	Narratore	Quel buco sembrava portare da qualche parte... // Almeno, così mi parve.
 
@@ -852,28 +852,28 @@ E2401.16	Shirabe	Con la mia Mercedes!
 E2401.17	Zio	Allora, buon appetiiito!
 E2401.18	Shirabe, Moe, Boku, Zia	Buon appetiiito!
 
-E2451.0	Guts	L'anno scorso ho rubato un campione di minerale dall'aula di scienze... // Be', è solo minerale di ferro, ma è un tesoro. Pesa in mano e luccica...
+E2451.0	Guts	L'anno scorso ho rubato un campione di minerale dall'aula di scienze... // È solo minerale di ferro, ma per me è un tesoro. È bello pesante e luccica...
 
 E2452.0	Fat	Menko? E che roba è? // Da queste parti li chiamiamo patchi. // Quelle fossette servono a tenerli insieme con gli elastici, sai. // Eh? Lo sanno tutti...?
 
 E2453.0	Quattrocchi	Della Leggenda degli otto cani dei Satomi so tutti i nomi delle gemme, // ma sull'ordine ho sempre dei dubbi...
 
 E2505.0	Boku	Uaaau...
-E2505.1	Narratore	Proprio sulla cima del monte Teppen, chissà perché, quel panorama che avevo conquistato con un po' di fatica... // con tutta la cura possibile, piano, pianissimo... // decisi di osservarlo bene da un capo all'altro...
-E2505.2	Narratore	Più in là, dove il mio sguardo sfiorava le cime degli alberi del bosco più vicino... // c'erano prima di tutto la casa dello zio e il cachi in giardino, // che luccicavano appena al sole estivo... // e ancora più in là, dove il profilo dei monti si addolciva, // vedevo i tetti di tegole rosse delle case di Sagi-no-sato...
-E2505.3	Narratore	E a ovest della collina, quasi fra le braccia del bosco che l'avvolgeva, // correva un'autostrada, dritta davanti a sé... // e laggiù, dove puntava la strada, scintillava il mare d'agosto, pieno di vita...
+E2505.1	Narratore	In cima al monte Teppen, chissà perché, volli fissarmi in mente quel panorama conquistato con un po' di fatica... // piano, pianissimo, con tutta la cura possibile... // osservarlo bene da un capo all'altro...
+E2505.2	Narratore	Oltre le cime degli alberi del bosco più vicino... // scorsi dapprima la casa di mio zio e l'albero di cachi in giardino, // che tremolavano appena nella luce del sole estivo... // e più in là, dove il profilo dei monti si addolciva, // i tetti di tegole rosse delle case di Sagi-no-sato...
+E2505.3	Narratore	E a ovest della collina, quasi fra le braccia del bosco che l'avvolgeva, // un'autostrada correva in linea retta... // e laggiù, dove puntava la strada, scintillava il mare d'agosto, pieno di vita...
 
 E2506.0	Narratore	L'avevano costruito quelli che erano saliti fin lassù, posando con cura una pietra dopo l'altra.
 
 E2504.0	Boku	Sapete, oggi sono // arrivato fino in cima alla montagna con le due antenne.
 E2504.1	Zio	Eh? Sei salito fin sul monte Teppen... Che vista da lassù, vero?
 E2504.2	Boku	Sì.
-E2504.3	Zia	Ci siamo saliti anche noi, poco dopo esserci trasferiti. // Quando vidi il panorama da lassù... // ah... pensai con tutto il cuore che ero contenta di essere venuta a vivere qui.
+E2504.3	Zia	Ci siamo saliti anche noi, poco dopo esserci trasferiti. // Quando vidi il panorama da lassù... // ah, fui proprio felice di essere venuta a vivere qui.
 E2504.4	Boku	Io...
 E2504.5	Zia	Mmh? Che c'è?
 E2504.6	Narratore	Non volevo ancora tornare a casa... // Per qualche ragione, non riuscii a dire quelle poche parole.
 E2504.7	Boku	...Anch'io sono contento di essere venuto qui.
-E2504.8	Zia	Mm-mm-mm... Grazie. // Sono contenta che qui ti piaccia, Boku.
+E2504.8	Zia	Eh eh eh... Grazie. // Sono contenta che qui ti piaccia, Boku.
 E2504.9	Shirabe	Senza neanche accorgertene, sei diventato uno di famiglia, proprio come noi.
 E2504.10	Boku	Allora sono anche l'Onii-chan di Shirabe?
 E2504.11	Shirabe	Neanche per sogno!
@@ -883,7 +883,7 @@ E2504.14	Shirabe, Moe, Boku, Zia	Grazie per la cena.
 
 E2605.0	Narratore	D'un tratto l'aria si fece fredda e mi fermai dov'ero...
 
-E2651.0	Guts	Ehi, hai visto l'omaggio di Kagaku di questo mese?
+E2651.0	Guts	Ehi, hai visto cosa regalano con il numero di questo mese di Kagaku?
 E2651.1	Boku	Eh? Cos'è, cos'è?
 E2651.2	Guts	Cooosa? Non lo sai? È un rover lunare!
 
@@ -898,17 +898,17 @@ E4064.3	(voice only)
 E4064.4	Zia	Peccato, hai sbagliato.
 E4064.5	Zia	Ta-daa! Sbagliato! // Ricordati che in frigo ci sono anche gli ingredienti per la colazione.
 E4064.6	Zia	Mi sa che hai sbagliato. // Le vacanze estive stanno per finire, Boku. Vedi di indovinare, eh?
-E4064.7	Zia	Stasera per cena c'era... // Hamburger, verdure stufate e gamberetti di fiume fritti, alla maniera della zia.
-E4064.8	Zia	Stasera per cena c'era... // Tonkatsu, tofu all'uovo, vongole al vapore di sakè e fave appena raccolte.
-E4064.9	Zia	Stasera per cena c'era... // Involtini primavera, happosai, zuppa e insalata di tofu. Ho provato a fare tutto alla cinese.
-E4064.10	Zia	Stasera per cena c'era... // Sashimi, alghe hijiki stufate e tempura. Per un menu tutto giapponese.
-E4064.11	Zia	Stasera per cena c'era... // Branzino alla mugnaia, pollo bang bang, fagottini di tofu e tofu freddo. Tuutti i piatti preferiti della zia.
-E4064.12	Zia	Stasera per cena c'era... // Omurice, formaggio al cartoccio, tofu fritto in umido con verdure e altro. Ho provato a mescolare un po'.
-E4064.13	Zia	Stasera per cena c'era... // Riso saltato, zuppa cinese, maiale in agrodolce, shumai e altro. Tutto secondo i gusti di Shirabe.
-E4064.14	Zia	Stasera per cena c'era... // Involtini di verza, melanzane alla griglia e una frittata, il tutto secondo i gusti di Moe.
-E4064.15	Zia	Stasera per cena c'era... // Riso al curry, sugarello in carpione, insalata, edamame e via dicendo. Ci ho messo un bell'impegno!
-E4064.16	Zia	Stasera per cena c'era... // Spaghetti, melanzane fredde, tofu fritto alla griglia, zuppa e insalata. All'italiana, per modo di dire.
-E4064.17	Zia	Stasera per cena c'era... // Il menu Torre, con i nigiri più pregiati. Me lo sono fatto portare da Osho Sushi, a Sagi-no-sato.
+E4064.7	Zia	Stasera abbiamo mangiato... // Hamburger, verdure stufate e gamberetti di fiume fritti, alla maniera della zia.
+E4064.8	Zia	Stasera abbiamo mangiato... // Tonkatsu, tofu all'uovo, vongole al vapore di sakè e fave appena raccolte.
+E4064.9	Zia	Stasera abbiamo mangiato... // Involtini primavera, happosai, zuppa e insalata di tofu. Ho provato a fare tutto alla cinese.
+E4064.10	Zia	Stasera abbiamo mangiato... // Sashimi, alghe hijiki stufate e tempura. Per un menu tutto giapponese.
+E4064.11	Zia	Stasera abbiamo mangiato... // Branzino alla mugnaia, pollo bang bang, fagottini di tofu e tofu freddo. Tuutti i piatti preferiti della zia.
+E4064.12	Zia	Stasera abbiamo mangiato... // Omurice, formaggio al cartoccio, tofu fritto in umido con verdure... Ho messo insieme un po' di tutto.
+E4064.13	Zia	Stasera abbiamo mangiato... // Riso saltato, zuppa cinese, maiale in agrodolce, shumai e altro. Tutto secondo i gusti di Shirabe.
+E4064.14	Zia	Stasera abbiamo mangiato... // Involtini di verza, melanzane alla griglia e una frittata, il tutto secondo i gusti di Moe.
+E4064.15	Zia	Stasera abbiamo mangiato... // Riso al curry, sugarello in carpione, insalata, edamame e via dicendo. Ci ho messo un bell'impegno!
+E4064.16	Zia	Stasera abbiamo mangiato... // Spaghetti, melanzane fredde, tofu fritto alla griglia, zuppa e insalata. All'italiana, per modo di dire.
+E4064.17	Zia	Stasera abbiamo mangiato... // Il menu Torre, con i nigiri più pregiati. Me lo sono fatto portare da Osho Sushi, a Sagi-no-sato.
 
 E3171.0	Papà	Be', vi ringrazio tutti per come vi siete presi cura di lui... // Ehi, mi raccomando, ringraziali come si deve...
 E3171.1	Narratore	Rivedevo mio padre dopo un mese e, chissà perché, sprizzava energia, // come se fosse diventato un'altra persona.
@@ -933,8 +933,8 @@ E3176.2	Zia	Sì!
 
 E3177.0	Moe	Ehi, mamma! Non vale!
 E3177.1	Zio	Che succede?
-E3177.2	Moe	Almeno per ora, per il momento... // quello a cui voglio bene dovresti essere tu, papà...
-E3177.3	Zio	Per il momento, eh... Mmm... // E qui il dolore di un padre di figlie raggiunge l'apice, con tutti gli onori...
+E3177.2	Moe	Almeno per ora, per il momento... // il mio grande amore dovresti essere tu, papà...
+E3177.3	Zio	Per il momento, eh... Mmm... // Quanto a dispiaceri, a noi papà di figlie femmine non fate mancare proprio niente...
 E3177.4	Zia	Ah, sì? // Se vuoi papà come fidanzato, ricordati che proprio qui c'è una rivale temibile!
 E3177.5	Moe	Ah, sì? Be', neanch'io mi lascerò battere!
 

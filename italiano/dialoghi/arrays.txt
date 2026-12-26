@@ -10,13 +10,13 @@ exe@80029B20.2	(unlabelled)	Sin./des.: gira
 exe@80029B20.3	(unlabelled)	Giù: girati
 exe@80029B20.4	(unlabelled)	: Parla, esamina
 exe@80029B20.5	(unlabelled)	Salta, OK
-exe@80029B20.6	(unlabelled)	Salta la voce
+exe@80029B20.6	(unlabelled)	Ferma la voce
 exe@80029B20.7	(unlabelled)	: Corri
 exe@80029B20.8	(unlabelled)	: Apri il menu
 exe@80029B20.9	(unlabelled)	↓
 exe@80029B20.10	(unlabelled)	{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}{G:1481}
 exe@80029B20.11	(unlabelled)	Nel menu scegli: retino / gabbia /
-exe@80029B20.12	(unlabelled)	oggetti / pesca / aquiloni.
+exe@80029B20.12	(unlabelled)	borsa / pesca / aquiloni.
 exe@80029B20.13	(unlabelled)	○
 exe@80029B20.14	(unlabelled)	×
 exe@80029B20.15	(unlabelled)	{G:1482}{G:1483}{G:1484}
@@ -158,15 +158,15 @@ exe@800461CC.1	(unlabelled)	Aquilone Nina
 exe@800461CC.2	(unlabelled)	Aquilone a cicala
 exe@800461CC.3	(unlabelled)	Aquilone a uccello
 exe@800461CC.4	(unlabelled)	Aquilone a carpa
-exe@800461CC.5	(unlabelled)	Aquilone aereo
+exe@800461CC.5	(unlabelled)	Aquilone-aereo
 exe@800461CC.6	(unlabelled)	Aquilone a treno
 exe@800461CC.7	(unlabelled)	Aquilone di Boku
 
 exe@80046214.0	(unlabelled)	Tessera ginnastica
-exe@80046214.1	(unlabelled)	Gallette ricordo
+exe@80046214.1	(unlabelled)	Gallette in regalo
 exe@80046214.2	(unlabelled)	Accetta
 exe@80046214.3	(unlabelled)	Mazzo di petardi
-exe@80046214.4	(unlabelled)	Acqua e zucchero
+exe@80046214.4	(unlabelled)	Acqua zuccherata
 exe@80046214.5	(unlabelled)	Oggetto ignoto
 exe@80046214.6	(unlabelled)	Ana-ana-bobon
 exe@80046214.7	(unlabelled)	Nastro di Shirabe
@@ -196,29 +196,29 @@ exe@80046384.0	(unlabelled)	Trota iridea
 
 exe@80046390.0	(unlabelled)	Yamame
 
-exe@80046398.0	(unlabelled)	Ho badato alla casa per la visita al cimitero. Perciò me le hanno comprate.
+exe@80046398.0	(unlabelled)	Me le hanno comprate perché ho badato alla casa mentre erano al cimitero.
 exe@80046398.1	(unlabelled)	È pericolosa. I bambini non la devono toccare.
 exe@80046398.2	(unlabelled)	Con questi le formichine sono spacciate! È un po' da cattivi?
-exe@80046398.3	(unlabelled)	Con questa arriveranno un sacco d'insetti. È la mia acqua e zucchero speciale.
+exe@80046398.3	(unlabelled)	La mia acqua zuccherata speciale. Attirerà un sacco d'insetti!
 exe@80046398.4	(unlabelled)	L'ho trovato vicino al mare. Che forma strana. Chi l'ha perso?
-exe@80046398.5	(unlabelled)	Di chi è il tesoro? Gioca a nascondino in fondo alla grotta da tanto.
+exe@80046398.5	(unlabelled)	Di chi è questo tesoro? Da chissà quanto gioca a nascondino in fondo alla grotta.
 exe@80046398.6	(unlabelled)	L'ha perso Shirabe. Un bel nastrino rosso.
 exe@80046398.7	(unlabelled)	Un regalo di Shirabe. Girasoli belli vispi, ancora freschi.
 exe@80046398.8	(unlabelled)	Scusa, Ken-bo. D'inverno forse sentirai freddo solo lì.
-exe@80046398.9	(unlabelled)	È la prima che vedo. Si vede ancora tutta la forma del serpente.
+exe@80046398.9	(unlabelled)	Non ne avevo mai vista una. Ha ancora la forma del serpente!
 exe@80046398.10	(unlabelled)	Mettiamo questi bei fiori sotto pressa. Si chiamano botton d'oro.
 exe@80046398.11	(unlabelled)	Tanti chicchi lucidi, tutti in fila come si deve.
 exe@80046398.12	(unlabelled)	Per decenni in balia delle onde... Una cosa misteriosa lasciata da una balena.
 
 exe@80046614.0	(unlabelled)	Nel bosco, un lampo all'improvviso... Che spavento.
 exe@80046614.1	(unlabelled)	Non mi spavento più. Una macchina così... Beee!
-exe@80046614.2	(unlabelled)	Ero sicuro di aver fatto una posa un po' più bella...
+exe@80046614.2	(unlabelled)	Eppure ero sicuro di essermi messo in una posa più bella...
 exe@80046614.3	(unlabelled)	Naso da maialino!
 exe@80046614.4	(unlabelled)	Al momento giusto: in posa!
-exe@80046614.5	(unlabelled)	Io e Shirabe, tutti e due. La foto è della zia.
+exe@80046614.5	(unlabelled)	Io e Shirabe insieme. La foto l'ha fatta la zia.
 exe@80046614.6	(unlabelled)	Facevo volare l'aquilone e la zia è venuta a farmi la foto.
 exe@80046614.7	(unlabelled)	Davanti ai girasoli: in posa!
-exe@80046614.8	(unlabelled)	Ecco finalmente Lupo-kun. Però c'è qualcosa di strano?
+exe@80046614.8	(unlabelled)	Finalmente ho trovato Lupo-kun! Però... c'è qualcosa di strano, o sbaglio?
 exe@80046614.9	(unlabelled)	Ciao a tutti. Torno in città.
 exe@80046614.10	(unlabelled)	Campanelle, giorno 1. Sono spuntati i fiori rosa.
 exe@80046614.11	(unlabelled)	Campanelle, giorno 2. Stanno proprio bene al sole.
@@ -235,7 +235,7 @@ hhon@5328.1	(unlabelled)	Macaone. Che bruco strano! Dicono che adooora carote e 
 hhon@5328.2	(unlabelled)	Macaone codalunga. Chissà perché quelli nati d'estate crescono più di quelli nati in primavera. Strano, eh, Codalunga?
 hhon@5328.3	(unlabelled)	Pavone cinese. In giapponese si chiama karasu-ageha, cioè macaone corvo. Con quelle ali verdi e blu! Poverino. Guardalo bene: com'è elegante!
 hhon@5328.4	(unlabelled)	Macaone muschiato. È un maschio, ma è più elegante della femmina e si mette pure il profumo. Mi impegnerò anch'io.
-hhon@5328.5	(unlabelled)	Codazzurra. Appena nato ha strisce gialloverdi. Poi diventano azzurre sotto i tuoi occhi... Il sole gli cambia tutto il vestito!
+hhon@5328.5	(unlabelled)	Codazzurra. Appena nata ha le strisce gialloverdi. Poi diventano azzurre sotto i tuoi occhi... Il sole le cambia tutto il vestito!
 hhon@5328.6	(unlabelled)	Macaone Mikado. Dicono che viva anche in India e nello Sri Lanka. Vorrei andarci. Ma dove sono quei paesi?
 hhon@5328.7	(unlabelled)	Rapaiola. Il bruco adora i cavoli! Mangia e mangia, e lo trovi dappertutto.
 hhon@5328.8	(unlabelled)	Colia gialla. Se lo guardi bene, quell'orlino rosa è carino. Sembra una femminuccia!
@@ -244,16 +244,16 @@ hhon@5328.10	(unlabelled)	Vanessa C-bianca. Che ali tutte a gobbe! Le altre cho,
 hhon@5328.11	(unlabelled)	Ammiraglio blu. Le sue belle ali blu lapislazzulo hanno il colore del cielo di notte nella valle dello zio.
 hhon@5328.12	(unlabelled)	Vanessa io. Quattro occhi sulle ali e due veri fanno sei occhi. Mi si ingarbuglia la testa.
 hhon@5328.13	(unlabelled)	Grande imperatore viola. Grande, colorato e proprio bello. Il re delle farfalle del Giappone!
-hhon@5328.14	(unlabelled)	Limenite del pioppo. Vive nei posti freschi, anche in alta montagna, e gli piace prendere il sole.
-hhon@5328.15	(unlabelled)	Licena di Loomis. Per colpa dei pesticidi, sempre meno, e presto neanche una? Non lo permetterò mai e poi mai!
-hhon@5328.16	(unlabelled)	Tecla verde. Dicono che abbia fino a cento parenti diversi in tutto il mondo. Questa è una di loro.
+hhon@5328.14	(unlabelled)	Limenite del pioppo. Vive nei posti freschi, anche in alta montagna, e le piace prendere il sole.
+hhon@5328.15	(unlabelled)	Licena di Loomis. Per colpa dei pesticidi ce ne sono sempre meno. E se sparissero? Non lo permetterò mai e poi mai!
+hhon@5328.16	(unlabelled)	Tecla verde. Dicono che al mondo ci siano ben cento tipi di farfalle della sua famiglia. Lei è una di quelle!
 hhon@5328.17	(unlabelled)	Licena pallida. Il suo marchio sono le macchie da leopardo sulle ali. Nelle isole del sud ce ne sono tante. È cresciuta mangiando foglie di acetosella.
 hhon@5328.18	(unlabelled)	Licena codacorta (tsubame-shijimi, licena rondine). Colore da rondine, coda biforcuta da rondine sulle ali, però non migra.
 hhon@5328.19	(unlabelled)	Tigre castana. Quando arriva la sua stagione, migra come un uccello. È un tipo un po' strano.
 hhon@5328.20	(unlabelled)	Satiride bruno. Dicono che preferisca le nuvole al sole. Anche a me non piace quando fa troppo caldo.
-hhon@5328.21	(unlabelled)	Farfalla tengu. Quel bernoccolo è come il naso di un tengu. E con quel vestito da foglia secca inganna i nemici. Un vero mantello invisibile!
+hhon@5328.21	(unlabelled)	Farfalla tengu. Quel bernoccolo è come il naso di un tengu. E con quel vestito da foglia secca inganna i nemici. Un vero mantello dell'invisibilità!
 hhon@5328.22	(unlabelled)	Esperide verde. Belle ali, pancia grossa e occhioni. Mi piace quel luccichio da metallo!
-hhon@5328.23	(unlabelled)	Cervo volante Miyama ♂. La linfa di faggio e quercia seghettata è il suo piatto preferito! Ha la testa a punta tutta strana...
+hhon@5328.23	(unlabelled)	Cervo volante Miyama ♂. La linfa di faggio e quercia seghettata è il suo piatto preferito! Che strane sporgenze ha sulla testa...
 hhon@5328.24	(unlabelled)	Cervo volante gigante ♂. Dici cervo volante e pensi a lui! Diventa grosso ed è fortissimo! Il Reee dei cervi volanti!
 hhon@5328.25	(unlabelled)	Cervo volante piatto. Si riconosce dal dentone più interno sulle corna. Nero lucido, che forza...
 hhon@5328.26	(unlabelled)	Cervo volante minore. È proprio piccolino, ma ogni tanto uno supera i 5 centimetri!
@@ -263,10 +263,10 @@ hhon@5328.29	(unlabelled)	Cervo volante oni. È piccolo e carino. Forse quelle c
 hhon@5328.30	(unlabelled)	Scarabeo rinoceronte ♂. Combatte con un corno solo e ha una forza incredibile. I cervi volanti gli fanno un baffo.
 hhon@5328.31	(unlabelled)	Lucciola Heike. Fa luce tutta la vita, già da uovo e poi da larva. Una luce strana, che a toccarla non scotta. La lucciola dell'estate.
 hhon@5328.32	(unlabelled)	Damigella di fiume. Vive lungo i fiumi di montagna. Ali di tutti i colori: arancioni, trasparenti, marroni.
-hhon@5328.33	(unlabelled)	Libellula antica. Dicono che ci sia da tanto, tanto tempo, fin dall'epoca dei fossili. Incredibile!
+hhon@5328.33	(unlabelled)	Libellula antica. Dicono che esista da così tanto tempo che potrebbe essere un fossile. Incredibile!
 hhon@5328.34	(unlabelled)	Gonfo di montagna. Nasce giù a valle, dove i fiumi grandi scorrono lenti. In estate sale fino in cima ai monti.
 hhon@5328.35	(unlabelled)	Oniyanma. La più grande libellula del Giappone. Fa paura, mangia perfino le api! Se ti morde, fa male.
-hhon@5328.36	(unlabelled)	Imperatore argentato. Tutto intorno allo stagno è territorio suo. Bella prepotente, per essere una libellula.
+hhon@5328.36	(unlabelled)	Imperatore argentato. Tutto intorno allo stagno è territorio suo. Che prepotente, per essere una libellula!
 hhon@5328.37	(unlabelled)	Libellula del sale. All'inizio ha il corpo color paglia. Crescendo si copre di polvere bianca, come una spolverata di sale.
 hhon@5328.38	(unlabelled)	Libellula rossa estiva. Quando è grande diventa tutta rossa dalla testa alla coda. La libellula del colore del tramonto.
 hhon@5328.39	(unlabelled)	Libellula sopracciglio. Sembra una libellula qualsiasi, ma da vicino ha proprio le sopracciglia. Che sorpresa!
@@ -274,20 +274,20 @@ hhon@5328.40	(unlabelled)	Libellula farfalla (cho-tonbo). È una libellula. Perc
 hhon@5328.41	(unlabelled)	Locusta sovrana. Salta decine di volte la sua altezza. Che forza! Ma in sciame fa danni e rovina i campi.
 hhon@5328.42	(unlabelled)	Kutsuwamushi. Nelle radure erbose del bosco, solo i maschi fanno gacha-gacha.
 hhon@5328.43	(unlabelled)	Kusakiri. Gli piacciono i prati umidi. Di notte canta un lungo jiiii senza fermarsi.
-hhon@5328.44	(unlabelled)	Umaoi. Il suo zuii-cho sembra il verso di chi incita il cavallo. Dicono che per questo lo chiamino Umaoi, cioè conducente di cavalli.
+hhon@5328.44	(unlabelled)	Umaoi. Fa zuii-cho, come quando si incita un cavallo a correre. Dicono che per questo si chiami Umaoi, cioè chi guida i cavalli.
 hhon@5328.45	(unlabelled)	Kirigirisu. Gli piacciono cose come porri e cetrioli. Col caldo del giorno canta gii-chon.
-hhon@5328.46	(unlabelled)	Grillo Enma. Ha un nome che fa paura: Enma, il re dell'inferno. Però in autunno ha una voce fresca: koro-koro-rii-rii.
+hhon@5328.46	(unlabelled)	Grillo Enma. Ha un nome che fa paura, Enma, il re dell'inferno. Ma con la sua vocina fresca chiama l'autunno. Koro-koro-rii-rii!
 hhon@5328.47	(unlabelled)	Kusahibari. D'estate di giorno, d'autunno di notte. Canta piano: firiririri.
 hhon@5328.48	(unlabelled)	Suzumushi. Prima si chiamava Matsumushi, adesso Suzumushi. Quale nome gli piacerà di più?
 hhon@5328.49	(unlabelled)	Matsumushi. Prima si chiamava Suzumushi, adesso Matsumushi. Che confusione fra quei due.
 hhon@5328.50	(unlabelled)	Nii-nii-zemi. I tronchi dei ciliegi sono i suoi preferiti. Ha un canto un po' strano: chiii-iii.
-hhon@5328.51	(unlabelled)	Abura-zemi. Canta a più non posso, col chiasso dell'olio, abura, che frigge. Caldo doppio, piena estate.
-hhon@5328.52	(unlabelled)	Ezo-zemi. Gli piacciono pini e cedri. Sta a testa in giù sul tronco e fa un giii basso.
-hhon@5328.53	(unlabelled)	Higurashi. Gli piacciono i boschetti in ombra. La sera fa kana-kana-kana, tutto triste.
+hhon@5328.51	(unlabelled)	Abura-zemi. Abura vuol dire olio. Quando canta a squarciagola sembra olio che frigge! E il caldo raddoppia. È proprio estate!
+hhon@5328.52	(unlabelled)	Ezo-zemi. Le piacciono pini e cedri. Sta a testa in giù sul tronco e fa un giii basso.
+hhon@5328.53	(unlabelled)	Higurashi. Le piacciono i boschetti in ombra. La sera fa kana-kana-kana, tutta triste.
 hhon@5328.54	(unlabelled)	Min-min-zemi. Min-min-min-min, canta e canta, ma vive solo due settimane. Min-min-min-min... Che tristezza.
 hhon@5328.55	(unlabelled)	Tsukutsuku-boshi. Nella seconda metà di agosto ne escono tante. Perciò è la cicala che annuncia l'autunno.
-hhon@5328.56	(unlabelled)	Cervo volante Miyama ♀. Anche le femmine si danno da fare. Depongono le uova, così l'anno prossimo ci saranno altri cervi volanti. Brave!
-hhon@5328.57	(unlabelled)	Cervo volante gigante ♀. Non ha le corna grosse, ma a grandezza del corpo non si fa battere dagli altri maschi!
+hhon@5328.56	(unlabelled)	Cervo volante Miyama ♀. Anche le femmine si danno da fare. Depongono le uova, così anche l'anno prossimo ne potremo prendere tanti. Brave!
+hhon@5328.57	(unlabelled)	Cervo volante gigante ♀. Non ha le corna grosse, ma quanto a grandezza non si fa battere dai maschi!
 hhon@5328.58	(unlabelled)	Cervo volante a sega ♀. Anche se è piccola, si è data da fare per due o tre anni dentro un tronco marcio, da uovo a insetto adulto.
 hhon@5328.59	(unlabelled)	Scarabeo rinoceronte ♀. La femmina è piccola, senza corno, e quindi debole. A prima vista sembra uno scarabeo qualsiasi.
 hhon@5328.60	(unlabelled)	Vuoto
@@ -335,7 +335,7 @@ musi@358.2	(unlabelled)	Re
 
 musi@4	[SEL]	Liberare l'insetto? | Sì | No
 
-tako@4	[SEL]	Smetti di volare | Cambia aquilone
+tako@4	[SEL]	Tira giù l'aquilone | Cambia aquilone
 
 tako@440.0	(unlabelled)	È caduto!
 

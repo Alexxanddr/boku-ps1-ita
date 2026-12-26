@@ -16,7 +16,7 @@ E0930.1	Boku	Onee-chan, stavi studiando anche adesso?
 E0930.2	Moe	Eh? Mmm...
 E0930.3	Moe	Eh eh, adesso è il momento di battere un po' la fiacca.
 E0930.4	Boku	Perché studi sempre così tanto?
-E0930.5	Moe	Perché la tua sorellona è una poveretta che deve preparare gli esami.
+E0930.5	Moe	Perché la povera Onee-chan deve prepararsi per gli esami d'ammissione.
 E0930.6	Moe	Sempre a studiare per gli esami... Che gioventù grigia.
 
 E0931.0	Moe	Ah, basta studiare, basta, basta... // Che noia...
@@ -27,7 +27,7 @@ E0940.0	Boku	Non hai tanti amici...
 E0940.1	Shirabe	Esatto. E con questo?
 E0940.2	Boku	Perché?
 E0940.3	Shirabe	Non lo so.
-E0940.4	Shirabe	Forse perché a mensa mi prendo il secondo e il caffè in polvere degli altri?
+E0940.4	Shirabe	Forse perché a mensa mi prendo il contorno e il caffè in polvere degli altri?
 
 E0941.0	Boku	A mensa, che cose vi danno da mettere nel latte?
 E0941.1	Shirabe	Mmm, c'è il caffè, c'è il cacao... // e la marmellata di fragole!

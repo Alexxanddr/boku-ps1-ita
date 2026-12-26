@@ -30,12 +30,12 @@ E1402.1	Shirabe, Moe, Boku, Zia	Grazie per la colazione.
 E1402.2	Zio	Mmm, che bel tempo anche oggi.
 E1402.3	Zia	Sentite, allora ci andate al Capo dei Venti, vero?
 E1402.4	Shirabe	Sì, ci andiamo!
-E1402.5	Zio	Comunque è lontano, quindi non perdete tempo per strada, va bene? // Se non ci arrivate prima di sera e poi vi viene da piangere, non venite da papà.
+E1402.5	Zio	È lontano, quindi non perdete tempo per strada, va bene? // Se si fa sera e non siete ancora arrivati, non venite a piangere da papà!
 E1402.6	Shirabe	Sì, ho capito.
 E1402.7	Shirabe	Bene, segui Shirabe come si deve. // Intanto Shirabe va avanti fino al ponte nuovo.
 E1420.0	Zia	Domani si va già al cimitero... // Le vacanze estive di Boku sono già a metà, eh?
-E1420.1	Boku	Senti, domani è l'anniversario della fine di che guerra?
-E1420.2	Zia	Be', domani è l'anniversario della fine della guerra... // Quel giorno finì la guerra del Pacifico. La zia aveva più o meno la tua età. // La zia è cresciuta a Otaru, una città di porto nell'Hokkaido. // Una mattina salì sulla collina vicino a casa // e di colpo vide il porto pieno di navi da guerra americane, tutte enormi. // La zia prese un tale spavento che corse a nascondersi in casa.
+E1420.1	Boku	Senti, zia, ma qual è la guerra che è finita il 15 agosto?
+E1420.2	Zia	Be', domani è l'anniversario della fine della guerra... // Quando finì la guerra del Pacifico, la zia aveva più o meno la tua età. // Sono cresciuta a Otaru, una città di mare nell'Hokkaido. // Una mattina salii sulla collina vicino a casa // e di colpo vidi il porto pieno di navi da guerra americane, tutte enormi. // Mi presi un tale spavento che corsi a nascondermi in casa.
 E1420.3	Boku	Avevi paura di incontrare gli americani?
 E1420.4	Zia	Sì, perché se i soldati americani ci prendevano, // ci mettevano il sale addosso e ci sgranocchiavano, a cominciare dalla testa. Così ci dicevano. // Ma sai, uno dei soldati americani scesi a terra // raccolse un gattino randagio nel vicolo davanti a casa nostra. // Lo spiai da uno spiraglio della finestra. Gli faceva "Miao... miao..." // E la zia pensò: "Ma è una persona, proprio come noi."
 E1420.5	Zia	Sono già passati trent'anni da quel giorno...
@@ -46,7 +46,7 @@ E1412.1	Zio	Forse è ora di tirar fuori almeno il ventilatore.
 E1403.0	Shirabe	Ah, eccolo che arriva, eccolo.
 E1403.1	Shirabe	Bene, bene, ce l'hai fatta.
 E1403.2	Shirabe	Senti, qui pare proprio di essere sperduti tra i monti. Fa un po' paura, eh?
-E1403.3	Boku	Eh? Perché? Ma neeenche un po'. Sto benissimo.
+E1403.3	Boku	Eh? Perché? Neaaanche un po'. Sto benissimo.
 E1403.4	Shirabe	Ah, sì? Uffa, con tutta la fatica che ho fatto...
 E1403.5	Shirabe	Be', io vado di nuovo avanti. // Prossima fermata, il campo di girasoli!
 
@@ -93,4 +93,4 @@ E1404.12	Shirabe	Cosa?
 E1404.13	Boku	Però anche a me piacciono da matti i girasoli!
 E1404.14	Shirabe	Ah, ti piacciono... // Ehehe, lo sapevo, lo sapevo.
 E1404.15	Boku	E allora? Hai qualcosa da ridire?
-E1404.16	Shirabe	Niente! Allora ci vediamo in spiaggia! // Ah! A un certo punto la strada si biforca, // ma tu tieni la destra verso la Grande Quercia e arrivi in spiaggia. // Ciaooo!
+E1404.16	Shirabe	Niente! Allora ci vediamo in spiaggia! // Ah! A un certo punto la strada si biforca, // ma tu tieni la destra verso la Grande Quercia e arrivi in spiaggia. // Ciao-ciaooo!

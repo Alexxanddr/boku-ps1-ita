@@ -13,7 +13,7 @@ E1701.10	Zio	Allora, buon appetiiito!
 E1701.11	Shirabe, Moe, Boku, Zia	Buon appetiiito!
 
 E1720.0	Boku	Com'è la Ragazza Lupo?
-E1720.1	Zia	Mmm, quella ragazza proprio non te la so spiegare in due parole.
+E1720.1	Zia	Mmm, non è facile descriverla in due parole.
 E1720.2	Boku	Perché?
 E1720.3	Zia	Vedi... // È una bella ragazza che ha i modi di un giovanotto beneducato.
 E1720.4	Boku	...Un travestito?
@@ -30,9 +30,9 @@ E1710.4	Zio	È proprio una macchina strana.
 
 E1705.0	Boku	Che cosa sarà mai?
 E1705.1	Moe	Sto facendo una presina.
-E1705.2	Shirabe	Si chiama patcin-uorc.
+E1705.2	Shirabe	Si chiama patchin-work.
 E1705.3	Moe	Eh eh, più o meno.
-E1705.4	Shirabe	Mica sono toppe. È patcin-uorc.
+E1705.4	Shirabe	Mica sono toppe. È patchin-work.
 
 E1730.0	Moe	Uffa, insomma, perché non arriva?
 E1730.1	Boku	Cosa?

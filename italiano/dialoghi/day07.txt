@@ -2,7 +2,7 @@
 E0701.0	Boku	Ieri sono salito fin sulla cima della collina. // C'era un panorama bellissimo.
 E0701.1	Moe	Un bel panorama... Allora forse quella collina laggiù?
 E0701.2	Zio	Sì, proprio quella.
-E0701.3	Zio	Quando questi ragazzi erano molto, molto più piccoli, // salivamo tutti in cima a quella collina a far volare gli aquiloni. // ...Ci sono! Sullo scaffale in soggiorno c'è un libro sugli aquiloni che abbiamo comprato allora. // Vuoi che lo zio te ne costruisca uno?
+E0701.3	Zio	Quando le ragazze erano molto, molto più piccole, // salivamo tutti in cima a quella collina a far volare gli aquiloni. // ...Ci sono! Sullo scaffale in soggiorno c'è un libro sugli aquiloni che abbiamo comprato allora. // Vuoi che lo zio te ne costruisca uno?
 E0701.4	Boku	Evviva! Grazie, zio!
 E0701.5	Zio	Allora sfoglia il libro e scegli l'aquilone che vuoi! // Poi, durante il giorno, vieni in laboratorio a dirmi quale hai scelto.
 E0701.6	Boku	Sì, farò così.
@@ -18,23 +18,23 @@ E0720.5	Zia	Certo. Tutte le donne lo sanno.
 
 E0740.0	Shirabe	Chissà che corona porta una formica regina.
 E0740.1	Boku	Lo sai cos'è la cacca d'usignolo?
-E0740.2	Shirabe	Certo che lo so. // È come la cacca dei pesci rossi: si dice di chi sta sempre appiccicato a qualcuno, no? // Shirabe sa tutto, dopotutto.
+E0740.2	Shirabe	Certo che lo so. // Si dice di uno che sta sempre appiccicato a qualcun altro, no? // Shirabe sa tutto, dopotutto.
 E0740.3	Shirabe	Chissà che vestito porta una formica regina.
 
 E0710.0	Boku	Senti, zio.
 E0710.1	Zio	Mmm... Che c'è?
 E0710.2	Boku	Ma al tornio non gira la testa?
-E0710.3	Zio	Ah ah ah... Lo zio non ci si è mai fatto girare sopra, perciò chi lo sa?
+E0710.3	Zio	Ah ah ah... E chi lo sa? Lo zio non ci è mai salito sopra a fare un giro!
 E0710.4	Boku	Ma col tornio che gira si può acchiappare un libellulone?
 E0710.5	Zio	No, non si puooò!
 E0710.6	Zio	Il primo a pensare di far girare un tornio per fare le ciotole del riso... // doveva essere una persona in gamba, con una mente molto elastica, eh?
 E0710.7	Boku	Eh? Allora non l'hai inventato tu, zio?
 E0710.8	Zio	Congratulazioni, Boku! // Si vedeva il tuo aquilone volare alto alto perfino da questo giardino. // Come premio ti costruirò il prossimo. Va' a sceglierlo.
 E0710.9	Zio	Quando vuoi che ti faccia un aquilone, scegli quello che ti piace dal libro in soggiorno.
-E0710.10	Zio	Li hai fatti volare tutti alto alto, fino all'ultimo, quello difficile. // Boku, mi sa che ormai sei parecchio più bravo dello zio a far volare gli aquiloni. // Comincio a sentire che potrò contare su di te.
+E0710.10	Zio	Hai fatto volare alto alto perfino l'ultimo aquilone, il più difficile! // Boku, mi sa che ormai sei parecchio più bravo dello zio a far volare gli aquiloni. // Comincio a pensare che su di te si possa contare.
 E0710.11	Zio	Mi pare che tu voglia un aquilone, ma mi dispiace. // Anche a cominciare ora, non sarebbe pronto prima che tu vada via.
 E0710.12	Zio	Fa' del tuo meglio per far volare in alto l'aquilone dello zio.
-E0710.13	Zio	L'aquilone dello zio dovrebbe volare un po' più su di così... // Se lo mandi abbastanza in alto da vederlo da qui, ti faccio il prossimo.
+E0710.13	Zio	L'aquilone dello zio dovrebbe volare un po' più su di così... // Se lo fai salire tanto che si veda da qui, te ne faccio un altro.
 E0710.14	Zio	È difficile far volare un aquilone? Comunque fallo salire, molto più su. // Vedrai che riuscirò a vederlo perfino dalla finestra del laboratorio.
 E0710.15	Zio	Quello che ti ho dato l'altro giorno è l'ultimo aquilone. Fa' del tuo meglio per mandarlo in alto.
 E0710.16	Zio	Oh? Vediamo, vediamo... Allora vuoi l'aquilone quadrato? // Bene, bene... Dammi un paio di giorni.
@@ -75,7 +75,7 @@ E0780.3	Boku	Sì, ho capito, Onee-chan.
 
 E0786.0	Moe	È un botton d'oro giallo.
 E0786.1	Moe	Va beeene, grazie.
-E0786.2	Moe	Mmm, Boku... Direi che bastano. // Grazie della mano. // E abbiamo chiacchierato di tante cose. Oggi mi sono proprio divertita.
+E0786.2	Moe	Mmm, Boku... Direi che bastano. // Grazie dell'aiuto. // E abbiamo chiacchierato di tante cose. Oggi mi sono proprio divertita.
 E0786.3	Boku	Sì, anch'io mi sono divertito. // ...Onee-chan?
 E0786.4	Moe	Mmm? Che c'è?
 E0786.5	Boku	Diventa... una vecchietta carina, va bene?
@@ -114,20 +114,20 @@ E0763.2	Fat	Ah ah ah, gli insetti sono incredibili! // Appena finisce un incontr
 E0763.3	Fat	Basta guardare il sottoscritto per capirlo. Anche tra gli insetti, quelli più grossi sono più forti.
 E0763.4	Fat	Ma secondo me il più forte di tutti è il caro scarabeo rinoceronte.
 
-E0771.0	Quattrocchi	Ogni specie ha le sue caratteristiche. Alcune sono robuste e si stancano piano. // Tra noi sarebbe un po' come la differenza tra me e Fat.
-E0771.1	Quattrocchi	Se li fai lottare contro tanti avversari diversi, // cominci a capire come si combinano le mosse di ciascun insetto, ed è interessante.
-E0771.2	Quattrocchi	Anche nella stessa specie, maschi e femmine lottano in modo diverso. // Eh eh, sai, è un po' come la differenza tra maschi e femmine tra noi. È interessante.
+E0771.0	Quattrocchi	Ogni specie ha le sue caratteristiche. Alcune sono robuste e si stancano meno. // Tra noi sarebbe un po' come la differenza tra me e Fat.
+E0771.1	Quattrocchi	Se li fai lottare contro tanti avversari diversi, // cominci a capire quali mosse funzionano meglio contro quelle degli altri. È interessante.
+E0771.2	Quattrocchi	Anche nella stessa specie, maschi e femmine lottano in modo diverso. // Eh eh, un po' come succede fra maschi e femmine della nostra specie. È interessante.
 
 E0772.0	Quattrocchi	Hai provato a dare dei colpetti sul dorso al tuo insetto prima dell'incontro? // Se insisti si arrabbia in modo diverso, e sembra che da arrabbiato gli riescano meglio le mosse.
-E0772.1	Quattrocchi	Ogni specie ha le sue caratteristiche. Alcune sono robuste e si stancano piano. // Tra noi sarebbe un po' come la differenza tra me e Fat.
-E0772.2	Quattrocchi	Se li fai lottare contro tanti avversari diversi, // cominci a capire come si combinano le mosse di ciascun insetto, ed è interessante.
-E0772.3	Quattrocchi	Anche nella stessa specie, maschi e femmine lottano in modo diverso. // Eh eh, sai, è un po' come la differenza tra maschi e femmine tra noi. È interessante.
+E0772.1	Quattrocchi	Ogni specie ha le sue caratteristiche. Alcune sono robuste e si stancano meno. // Tra noi sarebbe un po' come la differenza tra me e Fat.
+E0772.2	Quattrocchi	Se li fai lottare contro tanti avversari diversi, // cominci a capire quali mosse funzionano meglio contro quelle degli altri. È interessante.
+E0772.3	Quattrocchi	Anche nella stessa specie, maschi e femmine lottano in modo diverso. // Eh eh, un po' come succede fra maschi e femmine della nostra specie. È interessante.
 
 E0773.0	Quattrocchi	Lo conosci il cervo volante gigante? // Se ne trovano pochissimi, ma sono forti quanto sono rari.
 E0773.1	Quattrocchi	Hai provato a dare dei colpetti sul dorso al tuo insetto prima dell'incontro? // Se insisti si arrabbia in modo diverso, e sembra che da arrabbiato gli riescano meglio le mosse.
-E0773.2	Quattrocchi	Ogni specie ha le sue caratteristiche. Alcune sono robuste e si stancano piano. // Tra noi sarebbe un po' come la differenza tra me e Fat.
-E0773.3	Quattrocchi	Se li fai lottare contro tanti avversari diversi, // cominci a capire come si combinano le mosse di ciascun insetto, ed è interessante.
-E0773.4	Quattrocchi	Anche nella stessa specie, maschi e femmine lottano in modo diverso. // Eh eh, sai, è un po' come la differenza tra maschi e femmine tra noi. È interessante.
+E0773.2	Quattrocchi	Ogni specie ha le sue caratteristiche. Alcune sono robuste e si stancano meno. // Tra noi sarebbe un po' come la differenza tra me e Fat.
+E0773.3	Quattrocchi	Se li fai lottare contro tanti avversari diversi, // cominci a capire quali mosse funzionano meglio contro quelle degli altri. È interessante.
+E0773.4	Quattrocchi	Anche nella stessa specie, maschi e femmine lottano in modo diverso. // Eh eh, un po' come succede fra maschi e femmine della nostra specie. È interessante.
 
 E0712.0	Zio	Boku, ormai ti sei abituato a questa casa?
 E0712.1	[SEL]	Sì | No

@@ -1,6 +1,6 @@
 # Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
 E0171.0	Papà	Vi affido mio figlio per le vacanze estive.
-E0171.1	Papà	È la prima volta che sta in campagna, in mezzo a tutta questa natura. // È un po' spaesato. Prendetevi cura di lui, mi raccomando.
+E0171.1	Papà	Non era mai stato in un posto così, in campagna, con tanta natura intorno. // Mi sembra un po' spaesato... Vi ringrazio tutti per l'ospitalità.
 E0171.2	Papà	Su, presentati.
 E0171.3	Boku	Ciao, sono Boku.
 
@@ -11,13 +11,13 @@ E0174.1	Zio	Piacere, Boku. Che viaggione! Sei stato bravo.
 
 E0175.0	Zio	Questa è casa Sorano e io sono lo zio Yusaku. // Da oggi fa' come se fossi a casa tua e gioca quanto vuoi.
 
-E0176.0	Zio	Bene, prima la sorella maggiore.
+E0176.0	Zio	Su, cominciamo dalla più grande.
 
 E0177.0	Moe	Mi chiamo Moe. // Sono la figlia maggiore. Piacere!
-E0177.1	Shirabe	Mi chiamo Shirabe. Si scrive col segno di "poesia".
+E0177.1	Shirabe	Mi chiamo Shirabe. Si scrive "poesia" e si legge "Shirabe".
 E0177.2	Shirabe	Il nostro papà è forte, eh? // Fa il ce-ra-mi-sta. Fa piatti e ciotole per il riso.
 
-E0179.0	Shirabe	Mi chiamo Shirabe. Si scrive col segno di "poesia".
+E0179.0	Shirabe	Mi chiamo Shirabe. Si scrive "poesia" e si legge "Shirabe".
 E0179.1	Shirabe	Il nostro papà è forte, eh? // Fa il ce-ra-mi-sta. Fa piatti e ciotole per il riso.
 
 E0180.0	Narratore	Lì in piedi c'era mio padre, dall'aria piuttosto dimessa...
@@ -33,7 +33,7 @@ E0184.1	Boku	Sì. Grazie, zia.
 E0184.2	(voice only)
 E0184.3	Boku	La zia è proprio forte. // Sembra quasi... un'esplosione di futon!
 
-E0185.0	Zia	Allora, prima di cena... // Manca ancora un'oretta, direi. // Fa' un giro per casa o in giardino. // Però oggi è già tardi, quindi niente giri in montagna. // È una regola di casa della zia.
+E0185.0	Zia	Allora, prima di cena... // Manca ancora un'oretta, direi. // Fa' un giro per casa o in giardino. // Però oggi è già tardi, quindi niente giri in montagna. // Questa è la regola a casa della zia.
 
 E0112.0	Zio	Boku, è la prima volta che stai in una casa con la veranda?
 E0112.1	[SEL]	Sì | No
@@ -58,8 +58,8 @@ E0121.1	Boku	Ma io mi sono portato una maglietta sola, e poco altro.
 E0121.2	Zia	Oh, cielo.
 E0121.3	Boku	La borsa me l'ha preparata papà...
 E0121.4	Zia	Ah, capisco... // Be', sei un maschietto. Non importa.
-E0121.5	Zia	Chissà se ti starebbero i vestiti smessi del fratellone.
-E0121.6	Boku	Eh? Quale fratellone?
+E0121.5	Zia	Chissà se ti vanno bene i vestiti che portava Onii-chan.
+E0121.6	Boku	Eh? Chi è Onii-chan?
 E0121.7	Zia	...Eh eh. Un giorno faremo la prova.
 
 E0140.0	Boku	C-ciao.
@@ -69,7 +69,7 @@ E0140.3	Shirabe	...Gioco.
 E0140.4	Boku	Com'è che ti chiami, già...?
 E0140.5	Shirabe	Non te lo dico!
 E0140.6	Boku	Eh?
-E0140.7	Shirabe	Ah... scherzavo... // Si scrive col segno di "poesia".
+E0140.7	Shirabe	Ah... scherzavo... // Si scrive "poesia" e si legge "Shirabe".
 E0140.8	Shirabe	Mi pregio di fare la vostra conoscenza.
 E0140.9	Boku	Anch'io mi pregio di fare la vostra conoscenza.
 E0140.10	Boku	Ma sei arrabbiata con me?
@@ -95,10 +95,10 @@ E0107.1	Narratore	Sullo sfondo di un tramonto cupo e malinconico // erano disegn
 E0107.2	Narratore	E dentro la scatola c'era il kit per raccogliere insetti, come mi aveva promesso lo zio.
 
 E0113.0	Zio	Su, corri in camera tua, di sopra. // Va' a vedere il regalo sulla scrivania.
-E0113.1	Zio	Ti piace il kit per raccogliere insetti? // Mi pare che ci sia tutto quel che c'era nel kit... // La scatola è andata persa, a quanto pare... // A proposito, quel modellino l'ha fatto Kaoru qualche tempo fa.
+E0113.1	Zio	Ti piace il kit per raccogliere insetti? // Mi pare che non manchi niente... // La scatola originale, però, dev'essere andata persa... // A proposito, quel modellino l'ha fatto Kaoru qualche tempo fa.
 E0113.2	Boku	Zia, fai i modellini anche se sei una femmina?
 E0113.3	Zia	Oh, ti sembra strano? // A me piace costruire un po' di tutto.
-E0113.4	Boku	Ehi, dov'è quello finito?
+E0113.4	Boku	E il modellino che hai fatto dov'è?
 E0113.5	Zio	È in mostra vicino alla finestra del mio laboratorio. // Passa a vederlo domani, Boku.
 E0113.6	Zio	Kaoru, mi porti una birra...?
 E0113.7	Zia	Ognuno si arrangia da sé, d'accordo?

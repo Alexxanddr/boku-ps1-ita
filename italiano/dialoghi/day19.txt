@@ -23,7 +23,7 @@ E1920.5	Zia	Vorrei vedere~ un mondo più grande~ // Io sono~ una cosmea bianca~
 
 E1912.0	Zio	Un uomo non può capire quel che passa per la testa a una ragazza.
 E1912.1	Boku	Di che parli?
-E1912.2	Zio	Di un papà in pensiero per sua figlia che è nell'adolescenza...
+E1912.2	Zio	Di un papà in pensiero per la figlia, che è entrata nell'adolescenza...
 E1912.3	Boku	Adolescianza?
 E1912.4	Zio	Adolescenza.
 E1912.5	Zio	Quando eravamo adolescenti noi, il Giappone era ancora poverissimo, sai.
@@ -43,7 +43,7 @@ E1930.1	Moe	...Sì, sto bene.
 E1930.2	Boku	La zia ha detto che succede a tutte le ragazze...
 E1930.3	Moe	......
 E1930.4	Boku	Dove ti fa male?
-E1930.5	Moe	I sogni, le speranze... // Tutte quelle cose sul futuro, ormai non me ne importa più niente.
+E1930.5	Moe	I miei sogni, le mie speranze... // È come se del futuro non m'importasse più niente.
 E1930.6	Boku	......
 E1930.7	Moe	Ti ho detto di lasciarmi in pace...
 
@@ -68,7 +68,7 @@ E1904.1	Shirabe, Moe, Boku, Zia	Grazie per la cena.
 E1904.2	Boku	Senti, zio... // posso credere a tutto quello che vedo coi miei occhi e sento con le mie orecchie?
 E1904.3	Zio	Mmm, che domanda difficile. Per esempio...
 E1904.4	Zio	Vediamo se mi viene in mente un buon esempio...
-E1904.5	Zia	Mm-mm... ce l'ho io. // Per esempio, a volte Yusaku mi sembra proprio un bravo papà, // altre volte uno sciatto, uno smidollato, un caso disperato... // Un signore di mezza età buono a nulla.
+E1904.5	Zia	Eh eh... Ce l'ho io. // Per esempio, a volte Yusaku mi sembra proprio un bravo papà, // altre volte uno che fa tutto alla carlona, un caso disperato... // Insomma, un ometto di mezza età buono a nulla.
 E1904.6	Boku	Oggi io... ho visto un fantasma.
 E1904.7	Shirabe	...Non dire in giro certe cose.
 E1904.8	Zia	Be', io ti credo.

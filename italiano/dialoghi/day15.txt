@@ -1,7 +1,7 @@
 # Prototipo italiano. Testi adattati dal progetto boku-ps1 di Jay McCarthy, CC BY-SA 4.0.
 E1505.0	(voice only)	Oggi, a trent'anni da quel giorno, // forse è giunto il momento di riflettere sul vero significato della pace di cui godiamo.
 
-E1501.0	Zia	Boku, oggi noi di casa // andiamo tutti a trovare Onii-chan al cimitero, // te la senti di badare alla casa da solo?
+E1501.0	Zia	Boku, oggi andiamo tutti // a trovare Onii-chan al cimitero. // Te la senti di badare alla casa da solo?
 E1501.1	Boku	Sì, me la cavo da solo.
 E1501.2	Shirabe	Vedi di non combinare guai.
 E1501.3	Zia	Ma insomma, Shirabe.
@@ -29,15 +29,15 @@ E1503.8	Zio	Allora grazie per tutta la fatica che hai fatto.
 E1503.9	Zio	Allora, buon appetito!
 E1503.10	Shirabe, Moe, Boku, Zia	Buon appetito!
 
-E1513.0	Zio	Oggi guidare mi ha proprio stancato. È da un po' che non guidavo.
+E1513.0	Zio	Oggi mi sono proprio stancato al volante. Era da un po' che non guidavo.
 E1513.1	Zio	Già... Sono passati tre anni.
 
 E1522.0	Zia	Ho dormito così tanto in macchina, all'andata e al ritorno, // che mi è passata tutta la stanchezza di questi giorni.
 
 E1531.0	Moe	Che strano... // Oggi non è passato il postino, vero?
-E1531.1	Moe	Adesso mi viene il dubbio di averci messo il francobollo, quando l'ho spedita...
+E1531.1	Moe	E se mi fossi dimenticata di metterci il francobollo?
 
-E1541.0	Shirabe	In campagna è proprio meglio andarci d'estate, al cimitero.
+E1541.0	Shirabe	In campagna, per andare al cimitero, non c'è niente di meglio dell'estate.
 E1541.1	Boku	Perché?
 E1541.2	Shirabe	La tomba di famiglia è sperduta in mezzo ai monti.
 E1541.3	Shirabe	Una volta ci siamo andati d'inverno e ci siamo quasi persi nella neve.
