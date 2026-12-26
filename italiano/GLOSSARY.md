@@ -1,4 +1,8 @@
-# Glossario iniziale
+# Glossario della traduzione italiana
+
+Queste scelte aiutano a mantenere coerenti nomi, appellativi e tono dei testi.
+La tabella contiene riferimenti alla storia. Per proporre una modifica, segui
+la [guida ai contributi](../CONTRIBUTING.md).
 
 | Inglese di partenza | Italiano | Uso |
 | --- | --- | --- |

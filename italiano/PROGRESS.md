@@ -1,5 +1,9 @@
 # Avanzamento della traduzione italiana
 
+> Registro tecnico in ordine cronologico, con possibili anticipazioni. Per sapere
+> cosa contiene lo ZIP consulta le [novità](../CHANGELOG.md). Per le prove più
+> recenti vedi la [revisione linguistica](REVISIONE.md) e le [scritte di avvio](#scritte-di-avvio).
+
 ## 3 dicembre 2026 · PoC del giorno 1
 
 | ID completati | Scena |

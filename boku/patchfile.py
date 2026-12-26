@@ -2,7 +2,7 @@ r"""`PIPE-05`: turn two images into a release, and apply one back without trusti
 
 What goes out
 -------------
-`boku patch` writes four files into `build/patch/`:
+`boku patch` writes four files into `build/patch/` (plus a matching CUE with `--italian`):
 
 * `Boku no Natsuyasumi (Japan) [T-En boku-ps1 v<version>].xdelta` -- canonical. This is
   what the scene expects and what every front-end on every desktop can apply.
@@ -57,6 +57,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from boku import __version__
+from boku.build import cue_text
 from boku.importer import ImportRefused, check_out_dir, sha1_of
 from boku.ppf import PpfError, apply_ppf, make_ppf, read_ppf, refuse_output_over_input
 from boku.staging import staged
@@ -344,6 +345,9 @@ def build_patches(
         )
         if italian:
             manifest["language"] = "Italian"
+            (stage / f"{stem}.cue").write_text(
+                cue_text(manifest["result"]["name"]), encoding="utf-8"
+            )
         write_contract(stage, manifest)
 
     return PatchSet(
@@ -473,7 +477,84 @@ _PPF_HOW = """  The .ppf is {what}. DuckStation applies it at load time if you
 """
 
 
+def _italian_readme(manifest: dict) -> str:
+    original = manifest["original"]
+    result = manifest["result"]
+    cue_name = Path(result["name"]).with_suffix(".cue").name
+    patches = {entry["format"]: entry for entry in manifest["patches"]}
+    xdelta = patches.get(FORMAT_XDELTA)
+    ppf = patches.get(FORMAT_PPF)
+
+    def size(entry: dict) -> str:
+        return f"{entry['size']:,}".replace(",", ".") + " byte"
+
+    def block(side: dict) -> str:
+        return (
+            f"  File        {side['name']}\n"
+            f"  Dimensione  {size(side)}\n"
+            f"  CRC32       {side['crc32']}\n"
+            f"  MD5         {side['md5']}\n"
+            f"  SHA-1       {side['sha1']}\n"
+        )
+
+    if xdelta:
+        how = f"""APPLICA LA PATCH CON DELTA PATCHER
+
+  Scarica Delta Patcher per Windows, macOS o Linux da
+  https://github.com/marco-calautti/DeltaPatcher/releases
+
+  1. Apri Delta Patcher. In "Original file" scegli la copia del BIN o IMG.
+     In "XDelta patch" scegli questo file estratto dallo ZIP.
+
+     {xdelta["file"]}
+
+  2. Attiva "Backup original file" e lascia attiva "Checksum validation".
+     Premi "Apply patch" e attendi la conferma.
+
+  3. Nella cartella della copia cerca il nuovo file con PATCHED nel nome,
+     per esempio giocoPATCHED.bin. Mostra le estensioni dei file e rinomina
+     solo il nuovo file usando il nome completo qui sotto.
+
+     {result["name"]}
+"""
+        if ppf:
+            how += """
+  Il file .ppf è un'alternativa per chi usa già un programma PPF. Le due
+  patch danno lo stesso risultato. Applicane una sola.
+"""
+    else:
+        how = f"""APPLICA LA PATCH PPF
+
+  Apri la copia con un programma compatibile con PPF3 e applica il file
+  {ppf["file"]}
+  Salva il risultato con il nome completo seguente.
+
+  {result["name"]}
+"""
+    commands = "\n\n".join(f"  {entry['apply']}" for entry in manifest["patches"])
+    listed = "".join(
+        f"  {entry['file']}\n    {size(entry)}\n    SHA-1   {entry['sha1']}\n"
+        for entry in manifest["patches"]
+    )
+    guide = Path(__file__).with_name("guida-italiano.txt").read_text(encoding="utf-8")
+    return guide.format(
+        game=manifest["game"],
+        tool=manifest["tool"],
+        source_name=original["name"],
+        image_name=result["name"],
+        cue_name=cue_name,
+        how=how,
+        commands=commands,
+        source_info=block(original),
+        image_info=block(result),
+        listed=listed,
+    )
+
+
 def _readme(manifest: dict) -> str:
+    if manifest.get("language") == "Italian":
+        return _italian_readme(manifest)
+
     original = manifest["original"]
     result = manifest["result"]
     by_format = {entry["format"]: entry for entry in manifest["patches"]}
@@ -500,35 +581,6 @@ def _readme(manifest: dict) -> str:
             f"  md5   : {side['md5']}\n"
             f"  sha1  : {side['sha1']}\n"
         )
-
-    if manifest.get("language") == "Italian":
-        commands = "\n".join(f"  {entry['apply']}" for entry in manifest["patches"])
-        return f"""{manifest["game"]} — Patch italiana
-{manifest["tool"]}
-
-IMMAGINE ORIGINALE
-  Usa un dump del tuo disco giapponese SCPS-10088, in formato BIN o IMG con
-  una traccia MODE2/2352. Per un CHD, estrai il BIN con chdman.
-  Verifica che lo SHA-1 del dump corrisponda al valore qui sotto.
-
-{block(original)}
-APPLICAZIONE
-  Sostituisci "{original["name"]}" con il percorso al tuo dump e usa uno
-  dei comandi qui sotto. boku apply-patch verifica gli hash tramite PATCH.json.
-
-{commands}
-
-RISULTATO
-  Lo SHA-1 atteso dell'immagine patchata con {manifest["tool"]} è {result["sha1"]}.
-  Apri nell'emulatore un CUE della traccia MODE2/2352 che punti al file patchato.
-
-{block(result)}
-FILE DELLA PATCH
-{listed}
-CREDITI E LICENZA
-  Adattamento dalla traduzione inglese di Jay McCarthy (jeapostrophe/boku-ps1).
-  Testi CC BY-SA 4.0. Sorgenti e licenze su https://github.com/Alexxanddr/boku-ps1-ita.
-"""
 
     return f"""{manifest["game"]} -- English translation patch
 {manifest["tool"]}

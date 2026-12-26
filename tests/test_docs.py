@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import posixpath
 import re
 
 import pytest
@@ -39,21 +40,25 @@ def attribute(tag: str, name: str) -> str:
     return found[1] if found else ""
 
 
-@pytest.mark.parametrize("name", CITABLE)
+@pytest.mark.parametrize("name", (*CITABLE, "CHANGELOG", "CONTRIBUTING", "italiano/VERIFICA"))
 def test_every_relative_link_names_a_tracked_file_or_a_heading(name):
     text = document(name)
     tracked = set(tracked_files())
     directories = {path.rsplit("/", 1)[0] + "/" for path in tracked if "/" in path}
-    anchors = {slug(heading) for heading in headings(name)}
     found, broken = targets(text), []
     for target in found:
         if re.match(r"https?://", target) or target == RELEASES:
             continue
-        if target.startswith("#"):
-            if target[1:] not in anchors:
-                broken.append(f"{target}: no such heading")
-        elif target not in tracked and target not in directories:
+        path, _, anchor = target.partition("#")
+        dest = (
+            posixpath.normpath(posixpath.join(posixpath.dirname(name), path))
+            if path
+            else f"{name}.md"
+        )
+        if dest not in tracked and (not path.endswith("/") or f"{dest}/" not in directories):
             broken.append(f"{target}: not a tracked file")
+        elif anchor and anchor not in {slug(h) for h in headings(dest.removesuffix(".md"))}:
+            broken.append(f"{target}: no such heading")
     assert found, f"no link found in {name}.md -- the pattern is out of date"
     assert not broken, f"{name}.md: {broken}"
 

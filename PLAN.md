@@ -1,5 +1,8 @@
 # boku-ps1 — Plan
 
+> Piano di lavoro ereditato dal progetto inglese. Per la versione italiana
+> consulta le [novità](CHANGELOG.md) e le [segnalazioni aperte](https://github.com/Alexxanddr/boku-ps1-ita/issues).
+
 The **live task list only** — open work, nothing else. What the project is:
 [README.md](README.md). How it is built and laid out: [TECHNICAL.md](TECHNICAL.md). What has
 been learned: [research/](research/). Rules for agents: [CLAUDE.md](CLAUDE.md). History of

@@ -18,6 +18,7 @@ import zlib
 
 import pytest
 
+from boku.build import cue_text
 from boku.patchfile import (
     MIN_SOURCE_WINDOW,
     PatchError,
@@ -27,6 +28,7 @@ from boku.patchfile import (
     make_xdelta,
     patch_stem,
     ppf_description,
+    write_contract,
     xdelta_app_header,
     xdelta_encode_command,
 )
@@ -249,12 +251,15 @@ def test_build_writes_both_patches_and_a_manifest_naming_both_sides(tmp_path, pa
     result = build_patches(original, modified, out, version="9.9.9", italian=italian)
 
     stem = patch_stem("9.9.9", italian=italian)
-    assert {path.name for path in out.iterdir()} == {
+    expected = {
         f"{stem}.ppf",
         f"{stem}.xdelta",
         "PATCH.json",
         "README.txt",
     }
+    if italian:
+        expected.add(f"{stem}.cue")
+    assert {path.name for path in out.iterdir()} == expected
 
     manifest = json.loads((out / "PATCH.json").read_text())
     assert manifest["original"]["sha1"] == hashlib.sha1(original.read_bytes()).hexdigest()
@@ -267,6 +272,17 @@ def test_build_writes_both_patches_and_a_manifest_naming_both_sides(tmp_path, pa
     readme = (out / "README.txt").read_text()
     title = "Patch italiana" if italian else "English translation patch"
     assert title in readme.splitlines()[0]
+    if italian:
+        cue = out / f"{stem}.cue"
+        image = manifest["result"]["name"]
+        assert cue.read_text() == cue_text(image)
+        assert f"  {cue.name}\n  {image}\n" in readme
+        assert readme.index("Delta Patcher") < readme.index("xdelta3 -d")
+        for label in ("Backup original file", "Checksum validation", "PATCHED", "Apply patch"):
+            assert label in readme
+        for entry in manifest["patches"]:
+            assert entry["apply"] in readme
+            assert entry["sha1"] in readme
     for side in (original, modified):
         digest = hashlib.sha1(side.read_bytes()).hexdigest()
         assert digest in readme, "a README that omits a side's SHA-1 cannot be checked against"
@@ -284,6 +300,21 @@ def test_build_writes_both_patches_and_a_manifest_naming_both_sides(tmp_path, pa
         if manifest["tool"] in line and not line.strip().startswith("file")
     ]
     assert said, "the result block does not name the version its SHA-1 identifies"
+
+
+@needs_xdelta3
+@pytest.mark.parametrize("fmt", ["xdelta3", "ppf3"])
+def test_italian_guide_only_describes_the_packaged_format(tmp_path, pair, fmt):
+    out = tmp_path / "patch"
+    build_patches(*pair, out, version="9.9.9", italian=True)
+    manifest = json.loads((out / "PATCH.json").read_text())
+    write_contract(tmp_path, manifest, {fmt})
+    guide = (tmp_path / "README.txt").read_text()
+    assert ("Delta Patcher" in guide) == (fmt == "xdelta3")
+    assert ("PPF" in guide) == (fmt == "ppf3")
+    for entry in manifest["patches"]:
+        for key in ("file", "apply", "sha1"):
+            assert (entry[key] in guide) == (entry["format"] == fmt)
 
 
 @needs_xdelta3

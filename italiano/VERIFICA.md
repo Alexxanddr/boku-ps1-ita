@@ -1,28 +1,58 @@
-# Build e verifica della patch italiana
+# Compilare e verificare la versione italiana
 
-Esegui i comandi dalla radice del clone. Servono un dump del tuo disco
-giapponese SCPS-10088, Python 3.12 o successivo, `armips` e `xdelta3`. Per
-partire da un CHD serve anche `chdman`. Per la suite Python usa `uv`.
+**Vuoi solo giocare?** Segui la [guida alla versione stabile](../README.md#come-giocare-in-italiano).
+Qui puoi creare una nuova immagine di gioco dai sorgenti, provare le
+[modifiche in sviluppo](../CHANGELOG.md) o [proporre una correzione](../CONTRIBUTING.md).
 
-La build italiana è stata verificata con `armips` al commit
-`62adab4ef30da765f5cf22a451eb08a59c54dc8b`. Il
-[riferimento tecnico upstream](../research/tooling-setup.md#reproducing-it-on-a-fresh-mac)
-riporta i comandi CMake per compilarlo. Su macOS Homebrew installa `xdelta3`
-con `brew install xdelta`.
+## Preparare l’ambiente
+
+I comandi usano Bash su macOS o Linux. Parti da una copia del tuo disco
+giapponese SCPS-10088. [Verifica lo SHA-1 del BIN o IMG](../README.md#come-riconoscere-la-versione)
+prima di iniziare. Conserva l’originale fuori dal repository.
+
+| Operazione | Strumenti |
+| --- | --- |
+| Compilare l’immagine | Git, Bash, Python 3.12 o successivo e [armips](https://github.com/Kingcom/armips) |
+| Importare un CHD | Anche [chdman](https://docs.mamedev.org/tools/chdman.html#extractcd) |
+| Creare le patch e riapplicare XDelta | [xdelta3](https://github.com/jmacd/xdelta), disponibile su macOS con `brew install xdelta` |
+| Eseguire i test e i controlli sul codice | [uv](https://docs.astral.sh/uv/) per installare ed eseguire pytest e Ruff |
+
+Abbiamo verificato la compilazione con `armips` al commit
+[`62adab4`](https://github.com/Kingcom/armips/commit/62adab4ef30da765f5cf22a451eb08a59c54dc8b).
+La [guida tecnica per macOS](../research/tooling-setup.md#reproducing-it-on-a-fresh-mac)
+riporta i comandi CMake. Se l’eseguibile è fuori dal `PATH`, imposta
+`BOKU_ARMIPS` sul suo percorso assoluto, per esempio
+`export BOKU_ARMIPS="$HOME/Dev/dist/armips/build/armips"`.
+
+Se hai già un clone o un fork, apri la cartella del progetto. Altrimenti,
+scarica i sorgenti con Git.
+
+```bash
+git clone https://github.com/Alexxanddr/boku-ps1-ita.git
+cd boku-ps1-ita
+```
 
 ## Ricostruire
+
+Esegui i comandi dalla radice del progetto nello stesso terminale. Sostituisci
+il percorso con quello del tuo CUE, BIN, IMG o CHD. Se usi un CUE, lascia
+l’immagine accanto al file. Adatta `BOKU_PYTHON` al nome del tuo interprete.
 
 ```bash
 export BOKU_PYTHON=python3.12
 bash crea-italiano.sh "/percorso/al/tuo/disco.cue"
 ```
 
-Se `armips` non è nel `PATH`, imposta `BOKU_ARMIPS` sul percorso assoluto
-dell'eseguibile. Lo script accetta CUE, BIN, IMG e CHD. Importa e verifica il
-dump, estrae i dati in `disc/`, prepara i glifi italiani in `build/vwf-it/` e
-costruisce `build/italiano/image.cue` con l'immagine associata.
-La build include i [sottotitoli dei clip vocali](sottotitoli/clips.txt)
-e quelli [dei filmati](sottotitoli/movies.txt), disegnati in riproduzione.
+Al termine apri **`build/italiano/image.cue`** nell’emulatore. Tieni accanto
+il file `image.img`. Lo script verifica il disco, estrae i dati in `disc/`,
+prepara i caratteri italiani in `build/vwf-it/` e ricostruisce l’immagine
+con i [sottotitoli delle clip vocali](sottotitoli/clips.txt) e
+[dei filmati](sottotitoli/movies.txt). Per provare un nuovo testo modifica
+i sorgenti in `italiano/` e ripeti la compilazione.
+
+Il contenuto di `master` può essere più recente della versione pubblicata.
+È quindi normale ottenere uno SHA-1 diverso per l’immagine tradotta. Lo SHA-1
+del disco di partenza deve sempre coincidere con quello indicato nel README.
 
 ## Controllare testo e impaginazione
 
@@ -33,14 +63,16 @@ e quelli [dei filmati](sottotitoli/movies.txt), disegnati in riproduzione.
   --edits build/vwf-it/edits.json --out work/mockup-it
 ```
 
-Sostituisci gli ID passati a `--events` con quelli del lotto. Il lint verifica gli
+Sostituisci gli ID passati a `--events` con quelli modificati. Il lint verifica gli
 ID, i caratteri, le larghezze, le pagine e il numero di opzioni. Controlla a
 vista l'ordine delle opzioni, le pause e l'impaginazione nell'anteprima. La
 build segnala anche le pagine del diario che non rientrano nello spazio.
 
-Per le verifiche di gioco, apri `build/italiano/image.cue` in Beetle PSX.
-Per una prova automatizzata usa il runner esistente con il tuo core libretro e
-la directory del tuo BIOS.
+## Provare il gioco in emulatore
+
+Avvia il CUE da zero e verifica i passaggi modificati. Per una prova automatizzata
+con Beetle PSX, sostituisci i due percorsi con quelli del tuo core libretro
+e della cartella del tuo BIOS.
 
 ```bash
 "$BOKU_PYTHON" tools/libretro/run_core.py build/italiano/image.cue \
@@ -51,7 +83,7 @@ la directory del tuo BIOS.
 
 La sequenza di tasti è calibrata sul BIOS giapponese `scph5500.bin`.
 Con un BIOS HLE il momento in cui premere i tasti può cambiare.
-Annota nel file di avanzamento quali scene e risposte hai effettivamente visto.
+Annota quali ID e opzioni hai effettivamente controllato.
 
 ### Scritte di avvio
 
@@ -73,6 +105,10 @@ per aprire il menu. Controlla le quattro voci, il cursore e le opzioni.
 
 ## Generare e riapplicare le patch
 
+Questo passaggio serve a verificare i file distribuibili. L’immagine appena
+compilata è già pronta per giocare. Il comando sostituisce la cartella
+`build/italiano-patch/` indicata in `--out`.
+
 ```bash
 "$BOKU_PYTHON" -m boku patch --italian --modified build/italiano/image.img \
   --out build/italiano-patch
@@ -88,24 +124,45 @@ per aprire il menu. Controlla le quattro voci, il cursore e le opzioni.
 )
 ```
 
-`disc/image.img` è il dump grezzo verificato durante l'importazione. Per la prova
-sul BIN sorgente, passa direttamente il percorso del tuo BIN a `apply-patch`.
-Entrambe le invocazioni di `cmp` devono terminare con codice zero. Conserva con
-le patch `PATCH.json`, le istruzioni generate, l'attribuzione riportata nel
-[README](../README.md) e `LICENSE-translation`.
+`disc/image.img` è l’originale verificato durante l’importazione. Puoi usare
+anche il tuo BIN come primo argomento di `apply-patch`. Le due invocazioni di
+`cmp` devono terminare senza stampare differenze e con codice zero.
+
+In `build/italiano-patch/` troverai le due patch, il CUE, `PATCH.json` e
+`README.txt`. Il generatore usa la versione del pacchetto Python. Se esegui
+i comandi senza installare il pacchetto, nei nomi dei file vedrai `v0+unknown`.
+È un’etichetta locale, indipendente dal numero della release italiana.
+Per identificare una prova indica il commit e lo SHA-1 dell’immagine risultante.
+
+Se modifichi la [guida inclusa nello ZIP](../boku/guida-italiano.txt) o il
+[generatore](../boku/patchfile.py), controlla che il README generato riporti
+i nomi reali e che il CUE punti all’immagine prevista da `PATCH.json`.
+Per la distribuzione includi soltanto i cinque file generati, [LICENSE](../LICENSE)
+e [LICENSE-translation](../LICENSE-translation). Mantieni le [attribuzioni](../README.md#progetti-collegati-e-crediti)
+e lascia fuori dall’archivio immagini del disco, BIOS e dati estratti.
 
 ## Test del repository
 
+Per la guida e il pacchetto puoi iniziare dai test mirati. I test sui link
+consultano l’indice Git, quindi aggiungi prima gli eventuali nuovi documenti
+con `git add` indicando ciascun percorso.
+
 ```bash
-uv run --python 3.12 pytest -q
-uv run --python 3.12 pytest -q tests/test_docs.py tests/test_patchfile.py tests/test_vwf_prototype.py
+uv run --python 3.12 pytest -q tests/test_docs.py tests/test_patchfile.py tests/test_release.py tests/test_make_verbs.py
 uv run --python 3.12 ruff check
 git diff --check
+git diff --cached --check
+```
+
+Per eseguire l’intera suite e vedere i motivi dei test saltati usa
+
+```bash
+uv run --python 3.12 pytest -q -rs
 ```
 
 La suite include test upstream che richiedono risorse locali, come build
 inglesi, emulatori, salvataggi o un'installazione di `armips` nel percorso
 previsto dagli strumenti originali (`~/Dev/dist/armips/build/armips`).
-`pytest -rs` mostra il motivo dei test
-saltati. Esegui anche i controlli manuali della build italiana descritti qui e registra in
-[PROGRESS.md](PROGRESS.md) l'esito e le configurazioni effettivamente provate.
+Riporta nella proposta di modifica le configurazioni provate e gli eventuali
+limiti delle verifiche. Il [registro delle prove](PROGRESS.md) raccoglie i
+risultati delle revisioni italiane.

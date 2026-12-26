@@ -1,0 +1,41 @@
+name: Traduzione e impaginazione
+description: Segnala un refuso, un sottotitolo o un testo che esce dal riquadro.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Usa un titolo senza spoiler, per esempio «Giorno 12 · Testo fuori dal riquadro».
+        Per proteggere chi sta giocando, inserisci eventuali anticipazioni nella sezione espandibile in fondo.
+        Evita allegati con dati del disco, BIOS o salvataggi.
+  - type: input
+    id: versione
+    attributes:
+      label: Versione della patch
+      description: Se la conosci, indica la versione dello ZIP o il commit usato per compilare.
+      placeholder: 1.1.0
+  - type: input
+    id: posizione
+    attributes:
+      label: Dove hai visto il testo?
+      description: Indica il giorno, il menu o la schermata. L’identificatore della riga è facoltativo.
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Che cosa hai notato?
+      description: Descrivi il problema e, se vuoi, proponi una correzione.
+    validations:
+      required: true
+  - type: textarea
+    id: contesto
+    attributes:
+      label: Dettagli con anticipazioni, se necessari
+      description: Sostituisci il commento con un breve estratto o una spiegazione.
+      value: |
+        <details>
+        <summary>Anticipazioni</summary>
+
+        <!-- Inserisci qui solo il contesto indispensabile. -->
+
+        </details>

@@ -1,0 +1,106 @@
+{game} — Patch italiana per PlayStation
+{tool}
+
+PRIMA DI INIZIARE
+
+  Estrai tutti i file dello ZIP. Ti serve una copia del tuo disco giapponese
+  SCPS-10088 in formato BIN o IMG, con una sola traccia MODE2/2352.
+  Il gioco e il BIOS della console sono esclusi dal pacchetto.
+
+  Se hai un BIN e un CUE, il BIN contiene i dati del gioco. Copia il BIN
+  o l’IMG in una cartella vuota. Conserva l’originale per gli aggiornamenti.
+  Se hai un file CHD, vedi "Conversione da CHD" più avanti.
+
+{how}
+AVVIA IL GIOCO
+
+  Metti l’immagine tradotta e il CUE estratto dallo ZIP in una cartella
+  separata. In questa cartella devono esserci solo i due file seguenti.
+
+  {cue_name}
+  {image_name}
+
+  Apri il file .cue nell’emulatore PlayStation. In DuckStation scegli
+  "Start File". Se serve un BIOS, usa quello estratto dalla tua console.
+  https://www.duckstation.org/
+
+  Premi START al titolo. Se leggi "Nuova partita" e "Continua", la patch
+  è attiva. In Opzioni scegli "Voce + Testo" per leggere i dialoghi e
+  ascoltare le voci giapponesi. Nella 1.1.0 è normale vedere ancora
+  "PRESS START BUTTON" prima del menu.
+
+COMANDI E AGGIORNAMENTI
+
+  Dalla 1.1.0 puoi usare un DualShock in modalità analogica. Muovi lo
+  stick sinistro per camminare e tieni premuto X per correre. Se cambia
+  l’inquadratura, tieni lo stick inclinato per mantenere la direzione o
+  riportalo al centro per orientarti di nuovo. Puoi usare anche la croce
+  direzionale e i comandi originali.
+
+  Per aggiornare, salva sulla Memory Card e conservane una copia. Riparti
+  sempre dall’immagine originale. Avvia il nuovo CUE da zero e scegli
+  "Continua". Uno stato rapido può ripristinare la vecchia versione.
+
+SE QUALCOSA NON FUNZIONA
+
+  Errore di checksum? Verifica lo SHA-1 della copia con le istruzioni
+  qui sotto. Se è diverso da quello dell’originale, controlla il disco e
+  il formato. Usa una copia intatta con settori da 2352 byte.
+
+  Disco non trovato? Controlla che il nome dell’immagine coincida con
+  quello indicato sopra. Attenzione alle doppie estensioni come .img.bin.
+  Menu in giapponese? Avvia il CUE dello ZIP senza caricare stati rapidi.
+
+  Per chiedere aiuto o segnalare un refuso, indica versione della patch,
+  emulatore e problema. Evita spoiler nel titolo e allegati con dati del
+  gioco, BIOS o salvataggi.
+  https://github.com/Alexxanddr/boku-ps1-ita/issues/new/choose
+
+CONVERSIONE DA CHD
+
+  Installa chdman (incluso in MAME). Apri il terminale nella cartella del CHD.
+  Sostituisci gioco.chd con il nome del tuo file. Usa nomi di uscita liberi.
+
+  chdman extractcd -i "gioco.chd" -o "gioco.cue" -ob "gioco.bin"
+
+  Applica la patch a una copia di gioco.bin. Per giocare usa il CUE dello ZIP.
+  https://docs.mamedev.org/tools/chdman.html#extractcd
+
+VERIFICA FACOLTATIVA DEI FILE
+
+  Lo SHA-1 è un’impronta del contenuto di un file. Apri il terminale nella
+  cartella del BIN o IMG e sostituisci gioco.bin con il nome completo.
+  Confronta il valore con quelli qui sotto, ignorando maiuscole e minuscole.
+
+  Windows (PowerShell)   Get-FileHash -Algorithm SHA1 -LiteralPath 'gioco.bin'
+  macOS                  shasum -a 1 "gioco.bin"
+  Linux                  sha1sum "gioco.bin"
+
+IMMAGINE ORIGINALE
+{source_info}
+RISULTATO
+  Questa impronta identifica l’immagine tradotta con {tool}.
+
+{image_info}
+FILE DELLA PATCH
+{listed}
+ALTERNATIVA DA TERMINALE
+
+  Se hai già applicato la patch, salta questo passaggio. Per usare la riga
+  di comando, installa lo strumento indicato all’inizio della riga e apri
+  il terminale nella cartella estratta. Esegui un solo comando sostituendo
+  "{source_name}" con il percorso della copia. Scegli un percorso di
+  uscita libero. Lascia PATCH.json accanto alla patch.
+
+{commands}
+
+  Sposta l’immagine prodotta e il CUE come indicato in "Avvia il gioco".
+
+CREDITI E LICENZE
+
+  Adattamento italiano dalla traduzione inglese di Jay McCarthy.
+  Strumenti e codice assembly sotto licenza MIT (LICENSE).
+  Testi italiani sotto licenza CC BY-SA 4.0 (LICENSE-translation).
+  Boku no Natsuyasumi è © Sony Interactive Entertainment.
+  https://github.com/Alexxanddr/boku-ps1-ita
+  https://github.com/jeapostrophe/boku-ps1

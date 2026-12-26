@@ -1,8 +1,12 @@
 # boku-ps1, for the contributor
 
+> Questo documento descrive gli strumenti del progetto inglese. Per il progetto
+> italiano segui la [guida alla compilazione](italiano/VERIFICA.md) o leggi
+> [come contribuire](CONTRIBUTING.md).
+
 How the English patch for the PlayStation original of *Boku no Natsuyasumi* (**SCPS-10088**)
-is built, and how this repository is laid out. What the patch is, how to get it and why it
-exists are [README.md](README.md); the open work is [PLAN.md](PLAN.md).
+is built, and how the original repository is laid out. See the [English project](https://github.com/jeapostrophe/boku-ps1)
+and its [development plan](PLAN.md).
 
 ## Status
 

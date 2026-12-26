@@ -370,7 +370,11 @@ def build_parser() -> argparse.ArgumentParser:
         metavar="DIR",
         help=f"directory to write (default: {PATCH_OUT_DIR}/); replaced on success",
     )
-    patch.add_argument("--italian", action="store_true", help="label patch files T-It")
+    patch.add_argument(
+        "--italian",
+        action="store_true",
+        help="write T-It patches, an Italian guide and a matching CUE",
+    )
     patch.set_defaults(
         run=lambda args: main_patch(args.original, args.modified, args.out, italian=args.italian)
     )
