@@ -714,3 +714,65 @@ Le patch PPF e xdelta, applicate al dump originale con SHA-1
 l'immagine revisionata con SHA-1 `7a6e8ad333716b87e3a50d236647dfe536be044d`.
 Il pacchetto della release comprende entrambe le patch, il CUE, il manifesto,
 le istruzioni e le licenze.
+
+## 26 dicembre 2026 · Revisione integrale dopo la 1.1.0
+
+Due letture concluse dei 43 file, inclusi i testi già pubblicati. Il
+[registro della revisione](REVISIONE.md) riporta i conteggi per giorno,
+le decisioni e gli ID corretti. Il confronto con le
+[fonti per M27@2632](REVISIONE.md#m272632) ha risolto l'ultimo dubbio
+di traduzione. Testo italiano e tempi di questo sottotitolo restano
+invariati. Non restano ID da leggere né dubbi linguistici aperti.
+
+- Base `1e0fcb26`. Esaminati 3.405 testi e 99 riferimenti senza testo.
+  Su 557 eventi distinti, 540 hanno testo. Corrette 287 righe, di cui
+  218 in 135 eventi. In `E0305.0` e `.4` prevale l'ascolto delle due
+  registrazioni rispetto alla trascrizione del controllo precedente.
+- Verificati ID e ordine, 967 separatori di pagina, marcatori e 92 menu.
+  Tempi espliciti invariati per 43 sottotitoli video e 46 clip. Coincidono
+  anche i 47 cambi di pagina calcolati dal motore per i 16 ID vocali
+  sottotitolati nei dialoghi. Le 26 aree audio e video del disco sono
+  identiche all'originale.
+- Importazione ed estrazione ripetute separatamente, con confronto del
+  dump e di `disc/script/`. Build italiana in `build/italiano-rilettura/`
+  con Python 3.12 e armips locale. Lint a zero errori e 33 avvisi per
+  voci irraggiungibili. Il motore accetta 2.983 righe di dialoghi e
+  sistema, senza rifiuti. Ricostruite 148 immagini in 16 famiglie.
+- Anteprime standard di 3.567 pagine in 535 eventi, senza sforamenti.
+  Verificate a parte le 63 pagine vocali, incluse le cinque scene prive
+  di un riquadro di dialogo ordinario, e i 7 menu di `arrays.txt`.
+  Controllati a vista i testi modificati nei dialoghi e tutte le scelte.
+- Suite Python con armips e scheda di memoria di prova del giorno 22.
+  1.902 test superati e 190 saltati. I test saltati richiedono build
+  inglesi, prove opzionali su altri emulatori o un salvataggio completato.
+  Superati anche gli 81 test mirati, Ruff e `git diff --check`.
+- PPF e xdelta locali in `build/patch-rilettura/`, con CUE, istruzioni,
+  manifesto e licenze. Riapplicate separatamente al dump con SHA-1
+  `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa`, entrambe hanno riprodotto
+  byte per byte l'immagine con SHA-1
+  `103f8dd4af4d14bd1cf5b5fc4120b8e290eb2021`.
+  La release pubblicata è rimasta invariata.
+
+### Prove in emulatore
+
+PCSX-ReARMed via libretro con BIOS HLE, su immagine ricostruita. Prove
+mirate con salvataggi, ingressi controllati e impostazione di orario,
+modalità e flag in memoria. Nessuna partita continua di 31 giorni.
+Catture locali in `work/rilettura/emu/`.
+
+- `E0305.0–4`, tutte le 48 pagine. `E2303.7`, tutte le 13 pagine.
+  Entrambe le pagine di `E3171.0`, `E3171.1`, `E3177.2`, `E3177.3`
+  ed `E3180.0`.
+- `E2210.1`, opzioni 0, 1 e 2 con prima replica rispettivamente
+  `E2210.2`, `.3` e `.4`. `E6104.11`, opzioni 0 e 1 con
+  `E6104.12` ed `E6104.33`. Per `E4033.2`, `E4034.2`, `E4035.2` ed
+  `E4036.2` verificati il cursore e i valori restituiti 0, 1 e 99
+  (annulla). In `tako@4` provate entrambe le opzioni e le due uscite.
+- `NIKKI_022`, `024`, `039`, `040`, `045`, `047`, `049`, `058`,
+  `060`, `067` su indice di prova. Pagine `mzkan@0–8` e `tzkan@0–7`,
+  schermate dei comandi e degli oggetti, `zukan@32E8` e i 22 risultati
+  grafici `sumo@move.0–21`, confrontati anche a livello di pixel.
+- Tutti i 43 intervalli di `movies.txt`, con un fotogramma interno
+  per ciascuno. `XCH.00–40` con verifica della comparsa e scomparsa
+  dei testi. Tutte le 31 pagine di `XCH.41–45`, con confronto delle
+  durate e dei cambi pagina.
